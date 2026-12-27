@@ -1,6 +1,8 @@
-# Kitab prompting AI
+# Kitab cari uang dengan AI
 
-Kitab interaktif berbahasa Indonesia tentang cara kerja AI, cara menyuruhnya, dan cara memakainya secara efektif dan efisien. Isinya 35 bab dalam enam jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 40 bab dalam tujuh jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+
+**Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
 **Cara membuka:** unduh repo ini lalu buka `index.html` di peramban. Tidak ada yang perlu dipasang.
 
@@ -8,16 +10,17 @@ Kitab interaktif berbahasa Indonesia tentang cara kerja AI, cara menyuruhnya, da
 
 ```mermaid
 flowchart LR
-  A["Cara kerja AI"] --> B["Cara menyuruh"] --> C["Kasus nyata"] --> P["Penghasilan"] --> D["Efektif dan efisien"] --> E["Bekal"]
+  U["Cari uang"] --> P["Resep penghasilan"] --> B["Cara menyuruh"] --> D["Efektif dan efisien"] --> C["Kasus nyata"] --> A["Cara kerja AI"] --> E["Bekal"]
 ```
 
 | Jilid | Bab | Berkas di `bab/` |
 |---|---|---|
-| Cara kerja AI | Mulai, alur jawaban, token, cara AI belajar, konteks dan kuota | `mulai` `alur` `token` `latih` `konteks` |
+| Cari uang | Pemilih ide, 15 ide jasa, penilaian cara yang sudah ramai, klien pertama, kalkulator komisi | `uang/*` `penghasilan/hitung` |
+| Resep penghasilan | 24 resep: kreator, afiliator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |
 | Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt, minta AI membuat prompt | `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` `buatkan` `buatkan-data` |
-| Kasus nyata | Hasil terukur, kegagalan mahal, 30 resep: usaha, kantor, belajar, kode, harian | `kasus` `gagal` `resep/*` |
-| Penghasilan | Kalkulator komisi, 24 resep: kreator, afiliator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |
 | Efektif dan efisien | Kalkulator waktu, kalkulator biaya, pemilih fitur, agen, Claude Code, uji prompt | `pilah` `hemat` `fitur` `agen` `claude-code` `ukur` |
+| Kasus nyata | Hasil terukur, kegagalan mahal, 30 resep: usaha, kantor, belajar, kode, harian | `kasus` `gagal` `resep/*` |
+| Cara kerja AI | Tebak kata, alur jawaban, token, cara AI belajar, konteks dan kuota | `mulai` `alur` `token` `latih` `konteks` |
 | Bekal | Keamanan dan aturan Indonesia, kuis, kamus, pencarian, sumber | `aman` `kuis` `kamus` `isi` `sumber` |
 
 ## Prompt dalam satu menit
@@ -33,9 +36,10 @@ Tolok ukur  : syarat yang bisa dicek
 
 ## Mengubah isi
 
+- **Menambah ide:** tambahkan satu objek di `bab/uang/celah-usaha.js` atau `bab/uang/celah-keahlian.js`. Bentuknya dijelaskan di `bab/uang/tampilan.js`, dan pemilih di bab pertama ikut diperbarui.
 - **Menambah resep:** tambahkan satu objek di `bab/resep/<bidang>.js` atau `bab/penghasilan/<bidang>.js`. Bentuknya dijelaskan di `bab/resep/tampilan.js`.
 - **Menambah bab:** buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`, muat di `index.html`, lalu tulis id-nya di `js/susunan.js`.
-- **Menambah sumber:** isi `js/sumber.js` atau `js/sumber-penghasilan.js`, lalu panggil `rujuk('kunci')` di bab yang memakainya.
+- **Menambah sumber:** isi salah satu `js/sumber*.js`, lalu panggil `rujuk('kunci')` di bab yang memakainya.
 
 Alat bersama ada di `js/alat.js`, tombol Claude di `js/claude.js`, perpindahan bab di `js/app.js`, tampilan di `css/`. Setiap berkas dijaga di bawah 10 KB.
 

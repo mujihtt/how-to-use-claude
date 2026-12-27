@@ -81,6 +81,8 @@ button.b:hover i{background:var(--kuning)}
 .gelap .alir>li{background:#43203b}
 
 @media(min-width:1000px){.alir:has(>:nth-child(7):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}.alir>:nth-child(7):last-child{grid-column:span 2}}
+@media(min-width:1000px){.alir:has(>:nth-child(6):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:700px){.petak.tiga{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 28px}}
 
 /* Temuan: angka besar, penjelasan, pelajaran. */
 .temuan{border-top:2px solid var(--ink);padding:22px 0;display:grid;gap:10px 36px}

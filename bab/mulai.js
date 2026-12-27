@@ -1,5 +1,5 @@
 bab({
-  id: 'mulai', nama: 'Mulai',
+  id: 'mulai', nama: 'Tebak kata',
   html: () => pintu('AI menebak kata berikutnya. Prompt yang baik mempersempit tebakannya.',
     'Coba di sini. Model mini ini hanya belajar dari 32 kalimat, tetapi cara menebaknya nyata. Geser konteks dari 1 ke 3 kata dan lihat pilihannya menyusut.',
     `<div class="papan" id="kalimat" aria-live="polite" style="min-height:106px;margin-bottom:18px"></div>
@@ -23,11 +23,6 @@ bab({
   <section class="pita gelap">
     <h2>Bedanya dengan AI sungguhan</h2>
     <p>Model di atas hanya menghitung urutan kata. Model besar seperti Claude dilatih pada teks dalam jumlah sangat besar, menimbang seluruh percakapan sekaligus, lalu dilatih lagi agar mengikuti instruksi. Kemampuannya jauh melampaui hitungan kata, tetapi prinsip untukmu tetap sama: yang tidak kamu tulis akan ditebak.</p>
-  </section>
-  <section class="pita">
-    <h2>Peta kitab</h2>
-    <p>Punya 15 menit? Baca Anatomi prompt, lalu Rakit prompt. Malas menulis prompt? Minta AI membuatnya. Ingin hasil hari ini? Buka resep sesuai bidangmu. Ingin paham dari dasar? Lanjutkan berurutan.</p>
-    <div class="petak" id="peta"></div>
   </section>`,
 
   mulai(akar) {
@@ -69,8 +64,6 @@ bab({
         else tambah(ModelMini.undi(ModelMini.tebak(kata, +$('#lihat').value, +$('#suhu').value).daftar));
       }
     };
-    $('#peta').innerHTML = JILID.map(j => `<div><h3>${j.nama}</h3><p>${j.ringkas}</p><div class="papan">${
-      j.bab.map(id => `<a class="m k s" href="#${id}">${cariBab(id).nama}</a>`).join('')}</div></div>`).join('');
     gambar();
     return () => { akar.onclick = akar.oninput = null; };
   },
