@@ -12,6 +12,7 @@
     ['Few-shot', 'Memberi beberapa contoh di dalam prompt supaya AI mengikuti polanya.', 'teknik'],
     ['Fine-tuning', 'Pelatihan lanjutan pada model yang sudah jadi dengan data tambahan.', 'latih'],
     ['Halusinasi', 'Jawaban yang terdengar meyakinkan, tetapi keliru atau tidak bersumber.', 'latih'],
+    ['Jailbreak', 'Upaya membujuk AI meninggalkan aturan pengamannya. Bisa membuat akunmu dibatasi.', 'terlarang'],
     ['Jendela konteks', 'Banyaknya teks yang bisa dilihat model sekaligus, seperti memori kerja.', 'konteks'],
     ['Konversi', 'Persentase orang yang melakukan tindakan yang diharapkan, misalnya membeli setelah mengeklik.', 'penghasilan'],
     ['LLM', 'Large language model, model bahasa besar yang menjadi mesin di balik chat AI.', 'mulai'],

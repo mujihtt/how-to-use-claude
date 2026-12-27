@@ -16,7 +16,7 @@ bab({
       <div><h3>Batasi akses</h3><p>AI yang membaca email orang asing sebaiknya tidak sekaligus bebas mengirim pesan atau membuka data rahasia.</p></div>
       <div><h3>Tahan tindakan penting</h3><p>Pastikan kamu yang menekan setuju untuk mengirim, membayar, menghapus, dan memublikasikan.</p></div>
     </div>
-    <p style="margin-top:24px">OWASP menempatkan prompt injection di urutan pertama risiko aplikasi AI dan menyarankan hak akses minimum serta persetujuan manusia untuk tindakan penting.</p><p>${rujuk('owasp')}</p>
+    <p style="margin-top:24px">OWASP menempatkan prompt injection di urutan pertama risiko aplikasi AI dan menyarankan hak akses minimum serta persetujuan manusia untuk tindakan penting.</p><p>${rujuk('owasp')}</p><p>Contoh lain ada di <a href="#terlarang">Prompt terlarang</a>, dan cara menguji botmu sendiri di <a href="#uji-bot">Uji ketahanan bot</a>.</p>
   </section>
   <section class="pita lembut">
     <h2>Sebelum menempel, periksa ini</h2>
