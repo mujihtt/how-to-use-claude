@@ -1,0 +1,91 @@
+/* Pintu kulkas: kepala setiap bab. */
+.pintu{position:relative;background:var(--pintu);color:var(--pintu-ink);padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(36px,5vw,68px);border-bottom:10px solid var(--pintu-tua)}
+.pintu>div{max-width:1240px;margin-inline:auto;display:grid;gap:28px clamp(28px,4vw,60px)}
+.pintu h1{margin-bottom:14px}
+.pintu p{font-size:18px;max-width:52ch}
+.pintu :where(small,.kecil){color:inherit}
+@media(min-width:900px){
+  .pintu>div{grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:center}
+  .pintu.penuh>div{grid-template-columns:minmax(0,1fr)}
+}
+
+/* Magnet kata. */
+.papan{display:flex;flex-wrap:wrap;gap:10px 8px;align-items:center}
+.m{display:inline-block;background:#fff;color:#2a0d24;font:600 20px/1.2 var(--judul);padding:7px 12px 8px;border-radius:3px;box-shadow:0 3px 0 #2a0d2459;border:0;text-decoration:none;text-align:left}
+.m:nth-child(3n+1){rotate:-1.3deg}.m:nth-child(4n+2){rotate:1.1deg}.m:nth-child(5n){rotate:-.6deg}
+.m.k{background:var(--kuning)}
+.m.p{background:#2a0d24;color:#fff}
+.m.s{font-size:16px;padding:6px 9px}
+button.m,a.m{cursor:pointer;min-height:44px}
+a.m{display:inline-flex;align-items:center}
+button.m:hover,a.m:hover{translate:0 -2px}
+button.m[aria-pressed=true]{background:var(--kuning)}
+.kertas .m.p{outline:2px solid light-dark(transparent,#fbeee8)}
+#perhatian{padding-top:120px}
+@media(max-width:600px){#perhatian{padding-top:8px}}
+#perhatian .m{font-size:17px;padding:6px 8px}
+#perhatian .papan{gap:56px 6px}
+.muncul{animation:tempel .25s ease-out}
+@keyframes tempel{from{scale:1.35;opacity:0}}
+
+/* Kertas catatan di atas pintu: tempat kontrol dan hasil. */
+.kertas{background:light-dark(#fff,#2a1025);color:var(--ink);border-radius:6px;padding:clamp(16px,2.4vw,26px);box-shadow:0 6px 0 #2a0d2440}
+.kertas :where(small,.kecil){color:var(--redup)}
+.kertas p{font-size:16px}
+.gelap .kertas{--garis:light-dark(#e6dae2,#5b3850);--redup:light-dark(#6a4d63,#c9aebf);--tautan:light-dark(#b02a1c,#ff9c8c)}
+
+/* Tombol dan isian. */
+.t{font:600 16px/1.2 var(--judul);min-height:44px;padding:10px 18px;border-radius:4px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.t.u{background:var(--ink);color:var(--bg)}
+.t:hover{background:var(--kuning);color:#2a0d24;border-color:#2a0d24}
+.t[aria-pressed=true]{background:var(--kuning);color:#2a0d24;border-color:var(--kuning)}
+.t:disabled{opacity:.5;cursor:default}
+.baris{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+label{font-weight:600;display:block}
+label output{font-weight:700;float:right}
+input[type=range]{width:100%;height:44px;accent-color:#d94838;margin:0;display:block}
+textarea,select,input[type=text]{width:100%;font:16px/1.5 "Figtree",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--garis);border-radius:4px;padding:10px 12px;min-height:44px}
+textarea{resize:vertical}
+
+/* Batang perbandingan. */
+.b{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;width:100%;padding:3px 0;border:0;background:none;color:inherit;font:inherit;text-align:left}
+button.b{cursor:pointer;min-height:44px}
+button.b:hover i{background:var(--kuning)}
+.b i{display:block;height:20px;border-radius:2px;background:var(--batang);transition:width .25s}
+.b b{font-family:var(--judul);font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.b.lebar{grid-template-columns:minmax(0,1fr) auto}
+.b.lebar span{grid-column:1/-1}
+.b.lebar+.b.lebar{margin-top:10px}
+
+/* Contoh prompt: sebelum dan sesudah. */
+.ps{display:grid;gap:14px}
+@media(min-width:720px){.ps{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}
+.kotak{position:relative;border-radius:5px;padding:14px 16px;background:var(--lembut)}
+.lembut .kotak{background:var(--bg)}
+.kotak>strong{display:block;font-family:var(--judul);margin-bottom:6px}
+.kotak.baik{background:var(--kuning);color:#2a0d24}
+.kotak.baik pre{padding-bottom:44px}
+.gelap .kotak{background:#43203b}
+.gelap .kotak.baik{background:var(--kuning)}
+.salin{position:absolute;right:10px;bottom:10px;font:600 14px/1 var(--judul);min-height:44px;padding:0 14px;border-radius:4px;border:0;background:#2a0d24;color:#fff;cursor:pointer}
+.teknik{border-top:2px solid var(--ink);padding:26px 0;display:grid;gap:16px 40px}
+@media(min-width:960px){.teknik{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
+
+/* Langkah berurutan. */
+.alir{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));padding:0;list-style:none;max-width:1240px}
+.alir>li{margin:0;background:var(--lembut);border-radius:5px;padding:18px}
+.lembut .alir>li{background:var(--bg)}
+.gelap .alir>li{background:#43203b}
+
+@media(min-width:1000px){.alir:has(>:nth-child(7):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}.alir>:nth-child(7):last-child{grid-column:span 2}}
+
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--garis)}
+th{font-family:var(--judul)}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-top:2px solid var(--ink)}.stack td{border:0;padding:4px 0}.stack td[data-l]::before{content:attr(data-l);display:block;font-weight:700;font-size:14px;color:var(--redup)}}
+
+.angka{font:800 clamp(30px,4vw,46px)/1 var(--judul);display:block}
+.lanjut{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;background:var(--kuning);color:#2a0d24;padding:28px max(5vw,16px)}
+.lanjut a{color:inherit;font:600 clamp(18px,2.4vw,24px)/1.2 var(--judul);text-decoration:none;padding:10px 0;min-height:44px}
+.lanjut a:hover{text-decoration:underline}
+.lanjut a:last-child{margin-left:auto;text-align:right}
