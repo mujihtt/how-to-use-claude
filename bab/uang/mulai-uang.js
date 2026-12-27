@@ -34,7 +34,7 @@ Lalu tulis 5 celah. Untuk tiap celah:
 - Alasan paling kuat ide ini gagal
 
 Urutkan menurut seberapa cepat saya bisa tahu orang mau membayar. Tandai semua yang masih dugaan. Jangan menulis perkiraan penghasilan.`)}</section>
-    <section class="pita"><h2>Isi kitab</h2><p>Kalau hanya punya satu jam, baca satu ide, lalu langsung ke bab Klien pertama dan Jurnal uji. Bab cara menyuruh AI bisa menyusul saat hasilnya belum memuaskan.</p><div class="petak" id="peta" style="margin-top:26px"></div></section>`,
+    <section class="pita"><h2>Isi kitab</h2><p>Bingung mulai dari mana? Ikuti <a href="#jalur">Jalur 30 hari</a>. Kalau hanya punya satu jam, baca satu ide, lalu langsung ke bab Klien pertama dan Jurnal uji. Bab cara menyuruh AI bisa menyusul saat hasilnya belum memuaskan.</p><div class="petak" id="peta" style="margin-top:26px"></div></section>`,
     mulai(akar) {
       const $ = s => akar.querySelector(s), pilih = ambil('celah', {p: [], c: null});
       const gambar = () => {

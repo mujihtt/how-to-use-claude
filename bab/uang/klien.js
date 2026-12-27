@@ -43,7 +43,7 @@ Tulis laporan setengah halaman untuk klien: keadaan awal, yang dikerjakan, hasil
 Usulkan satu pekerjaan bulanan yang wajar beserta isi dan harganya.
 Tulis juga permintaan izin memakai hasil ini sebagai contoh, dan satu kalimat meminta kenalan.`, 'Mengubah menjadi langganan')}</div></section>
     <section class="pita gelap"><h2>Batas yang menjaga namamu</h2><div class="petak">
-      <div><h3>Minta uang muka</h3><p>Separuh di depan untuk pekerjaan di atas Rp300 ribu. Tulis kesepakatannya di chat.</p></div>
+      <div><h3>Minta uang muka</h3><p>Separuh di depan untuk pekerjaan di atas Rp300 ribu. Tulis kesepakatannya, misalnya dengan <a href="#dokumen">Paket dokumen</a>.</p></div>
       <div><h3>Contoh gratis ada batasnya</h3><p>Satu contoh kecil, paling lama satu jam. Setelah itu berbayar.</p></div>
       <div><h3>Satu pesan, satu susulan</h3><p>Lebih dari itu mengganggu. Gunakan kontak yang memang dipasang untuk usaha.</p></div>
       <div><h3>Jujur soal kemampuan</h3><p>Belum pernah mengerjakan? Katakan ini proyek pertama dan beri harga yang sesuai.</p></div></div></section>`,
