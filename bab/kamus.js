@@ -1,5 +1,6 @@
 {
   const ISTILAH = [
+    ['Afiliasi', 'Mempromosikan produk orang lain dan menerima komisi dari penjualan yang terjadi.', 'resep-afiliasi'],
     ['Agen', 'AI yang memakai alat dan mengambil beberapa langkah sendiri untuk mencapai tujuan.', 'agen'],
     ['Attention', 'Cara model menimbang token mana yang relevan untuk memahami token lain.', 'alur'],
     ['Batch', 'Mengirim banyak permintaan API sekaligus untuk diproses kemudian dengan harga lebih murah.', 'hemat'],
@@ -12,11 +13,13 @@
     ['Fine-tuning', 'Pelatihan lanjutan pada model yang sudah jadi dengan data tambahan.', 'latih'],
     ['Halusinasi', 'Jawaban yang terdengar meyakinkan, tetapi keliru atau tidak bersumber.', 'latih'],
     ['Jendela konteks', 'Banyaknya teks yang bisa dilihat model sekaligus, seperti memori kerja.', 'konteks'],
+    ['Konversi', 'Persentase orang yang melakukan tindakan yang diharapkan, misalnya membeli setelah mengeklik.', 'penghasilan'],
     ['LLM', 'Large language model, model bahasa besar yang menjadi mesin di balik chat AI.', 'mulai'],
     ['MCP', 'Protokol terbuka untuk menghubungkan AI dengan data dan alat lain.', 'fitur'],
     ['Prompt', 'Semua yang kamu berikan ke AI: perintah, konteks, contoh, dan bahan.', 'anatomi'],
     ['Prompt injection', 'Perintah yang diselipkan di dokumen atau situs untuk membajak AI.', 'aman'],
     ['RAG', 'Mencari dokumen yang relevan dulu, lalu menyertakannya ke prompt agar jawaban bersumber.', 'latih'],
+    ['Retensi', 'Seberapa lama penonton bertahan menonton video.', 'resep-kreator'],
     ['RLHF', 'Pelatihan memakai penilaian manusia agar jawaban lebih membantu dan aman.', 'latih'],
     ['Skill', 'Folder petunjuk cara kerja yang dimuat Claude hanya ketika relevan.', 'fitur'],
     ['Subagen', 'Pembantu dengan konteks terpisah yang mengembalikan ringkasan pekerjaannya.', 'claude-code'],

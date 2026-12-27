@@ -1,0 +1,21 @@
+/* Sumber untuk jilid Penghasilan. Semuanya dibaca lewat kutipan hasil pencarian, Desember 2026. */
+Object.assign(SUMBER, Object.fromEntries(Object.entries({
+  kreator: {n: '67% kreator berpenghasilan di bawah US$10.000 setahun', p: 'TheWrap, mengutip survei CreatorIQ 2026', u: 'https://thewrap.com/media-platforms/tv/creators-annual-salary-2026-study'},
+  neoreach: {n: 'Kesenjangan monetisasi kreator', p: 'Tubefilter, mengutip NeoReach 2025', u: 'https://www.tubefilter.com/2025/07/14/creator-economy-monetization-earnings-report-gap-neoreach/amp/'},
+  lepas: {n: 'Generative AI is upending freelance work', p: 'INFORMS, studi Organization Science', u: 'https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/Generative-AI-Is-Upending-Freelance-Work-Even-Top-Performers-Aren-t-Safe'},
+  lepas2: {n: 'AI tools cause a decline in freelance work', p: 'Washington University in St. Louis', u: 'https://olin.washu.edu/about/news-and-media/news/2023/08/study-ai-tools-cause-a-decline-in-freelance-work-and-incomeat-least-in-the-short-run.php'},
+  lepas3: {n: 'Who Is AI Replacing?', p: 'Management Science', u: 'https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.2024.05420'},
+  upwork: {n: 'How Generative AI Adds Value to the Future of Work', p: 'Upwork, laporan platform sendiri', u: 'https://www.upwork.com/research/generative-ai-work-value'},
+  youtube: {n: 'Kebijakan monetisasi channel', p: 'Bantuan YouTube', u: 'https://support.google.com/youtube/answer/1311392'},
+  youtube2: {n: 'YouTube memperjelas kebijakan konten AI', p: 'TechCrunch, Juli 2026', u: 'https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/'},
+  tiktok: {n: 'About AI-generated content', p: 'Bantuan TikTok', u: 'https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content'},
+  shopee: {n: 'Shopee Video AI-Generated Content Guidelines', p: 'Bantuan Shopee Singapura', u: 'https://help.shopee.sg/portal/10/article/201777'},
+  google: {n: 'Panduan konten AI generatif', p: 'Google Search Central', u: 'https://developers.google.com/search/docs/fundamentals/using-gen-ai-content'},
+  iklan: {n: 'Kajian iklan terselubung influencer', p: 'Maliki Interdisciplinary Journal, UIN Malang', u: 'https://urj.uin-malang.ac.id/index.php/mij/article/download/34889/9087/81770'},
+  pojk: {n: 'POJK 6/2026 tentang financial influencer', p: 'OJK', u: 'https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/POJK-6-Tahun-2026-Perilaku-Penyampai-Informasi-Sektor-Jasa-Keuangan-Financial-Influencer.aspx'},
+  bpom: {n: 'Aturan penandaan, promosi, dan iklan kosmetik', p: 'BPOM', u: 'https://www.pom.go.id/siaran-pers/bpom-tegaskan-aturan-penandaan-promosi-dan-iklan-kosmetik-wajib-dilaksanakan-pelaku-usaha'},
+  pajak: {n: 'Affiliator: cuan jalan, pajak aman', p: 'Direktorat Jenderal Pajak', u: 'https://pajak.go.id/id/artikel/affiliator-cuan-jalan-pajak-aman'},
+  pajak2: {n: 'TikTok mau pungut pajak afiliator, DJP beri klarifikasi', p: 'CNBC Indonesia, 22 Desember 2026', u: 'https://www.cnbcindonesia.com/news/20261222091727-4-796219/tiktok-mau-pungut-pajak-afiliator-05-djp-beri-klarifikasi'},
+  snapboost: {n: 'Satgas PASTI hentikan Snapboost', p: 'OJK, Juli 2026', u: 'https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Hentikan-Kegiatan-Snapboost.aspx'},
+  pasti: {n: 'Waspadai penipuan menggunakan AI', p: 'Satgas PASTI, 2025', u: 'https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Imbau-Masyarakat-Waspadai-Penipuan-Menggunakan-AI.aspx'},
+}).map(([k, v]) => [k, {...v, baca: 'cuplikan', k: 'Penghasilan'}])));
