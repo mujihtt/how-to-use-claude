@@ -15,7 +15,7 @@
       <div><h3>Dilihat, tidak ditanya</h3><p>Banyak tayangan, chat sepi. Tawaran atau gambarnya tidak jelas, atau orangnya salah.</p></div>
       <div><h3>Ditanya, tidak dibeli</h3><p>Chat ramai, uang tidak masuk. Periksa kecepatan balas, ongkir, dan bukti.</p></div>
       <div><h3>Dibeli sekali, lalu hilang</h3><p>Setiap bulan mulai dari nol. Tidak ada alasan atau pengingat untuk kembali.</p></div></div>
-      <p style="margin-top:26px">Setelah menemukan bocornya, buka <a href="#celah-marketing">12 celah marketing</a> dan pilih masalah yang sama.</p></section>
+      <p style="margin-top:26px">Setelah menemukan bocornya, buka <a href="#celah-marketing">12 celah marketing</a> dan pilih masalah yang sama. Untuk langsung mengerjakannya, mulai dari <a href="#saluran">Pilih saluran</a>.</p></section>
     <section class="pita gelap"><h2>Jual pemeriksaan ini sebagai jasa</h2><p>Tawarkan audit satu halaman, bukan “jasa marketing”. Pembeli tahu persis apa yang didapat dan kapan selesainya. Harga uji: Rp250 ribu, dipotong dari biaya kalau mereka memintamu memperbaikinya.</p><div style="margin-top:18px">${kotakSalin(`Usaha: (katering rumahan). Periode: (30 hari)
 Yang melihat: (…). Yang bertanya: (…). Yang membeli: (…). Yang membeli lagi: (…)
 Laba kotor per pesanan: Rp(…). Biaya iklan: Rp(…)
