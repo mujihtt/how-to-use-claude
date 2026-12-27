@@ -1,6 +1,6 @@
 # Kitab cari uang dengan AI
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 42 bab dalam tujuh jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 46 bab dalam delapan jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
@@ -10,12 +10,13 @@ Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan
 
 ```mermaid
 flowchart LR
-  U["Cari uang"] --> P["Resep penghasilan"] --> B["Cara menyuruh"] --> D["Efektif dan efisien"] --> C["Kasus nyata"] --> A["Cara kerja AI"] --> E["Bekal"]
+  U["Cari uang"] --> M["Marketing"] --> P["Resep penghasilan"] --> B["Cara menyuruh"] --> D["Efektif dan efisien"] --> C["Kasus nyata"] --> A["Cara kerja AI"] --> E["Bekal"]
 ```
 
 | Jilid | Bab | Berkas di `bab/` |
 |---|---|---|
 | Cari uang | Pemilih ide, 20 ide jasa, penilaian cara yang sudah ramai, klien pertama, jurnal uji 7 hari, kalkulator komisi | `uang/*` `penghasilan/hitung` |
+| Marketing | Kalkulator kebocoran penjualan, 12 celah, 8 resep, cara kotor dan gantinya | `marketing/*` |
 | Resep penghasilan | 24 resep: kreator, afiliator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |
 | Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt, minta AI membuat prompt | `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` `buatkan` `buatkan-data` |
 | Efektif dan efisien | Kalkulator waktu, kalkulator biaya, pemilih fitur, agen, Claude Code, uji prompt | `pilah` `hemat` `fitur` `agen` `claude-code` `ukur` |
