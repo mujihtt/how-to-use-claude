@@ -1,6 +1,6 @@
 /* Urutan kitab. Menambah bab: buat berkasnya, muat di index.html, lalu tulis id-nya di sini. */
 const JILID = [
-  {nama: 'Cari uang', ringkas: '15 ide yang jarang ditawarkan, penilaian jujur atas cara yang sudah ramai, dan jalan ke klien pertama.', bab: ['uang', 'celah', 'celah-2', 'ramai', 'klien', 'penghasilan']},
+  {nama: 'Cari uang', ringkas: '20 ide yang jarang ditawarkan, penilaian jujur atas cara yang sudah ramai, dan jurnal untuk mencari klien pertama.', bab: ['uang', 'celah', 'celah-2', 'celah-3', 'ramai', 'klien', 'jurnal', 'penghasilan']},
   {nama: 'Resep penghasilan', ringkas: '24 prompt untuk kreator, afiliator, freelancer, dan penjual, serta aturan dan jebakannya.', bab: ['resep-kreator', 'resep-afiliasi', 'resep-freelance', 'resep-jualan', 'aturan-penghasilan']},
   {nama: 'Cara menyuruh', ringkas: 'Menyusun prompt, memperbaiki hasil, menguji mitos, dan meminta AI menuliskannya.', bab: ['anatomi', 'teknik', 'perbaiki', 'bukti', 'rakit', 'buatkan']},
   {nama: 'Efektif dan efisien', ringkas: 'Memilih tugas, menghitung biaya, memakai fitur yang tepat, dan menguji prompt.', bab: ['pilah', 'hemat', 'fitur', 'agen', 'claude-code', 'ukur']},

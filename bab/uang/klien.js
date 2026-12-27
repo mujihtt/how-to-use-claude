@@ -4,7 +4,7 @@
     id: 'klien', nama: 'Klien pertama',
     html: () => pintu('Ide tidak menghasilkan uang sebelum kamu menghubungi orang', 'Hitung berapa orang yang perlu kamu hubungi. Persentase awalnya hanya contoh. Ganti setelah punya catatan sendiri.',
       `<div class="kertas dua" style="gap:22px 32px"><div style="display:grid;gap:10px">
-        ${[['target', 'Target sebulan', 500, 10000, 250, 2000], ['harga', 'Bayaran per klien', 100, 3000, 50, 500], ['balas', 'Yang membalas', 5, 60, 5, 20], ['jadi', 'Pembalas yang jadi membayar', 5, 60, 5, 20]]
+        ${[['target', 'Target sebulan', 500, 10000, 250, 2000], ['harga', 'Bayaran per klien', 50, 3000, 50, 500], ['balas', 'Yang membalas', 1, 100, 1, 20], ['jadi', 'Pembalas yang jadi membayar', 1, 100, 1, 20]]
           .map(([k, j, a, b, c, v]) => `<div><label for="l-${k}">${j} <output id="lo-${k}"></output></label><input type="range" id="l-${k}" min="${a}" max="${b}" step="${c}" value="${v}"></div>`).join('')}</div>
         <div aria-live="polite"><h3>Orang yang perlu dihubungi</h3><span class="angka" id="l-hasil" style="font-size:clamp(40px,5vw,64px)"></span><p id="l-hari" style="margin:8px 0 18px"></p><div id="l-corong"></div><p id="l-saran" style="margin-top:16px"></p></div></div>`) + `
     <section class="pita"><h2>Rencana tujuh hari</h2><ol class="alir">
@@ -13,7 +13,7 @@
       <li><h3>Hari 3: daftar 30 nama</h3><p>Usaha yang masalahnya terlihat dari luar, bukan daftar nomor belian.</p></li>
       <li><h3>Hari 4 dan 5: hubungi</h3><p>Lima belas orang sehari. Datangi langsung kalau dekat.</p></li>
       <li><h3>Hari 6: susul sekali</h3><p>Satu pesan susulan. Kalau tetap diam, berhenti.</p></li>
-      <li><h3>Hari 7: kerjakan</h3><p>Tagih uang muka, selesaikan yang kecil, minta izin memakai hasilnya sebagai contoh.</p></li></ol></section>
+      <li><h3>Hari 7: kerjakan</h3><p>Tagih uang muka, selesaikan yang kecil, minta izin memakai hasilnya sebagai contoh.</p></li></ol><p style="margin-top:22px">Catat setiap orang di <a href="#jurnal">Jurnal uji 7 hari</a>. Angkanya bisa langsung dipakai di kalkulator di atas.</p></section>
     <section class="pita lembut"><h2>Pesan pertama</h2><div class="ps">${kotak('Halo Kak, perkenalkan saya Rudi. Saya menyediakan jasa AI untuk membantu bisnis Kakak berkembang pesat. Berminat? Harga promo hari ini saja.', 'Mudah diabaikan')}
       ${kotakSalin(`Halo Bu Rina, saya (nama), tinggal di (Sukun).
 Kemarin saya mencari bengkel di Maps. Bengkel Ibu tertulis tutup hari Sabtu, padahal saya lewat dan buka.

@@ -11,7 +11,7 @@
       <div><h3>Yang mudah dibuat akan murah</h3><p>Kalau AI membuatnya dalam semenit, klienmu juga bisa. Jual pemeriksaan, izin, wawancara, dan tanggung jawab.</p></div>
       <div><h3>Bagian membosankan jarang direbut</h3><p>Nota, stok, jam buka, dan chat tidak menarik untuk dijadikan konten. Karena itu pesaingnya sedikit.</p></div>
       <div><h3>Tidak ada hasil yang dijamin</h3><p>Sebagian ide akan gagal. Batasi kerugiannya: tujuh hari, tanpa utang, tanpa membeli kelas dulu.</p></div></div></section>
-    <section class="pita lembut"><h2>Lima tempat uang bersembunyi</h2><p>Lima belas ide di kitab ini ditemukan dengan pola berikut. Pakai untuk menemukan milikmu sendiri, karena ide terbaik ada di lingkungan yang hanya kamu kenal.</p>
+    <section class="pita lembut"><h2>Lima tempat uang bersembunyi</h2><p>Dua puluh ide di kitab ini ditemukan dengan pola berikut. Pakai untuk menemukan milikmu sendiri, karena ide terbaik ada di lingkungan yang hanya kamu kenal.</p>
       <div class="petak" style="margin-top:26px">
       <div><h3>Pekerjaan yang selalu ditunda</h3><p>Dengarkan kalimat “nanti saja kalau sempat”. Itu daftar belanja yang belum ada penjualnya.</p></div>
       <div><h3>Aturan dan tenggat baru</h3><p>Setiap kewajiban baru membuat ribuan orang butuh bantuan yang sama. Cek aturannya langsung, karena tenggat sering berubah.</p></div>
@@ -34,7 +34,7 @@ Lalu tulis 5 celah. Untuk tiap celah:
 - Alasan paling kuat ide ini gagal
 
 Urutkan menurut seberapa cepat saya bisa tahu orang mau membayar. Tandai semua yang masih dugaan. Jangan menulis perkiraan penghasilan.`)}</section>
-    <section class="pita"><h2>Isi kitab</h2><p>Kalau hanya punya satu jam, baca satu ide, lalu langsung ke bab Klien pertama. Bab cara menyuruh AI bisa menyusul saat hasilnya belum memuaskan.</p><div class="petak" id="peta" style="margin-top:26px"></div></section>`,
+    <section class="pita"><h2>Isi kitab</h2><p>Kalau hanya punya satu jam, baca satu ide, lalu langsung ke bab Klien pertama dan Jurnal uji. Bab cara menyuruh AI bisa menyusul saat hasilnya belum memuaskan.</p><div class="petak" id="peta" style="margin-top:26px"></div></section>`,
     mulai(akar) {
       const $ = s => akar.querySelector(s), pilih = ambil('celah', {p: [], c: null});
       const gambar = () => {

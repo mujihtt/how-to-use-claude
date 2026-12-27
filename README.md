@@ -1,6 +1,6 @@
 # Kitab cari uang dengan AI
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 40 bab dalam tujuh jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 42 bab dalam tujuh jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
@@ -15,7 +15,7 @@ flowchart LR
 
 | Jilid | Bab | Berkas di `bab/` |
 |---|---|---|
-| Cari uang | Pemilih ide, 15 ide jasa, penilaian cara yang sudah ramai, klien pertama, kalkulator komisi | `uang/*` `penghasilan/hitung` |
+| Cari uang | Pemilih ide, 20 ide jasa, penilaian cara yang sudah ramai, klien pertama, jurnal uji 7 hari, kalkulator komisi | `uang/*` `penghasilan/hitung` |
 | Resep penghasilan | 24 resep: kreator, afiliator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |
 | Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt, minta AI membuat prompt | `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` `buatkan` `buatkan-data` |
 | Efektif dan efisien | Kalkulator waktu, kalkulator biaya, pemilih fitur, agen, Claude Code, uji prompt | `pilah` `hemat` `fitur` `agen` `claude-code` `ukur` |
@@ -36,7 +36,7 @@ Tolok ukur  : syarat yang bisa dicek
 
 ## Mengubah isi
 
-- **Menambah ide:** tambahkan satu objek di `bab/uang/celah-usaha.js` atau `bab/uang/celah-keahlian.js`. Bentuknya dijelaskan di `bab/uang/tampilan.js`, dan pemilih di bab pertama ikut diperbarui.
+- **Menambah ide:** tambahkan satu objek di salah satu `bab/uang/celah-*.js`. Bentuknya dijelaskan di `bab/uang/tampilan.js`, dan pemilih di bab pertama ikut diperbarui.
 - **Menambah resep:** tambahkan satu objek di `bab/resep/<bidang>.js` atau `bab/penghasilan/<bidang>.js`. Bentuknya dijelaskan di `bab/resep/tampilan.js`.
 - **Menambah bab:** buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`, muat di `index.html`, lalu tulis id-nya di `js/susunan.js`.
 - **Menambah sumber:** isi salah satu `js/sumber*.js`, lalu panggil `rujuk('kunci')` di bab yang memakainya.
