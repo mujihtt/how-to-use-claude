@@ -1,7 +1,9 @@
 /* Pintu kulkas: kepala setiap bab. */
 .pintu{position:relative;background:var(--pintu);color:var(--pintu-ink);padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(36px,5vw,68px);border-bottom:10px solid var(--pintu-tua)}
 .pintu>div{max-width:1240px;margin-inline:auto;display:grid;gap:28px clamp(28px,4vw,60px)}
+.pintu{--tautan:var(--pintu-ink)}
 .pintu h1{margin-bottom:14px}
+.pintu h2{font-size:28px}
 .pintu p{font-size:18px;max-width:52ch}
 .pintu :where(small,.kecil){color:inherit}
 @media(min-width:900px){
@@ -30,6 +32,7 @@ button.m[aria-pressed=true]{background:var(--kuning)}
 
 /* Kertas catatan di atas pintu: tempat kontrol dan hasil. */
 .kertas{background:light-dark(#fff,#2a1025);color:var(--ink);border-radius:6px;padding:clamp(16px,2.4vw,26px);box-shadow:0 6px 0 #2a0d2440}
+.kertas{--tautan:light-dark(#b02a1c,#ff9c8c)}
 .kertas :where(small,.kecil){color:var(--redup)}
 .kertas p{font-size:16px}
 .gelap .kertas{--garis:light-dark(#e6dae2,#5b3850);--redup:light-dark(#6a4d63,#c9aebf);--tautan:light-dark(#b02a1c,#ff9c8c)}
@@ -78,6 +81,14 @@ button.b:hover i{background:var(--kuning)}
 .gelap .alir>li{background:#43203b}
 
 @media(min-width:1000px){.alir:has(>:nth-child(7):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}.alir>:nth-child(7):last-child{grid-column:span 2}}
+
+/* Temuan: angka besar, penjelasan, pelajaran. */
+.temuan{border-top:2px solid var(--ink);padding:22px 0;display:grid;gap:10px 36px}
+.gelap .temuan{border-color:#fbeee8}
+@media(min-width:860px){.temuan{grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr)}}
+.temuan small{display:block;margin-top:8px}
+.vonis{display:inline-block;font:600 15px/1 var(--judul);padding:7px 10px;border-radius:3px;background:var(--lembut);margin-bottom:8px}
+.vonis.ya{background:var(--kuning);color:#2a0d24}.vonis.tidak{background:#d94838;color:#fff}
 
 table{width:100%;border-collapse:collapse}
 th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--garis)}

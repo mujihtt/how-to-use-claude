@@ -2,8 +2,8 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<title>Belajar prompting AI</title>
-<meta name="claude:search" content="Tutorial interaktif berbahasa Indonesia tentang cara kerja AI (LLM) dan cara menulis prompt. Pembaca memainkan model bahasa mini, memotong teks jadi token, mensimulasikan kuota, merakit prompt, dan mengerjakan kuis. Tampilannya seperti pintu kulkas merah koral dengan magnet kata. Nama lain: panduan prompt engineering, belajar Claude, kursus prompting pemula.">
+<title>Kitab prompting AI</title>
+<meta name="claude:search" content="Kitab interaktif berbahasa Indonesia tentang cara kerja AI dan cara memakainya: 28 bab dalam lima jilid, berisi simulasi token dan kuota, 12 teknik prompt, studi kasus bersumber, 30 resep per bidang, kalkulator biaya dan waktu, serta kuis. Tampilannya seperti pintu kulkas merah koral dengan magnet kata. Nama lain: panduan prompt engineering, belajar Claude, kursus prompting.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=Gabarito:wght@500;600;800&display=swap">
@@ -11,13 +11,15 @@
 <link rel="stylesheet" href="css/komponen.css">
 </head>
 <body>
-<nav id="nav" class="scroll" aria-label="Daftar bab"></nav>
+<nav id="nav" aria-label="Daftar bab"></nav>
 <main id="isi" tabindex="-1"><noscript><p style="padding:24px">Tutorial ini interaktif dan membutuhkan JavaScript.</p></noscript></main>
 
 <!-- Alat bersama -->
 <script src="js/alat.js"></script>
+<script src="js/susunan.js"></script>
+<script src="js/sumber.js"></script>
 <script src="js/model-mini.js"></script>
-<!-- Satu berkas per bab. Urutan di sini adalah urutan bab. -->
+<!-- Satu berkas per bab. Urutan tampil diatur di js/susunan.js -->
 <script src="bab/mulai.js"></script>
 <script src="bab/alur.js"></script>
 <script src="bab/token.js"></script>
@@ -26,13 +28,29 @@
 <script src="bab/anatomi.js"></script>
 <script src="bab/teknik.js"></script>
 <script src="bab/perbaiki.js"></script>
+<script src="bab/bukti.js"></script>
 <script src="bab/rakit-data.js"></script>
 <script src="bab/rakit.js"></script>
+<script src="bab/kasus.js"></script>
+<script src="bab/gagal.js"></script>
+<script src="bab/resep/tampilan.js"></script>
+<script src="bab/resep/usaha.js"></script>
+<script src="bab/resep/kantor.js"></script>
+<script src="bab/resep/belajar.js"></script>
+<script src="bab/resep/kode.js"></script>
+<script src="bab/resep/harian.js"></script>
+<script src="bab/pilah.js"></script>
+<script src="bab/hemat.js"></script>
+<script src="bab/fitur.js"></script>
 <script src="bab/agen.js"></script>
+<script src="bab/claude-code.js"></script>
+<script src="bab/ukur.js"></script>
 <script src="bab/aman.js"></script>
 <script src="bab/kuis.js"></script>
 <script src="bab/kamus.js"></script>
-<!-- Penyambung bab, dimuat terakhir -->
+<script src="bab/isi.js"></script>
+<script src="bab/sumber.js"></script>
+<!-- Dimuat terakhir -->
 <script src="js/app.js"></script>
 </body>
 </html>

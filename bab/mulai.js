@@ -25,7 +25,8 @@ bab({
     <p>Model di atas hanya menghitung urutan kata. Model besar seperti Claude dilatih pada teks dalam jumlah sangat besar, menimbang seluruh percakapan sekaligus, lalu dilatih lagi agar mengikuti instruksi. Kemampuannya jauh melampaui hitungan kata, tetapi prinsip untukmu tetap sama: yang tidak kamu tulis akan ditebak.</p>
   </section>
   <section class="pita">
-    <h2>Peta belajar</h2>
+    <h2>Peta kitab</h2>
+    <p>Punya 15 menit? Baca Anatomi prompt, lalu Rakit prompt. Ingin hasil hari ini? Buka resep sesuai bidangmu. Ingin paham dari dasar? Lanjutkan berurutan.</p>
     <div class="petak" id="peta"></div>
   </section>`,
 
@@ -68,13 +69,8 @@ bab({
         else tambah(ModelMini.undi(ModelMini.tebak(kata, +$('#lihat').value, +$('#suhu').value).daftar));
       }
     };
-    const KEL = [
-      ['Cara kerja', ['alur', 'token', 'latih', 'konteks'], 'Apa yang terjadi di balik layar, termasuk kenapa kuota cepat habis.'],
-      ['Cara menyuruh', ['anatomi', 'teknik', 'perbaiki', 'rakit'], 'Menyusun prompt, memperbaiki hasil, dan merakit prompt milikmu.'],
-      ['Pakai dengan matang', ['agen', 'aman', 'kuis', 'kamus'], 'AI yang bekerja sendiri, batas aman, latihan, dan daftar istilah.'],
-    ];
-    $('#peta').innerHTML = KEL.map(([n, ids, t]) => `<div><h3>${n}</h3><p>${t}</p><div class="papan">${
-      ids.map(id => `<a class="m k s" href="#${id}">${DAFTAR_BAB.find(b => b.id === id).nama}</a>`).join('')}</div></div>`).join('');
+    $('#peta').innerHTML = JILID.map(j => `<div><h3>${j.nama}</h3><p>${j.ringkas}</p><div class="papan">${
+      j.bab.map(id => `<a class="m k s" href="#${id}">${cariBab(id).nama}</a>`).join('')}</div></div>`).join('');
     gambar();
     return () => { akar.onclick = akar.oninput = null; };
   },

@@ -8,10 +8,14 @@
     ['AI memberi kutipan buku lengkap dengan halamannya. Langkahmu?', ['Langsung pakai, karena detail', 'Tanya “yakin?”', 'Buka sumber aslinya'], 2, 'Detail yang meyakinkan pun bisa hasil tebakan. “Yakin?” bukan pemeriksaan.'],
     ['Mana tolok ukur yang paling berguna?', ['“Harus berkualitas”', '“Setiap angka sama dengan yang ada di tabel”', '“Kerjakan sebaik mungkin”'], 1, 'Syarat harus bisa dicek, oleh kamu maupun AI.'],
     ['Lima koreksi sudah kamu kirim dan hasilnya makin kacau. Apa yang sebaiknya dilakukan?', ['Kirim koreksi keenam', 'Mulai obrolan baru dengan hasil terbaik dan syarat yang lengkap', 'Ulangi prompt pertama'], 1, 'Riwayat penuh percobaan gagal ikut memengaruhi jawaban berikutnya.'],
+    ['Cara apa yang terbukti membantu saat menanyakan dokumen panjang?', ['Mengancam AI', 'Menaruh pertanyaan setelah dokumen', 'Menulis “kamu pakar dunia”'], 1, 'Ancaman tidak menaikkan akurasi secara berarti, dan peran pakar tidak konsisten.'],
+    ['Tugas mana yang paling layak diserahkan ke AI?', ['Sering, membosankan, dan mudah dicek', 'Jarang, penting, dan sulit dicek', 'Keputusan medis'], 0, 'Hitung juga waktu untuk memeriksa. Kalau pemeriksaannya lama, untungnya hilang.'],
+    ['Kamu selalu menempel aturan toko yang sama di tiap obrolan. Solusinya?', ['Obrolan yang tidak pernah diganti', 'Menyimpannya di Project', 'Menghafalnya'], 1, 'Project menyimpan pengetahuan latar. Skill menyimpan cara kerja.'],
+    ['Promptmu berhasil sekali. Langkah berikutnya?', ['Langsung pakai untuk 500 data', 'Uji pada beberapa kasus, termasuk yang aneh', 'Buat lebih panjang'], 1, 'Satu keberhasilan bisa kebetulan. Lima kasus berbeda lebih jujur.'],
   ];
   bab({
     id: 'kuis', nama: 'Kuis dan latihan',
-    html: () => pintu('Delapan pertanyaan untuk menguji pemahamanmu', 'Penjelasannya muncul begitu kamu menjawab. Jawabanmu tersimpan di peramban ini.',
+    html: () => pintu('Dua belas pertanyaan untuk menguji pemahamanmu', 'Penjelasannya muncul begitu kamu menjawab. Jawabanmu tersimpan di peramban ini.',
       `<div class="kertas"><span class="angka" id="k-skor" style="font-size:clamp(48px,8vw,84px)"></span><p id="k-ket" style="font-size:18px;margin-top:10px"></p><button type="button" class="t" id="k-ulang" style="margin-top:14px">Ulangi kuis</button></div>`) + `
     <section class="pita"><div class="dua" id="k-soal"></div></section>
     <section class="pita gelap">
@@ -36,7 +40,7 @@
         $('#k-skor').textContent = `${benar} dari ${SOAL.length}`;
         $('#k-ket').textContent = !isi.length ? 'Belum ada jawaban. Mulai dari pertanyaan pertama.'
           : isi.length < SOAL.length ? `Benar sejauh ini. Sisa ${SOAL.length - isi.length} pertanyaan.`
-          : benar >= 7 ? 'Kamu sudah siap. Lanjutkan dengan latihan tujuh hari.' : 'Baca penjelasan pada soal yang meleset, lalu coba lagi.';
+          : benar >= 10 ? 'Kamu sudah siap. Lanjutkan dengan latihan tujuh hari.' : 'Baca penjelasan pada soal yang meleset, lalu coba lagi.';
         $('#k-soal').innerHTML = SOAL.map(([q, o, b, p], i) => {
           const j = jwb[i], sudah = j !== undefined;
           return `<div><h3>${q}</h3><div style="display:grid;gap:8px;margin:12px 0">${o.map((x, n) =>

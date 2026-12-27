@@ -1,6 +1,6 @@
-# Belajar prompting AI
+# Kitab prompting AI
 
-Tutorial interaktif berbahasa Indonesia tentang cara kerja AI dan cara menyuruhnya dengan baik. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia tentang cara kerja AI, cara menyuruhnya, dan cara memakainya secara efektif dan efisien. Isinya 28 bab dalam lima jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Cara membuka:** unduh repo ini lalu buka `index.html` di peramban. Tidak ada yang perlu dipasang.
 
@@ -8,24 +8,16 @@ Tutorial interaktif berbahasa Indonesia tentang cara kerja AI dan cara menyuruhn
 
 ```mermaid
 flowchart LR
-  A["Cara kerja<br>alur, token, pelatihan, konteks"] --> B["Cara menyuruh<br>anatomi, teknik, perbaikan"] --> C["Praktik<br>rakit prompt, agen, keamanan, kuis"]
+  A["Cara kerja AI"] --> B["Cara menyuruh"] --> C["Kasus nyata"] --> D["Efektif dan efisien"] --> E["Bekal"]
 ```
 
-| Bab | Isi | Berkas |
+| Jilid | Bab | Berkas di `bab/` |
 |---|---|---|
-| Mulai | Model bahasa mini yang menebak kata | `bab/mulai.js` |
-| Alur jawaban | Attention dan lima langkah menjawab | `bab/alur.js` |
-| Token | Pemotong teks dan perkiraan panjang | `bab/token.js` |
-| Cara AI belajar | Pelatihan, halusinasi, batas pengetahuan | `bab/latih.js` |
-| Konteks dan kuota | Simulasi pemakaian token dan cara berhemat | `bab/konteks.js` |
-| Anatomi prompt | Enam bagian prompt, ditempel satu per satu | `bab/anatomi.js` |
-| 12 teknik | Contoh lemah dan kuat, siap disalin | `bab/teknik.js` |
-| Perbaiki hasil | Gejala, penyebab, kalimat perbaikan | `bab/perbaiki.js` |
-| Rakit prompt | Perakit prompt dengan 8 templat | `bab/rakit.js`, `bab/rakit-data.js` |
-| AI yang bekerja | Menyuruh agen dan memilih model | `bab/agen.js` |
-| Pakai dengan aman | Prompt injection dan data pribadi | `bab/aman.js` |
-| Kuis dan latihan | 8 soal dan latihan 7 hari | `bab/kuis.js` |
-| Kamus | 17 istilah | `bab/kamus.js` |
+| Cara kerja AI | Mulai, alur jawaban, token, cara AI belajar, konteks dan kuota | `mulai` `alur` `token` `latih` `konteks` |
+| Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt | `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` |
+| Kasus nyata | Hasil terukur, kegagalan mahal, 30 resep: usaha, kantor, belajar, kode, harian | `kasus` `gagal` `resep/*` |
+| Efektif dan efisien | Kalkulator waktu, kalkulator biaya, pemilih fitur, agen, Claude Code, uji prompt | `pilah` `hemat` `fitur` `agen` `claude-code` `ukur` |
+| Bekal | Keamanan dan aturan Indonesia, kuis, kamus, pencarian, sumber | `aman` `kuis` `kamus` `isi` `sumber` |
 
 ## Prompt dalam satu menit
 
@@ -38,17 +30,16 @@ Format      : bentuk, panjang, bagian wajib
 Tolok ukur  : syarat yang bisa dicek
 ```
 
-## Menambah bab
+## Mengubah isi
 
-1. Buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`. Contoh paling sederhana: `bab/latih.js`.
-2. Daftarkan di `index.html`. Urutan `<script>` menentukan urutan bab.
+- **Menambah resep:** tambahkan satu objek di `bab/resep/<bidang>.js`. Bentuknya dijelaskan di `bab/resep/tampilan.js`.
+- **Menambah bab:** buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`, muat di `index.html`, lalu tulis id-nya di `js/susunan.js`.
+- **Menambah sumber:** isi `js/sumber.js`, lalu panggil `rujuk('kunci')` di bab yang memakainya.
 
-Alat bersama ada di `js/alat.js`, perpindahan bab di `js/app.js`, tampilan di `css/`.
+Alat bersama ada di `js/alat.js`, perpindahan bab di `js/app.js`, tampilan di `css/`. Setiap berkas dijaga di bawah 10 KB.
 
 ## Sumber
 
-- [Prompting best practices, Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
-- [Glosarium Anthropic](https://platform.claude.com/docs/en/about-claude/glossary)
-- [Usage limit best practices, Pusat Bantuan Claude](https://support.claude.com/en/articles/9797557-usage-limit-best-practices)
+Semua sumber tercatat di `js/sumber.js` dan tampil di bab Sumber, lengkap dengan keterangan mana yang dibaca langsung dan mana yang hanya dibaca lewat kutipan hasil pencarian. Angka dari kisah pelanggan adalah klaim perusahaan sendiri. Resep dan contoh ditulis untuk kitab ini.
 
 Tombol "Coba ke Claude" hanya muncul saat halaman dibuka sebagai artifact di claude.ai.
