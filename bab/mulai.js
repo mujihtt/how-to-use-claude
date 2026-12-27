@@ -26,7 +26,7 @@ bab({
   </section>
   <section class="pita">
     <h2>Peta kitab</h2>
-    <p>Punya 15 menit? Baca Anatomi prompt, lalu Rakit prompt. Ingin hasil hari ini? Buka resep sesuai bidangmu. Ingin paham dari dasar? Lanjutkan berurutan.</p>
+    <p>Punya 15 menit? Baca Anatomi prompt, lalu Rakit prompt. Malas menulis prompt? Minta AI membuatnya. Ingin hasil hari ini? Buka resep sesuai bidangmu. Ingin paham dari dasar? Lanjutkan berurutan.</p>
     <div class="petak" id="peta"></div>
   </section>`,
 

@@ -16,6 +16,7 @@
     ['Konversi', 'Persentase orang yang melakukan tindakan yang diharapkan, misalnya membeli setelah mengeklik.', 'penghasilan'],
     ['LLM', 'Large language model, model bahasa besar yang menjadi mesin di balik chat AI.', 'mulai'],
     ['MCP', 'Protokol terbuka untuk menghubungkan AI dengan data dan alat lain.', 'fitur'],
+    ['Meta prompting', 'Menyuruh AI menulis, mengkritik, atau memperbaiki prompt untukmu.', 'buatkan'],
     ['Prompt', 'Semua yang kamu berikan ke AI: perintah, konteks, contoh, dan bahan.', 'anatomi'],
     ['Prompt injection', 'Perintah yang diselipkan di dokumen atau situs untuk membajak AI.', 'aman'],
     ['RAG', 'Mencari dokumen yang relevan dulu, lalu menyertakannya ke prompt agar jawaban bersumber.', 'latih'],

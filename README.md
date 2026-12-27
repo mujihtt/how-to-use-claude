@@ -1,6 +1,6 @@
 # Kitab prompting AI
 
-Kitab interaktif berbahasa Indonesia tentang cara kerja AI, cara menyuruhnya, dan cara memakainya secara efektif dan efisien. Isinya 34 bab dalam enam jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia tentang cara kerja AI, cara menyuruhnya, dan cara memakainya secara efektif dan efisien. Isinya 35 bab dalam enam jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Cara membuka:** unduh repo ini lalu buka `index.html` di peramban. Tidak ada yang perlu dipasang.
 
@@ -14,7 +14,7 @@ flowchart LR
 | Jilid | Bab | Berkas di `bab/` |
 |---|---|---|
 | Cara kerja AI | Mulai, alur jawaban, token, cara AI belajar, konteks dan kuota | `mulai` `alur` `token` `latih` `konteks` |
-| Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt | `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` |
+| Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt, minta AI membuat prompt | `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` `buatkan` `buatkan-data` |
 | Kasus nyata | Hasil terukur, kegagalan mahal, 30 resep: usaha, kantor, belajar, kode, harian | `kasus` `gagal` `resep/*` |
 | Penghasilan | Kalkulator komisi, 24 resep: kreator, afiliator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |
 | Efektif dan efisien | Kalkulator waktu, kalkulator biaya, pemilih fitur, agen, Claude Code, uji prompt | `pilah` `hemat` `fitur` `agen` `claude-code` `ukur` |
@@ -37,7 +37,7 @@ Tolok ukur  : syarat yang bisa dicek
 - **Menambah bab:** buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`, muat di `index.html`, lalu tulis id-nya di `js/susunan.js`.
 - **Menambah sumber:** isi `js/sumber.js` atau `js/sumber-penghasilan.js`, lalu panggil `rujuk('kunci')` di bab yang memakainya.
 
-Alat bersama ada di `js/alat.js`, perpindahan bab di `js/app.js`, tampilan di `css/`. Setiap berkas dijaga di bawah 10 KB.
+Alat bersama ada di `js/alat.js`, tombol Claude di `js/claude.js`, perpindahan bab di `js/app.js`, tampilan di `css/`. Setiap berkas dijaga di bawah 10 KB.
 
 ## Sumber
 

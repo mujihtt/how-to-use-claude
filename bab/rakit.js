@@ -45,15 +45,14 @@
           <div class="baris"><button type="button" class="t" id="r-tag" aria-pressed="false">Pakai tag</button><span class="kecil">Tag berguna bila bahannya panjang.</span></div>
           <div class="kotak baik"><strong>Prompt siap pakai</strong><pre id="r-hasil"></pre><button type="button" class="salin">Salin</button></div>
           <div id="r-saran" aria-live="polite"></div>
-          <div id="r-coba" hidden><button type="button" class="t u" id="r-kirim">Coba ke Claude</button> <button type="button" class="t" id="r-stop" hidden>Hentikan</button>
-            <p class="kecil" style="margin-top:8px">Memakai kuota akun Claude milikmu. Jangan sertakan data rahasia.</p><div class="kotak" id="r-jwb" hidden><strong>Jawaban Claude</strong><pre></pre></div></div>
+          ${kotakClaude('r-coba', 'Coba ke Claude')}
         </div>
       </div>
     </section>`,
 
     mulai(akar) {
       const $ = s => akar.querySelector(s), form = $('#r-form');
-      let tag = ambil('rakit-tag', false), batal = null, hidup = true;
+      let tag = ambil('rakit-tag', false);
       const baca = () => Object.fromEntries(KOLOM.map(([k]) => [k, $('#r-' + k).value]));
       const isi = v => { for (const [k] of KOLOM) $('#r-' + k).value = v[k] || ''; };
       const gambar = () => {
@@ -66,32 +65,16 @@
       isi(ambil('rakit', TEMPLAT[0])); gambar();
       form.oninput = gambar; form.onsubmit = e => e.preventDefault();
 
-      let sample = null;
-      window.claude?.use?.('sample').then(s => { sample = s; if (s && hidup) $('#r-coba').hidden = false; }).catch(() => {});
-      const kirim = async () => {
-        const v = baca(), kotakJ = $('#r-jwb'), pre = kotakJ.querySelector('pre'), tb = $('#r-kirim');
-        kotakJ.hidden = false;
-        if (!v.tugas.trim()) { pre.textContent = 'Isi kolom Tugas dulu.'; return; }
-        const kendali = batal = new AbortController(); tb.disabled = true; $('#r-stop').hidden = false; pre.textContent = 'Menunggu jawaban…';
-        try {
-          const r = await sample(susun(v, tag), {signal: kendali.signal, modelTier: 'default', onText: ({text}) => { pre.textContent = text; }});
-          pre.textContent = r.text + (r.truncated ? '\n\n(Jawaban terpotong karena terlalu panjang.)' : '');
-        } catch (e) {
-          pre.textContent = kendali.signal.aborted ? (e?.text || 'Dihentikan.')
-            : e?.code === 'rate_limited' ? 'Batas pemakaian tercapai. Coba lagi nanti.'
-            : e?.code === 'not_granted' ? 'Izin tidak diberikan. Kamu tetap bisa menyalin promptnya.'
-            : 'Claude belum bisa menjawab. Salin promptnya dan coba langsung di aplikasi.';
-          if (e?.code === 'not_granted') tb.hidden = true;
-        } finally { tb.disabled = false; $('#r-stop') && ($('#r-stop').hidden = true); }
-      };
+      const lepas = pasangClaude($('#r-coba'), () => {
+        const v = baca();
+        return v.tugas.trim() ? {teks: susun(v, tag)} : {galat: 'Isi kolom Tugas dulu.'};
+      });
       akar.onclick = e => {
         const t = e.target.closest('button'); if (!t) return;
         if (t.dataset.i) { isi(TEMPLAT[t.dataset.i] || {}); gambar(); $('#r-tugas').focus({preventScroll: t.dataset.i !== '-1'}); }
         else if (t.id === 'r-tag') { tag = !tag; gambar(); }
-        else if (t.id === 'r-kirim') kirim();
-        else if (t.id === 'r-stop') batal?.abort();
       };
-      return () => { hidup = false; batal?.abort(); akar.onclick = null; };
+      return () => { lepas(); akar.onclick = null; };
     },
   });
 }
