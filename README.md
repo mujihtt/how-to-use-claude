@@ -1,4 +1,4 @@
-# Kitab cari uang dengan AI
+# KitabKu
 
 Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 65 bab dalam sembilan jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
