@@ -25,12 +25,14 @@
       ['32% dan 73%', 'Dalam percobaan, pengaruh sebuah cerita berkurang 32% setelah sehari. Pengaruh angka statistik berkurang 73%.', 'Kalau ingin diingat, letakkan angkamu di dalam cerita.', 'ceritaingat'],
       ['Jelas dulu', 'Pembicara mengira pendengar lebih suka cerita yang benar-benar baru. Ternyata cerita tentang hal yang sudah dikenal lebih dinikmati, karena cerita baru sering bolong informasinya.', 'Beri tahu siapa, di mana, dan apa yang dipertaruhkan. Penelitiannya kecil: 90 mahasiswa Harvard.', 'ceritabaru'],
       ['0,82 dan 0,25', 'Pada pelajar, belajar cara merencanakan dan merevisi berpengaruh lebih besar (0,82) daripada mempelajari contoh tulisan bagus (0,25).', 'Membaca saja tidak cukup. Tulis, lalu perbaiki. Penelitiannya tentang mutu tulisan pelajar, bukan khusus cerpen.', 'ceritalatih'],
-      ['Mirip semua', 'Penulis yang diberi ide AI menghasilkan cerita yang dinilai lebih bagus, terutama penulis yang kurang kreatif. Namun cerita mereka menjadi lebih mirip satu sama lain.', 'Kalau yang kamu mau adalah kemampuanmu sendiri, tulis dulu, baru minta masukan AI.', 'ceritaai'],
+      ['Mirip semua', 'Penulis yang diberi ide AI menghasilkan cerita yang dinilai lebih bagus, terutama penulis yang kurang kreatif. Namun cerita mereka menjadi lebih mirip satu sama lain.', 'Kalau yang kamu mau adalah kemampuanmu sendiri, tulis dulu, baru <a href="#cerita-ai">minta masukan AI</a>.', 'ceritaai'],
     ].map(([a, t, p, s]) => `<div class="temuan"><div><span class="angka" style="font-size:clamp(26px,3vw,38px)">${a}</span></div><div><p>${t}</p>${rujuk(s)}</div><p><strong>Untukmu:</strong> ${p}</p></div>`).join('')}</section>
     <section class="pita lembut"><h2>Mulai dari mana?</h2><ol class="alir">
-      <li><h3><a href="#cerita-lisan">Bercerita langsung</a></h3><p>Untuk obrolan, wawancara, dan rapat. Ada pengatur waktu 60 detik.</p></li>
+      <li><h3><a href="#cerita-lisan">Bercerita langsung</a></h3><p>Untuk obrolan, wawancara, dan rapat. Lanjutkan ke <a href="#cerita-suara">suara dan jeda</a>, lalu <a href="#cerita-bentuk">lucu, haru, seram, dan dongeng</a>.</p></li>
       <li><h3><a href="#cerpen">Baca 3 cerita pendek</a></h3><p>Baca utuh dulu, lalu buka bedahannya.</p></li>
-      <li><h3><a href="#cerpen-tulis">Tulis ceritamu</a></h3><p>Dari enam pertanyaan sampai naskah yang sudah direvisi.</p></li>
+      <li><h3><a href="#cerpen-tulis">Tulis ceritamu</a></h3><p>Dari enam pertanyaan sampai naskah pertama. Lihat juga <a href="#cerita-revisi">satu naskah yang diperbaiki lima kali</a>.</p></li>
+      <li><h3><a href="#cerita-tegang">Perdalam satu alat</a></h3><p>Rasa penasaran, <a href="#cerita-dialog">dialog</a>, atau <a href="#cerita-sudut">sudut pandang dan tokoh</a>.</p></li>
+      <li><h3><a href="#cerita-ai">Minta bantuan AI</a></h3><p>AI yang bertanya, kamu yang bercerita. Ada <a href="#resep-cerita">dua belas prompt</a>.</p></li>
       <li><h3><a href="#latihan-cerita">Latihan cerita 30 hari</a></h3><p>Sepuluh menit sehari. Tulisanmu tersimpan di browser ini saja.</p></li></ol></section>`,
     mulai(akar) {
       const $ = s => akar.querySelector(s); let i = 0;

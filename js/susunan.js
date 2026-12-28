@@ -47,11 +47,13 @@ const JILID = [
       ['Bukti di lapangan', 'Yang berhasil dan yang mahal kesalahannya.', ['kasus', 'gagal']],
       ['Keamanan', 'Melindungi data, bot, dan namamu.', ['aman', 'terlarang', 'uji-bot']],
       ['Latihan dan rujukan', 'Uji pemahaman atau cari asal angkanya.', ['kuis', 'kamus', 'sumber']]]},
-  {id: 'bagian-cerita', nama: 'Bercerita', judul: 'Kemampuan untuk dirimu sendiri', ringkas: 'Bercerita langsung, menulis cerita pendek, dan berlatih setiap hari.',
-    pintas: [['Sering kehabisan kata saat mengobrol', 'cerita-lisan'], ['Ingin menulis cerita pendek', 'cerpen'], ['Punya sepuluh menit sehari', 'latihan-cerita']],
+  {id: 'bagian-cerita', nama: 'Bercerita', judul: 'Kemampuan untuk dirimu sendiri', ringkas: 'Bercerita langsung, menulis cerita pendek, dan berlatih sendiri atau dengan bantuan AI.',
+    pintas: [['Sering kehabisan kata saat mengobrol', 'cerita-lisan'], ['Ingin menulis cerita pendek', 'cerpen'], ['Ingin dibantu AI tanpa diambil alih', 'cerita-ai'], ['Punya sepuluh menit sehari', 'latihan-cerita']],
     kelompok: [
-      ['Bercerita langsung', 'Mengubah kejadian menjadi cerita.', ['bercerita', 'cerita-lisan']],
-      ['Cerita pendek', 'Baca, bedah, lalu tulis milikmu.', ['cerpen', 'cerpen-tulis']],
+      ['Bercerita langsung', 'Mengubah kejadian menjadi cerita.', ['bercerita', 'cerita-lisan', 'cerita-suara', 'cerita-bentuk']],
+      ['Cerita pendek', 'Baca, bedah, lalu tulis milikmu.', ['cerpen', 'cerpen-tulis', 'cerita-revisi']],
+      ['Memperdalam', 'Satu alat untuk satu masalah.', ['cerita-tegang', 'cerita-dialog', 'cerita-sudut']],
+      ['Dibantu AI', 'AI bertanya, kamu yang bercerita.', ['cerita-ai', 'resep-cerita']],
       ['Berlatih', 'Sepuluh menit sehari.', ['latihan-cerita']]]},
 ];
 JILID.forEach(j => { j.bab = j.kelompok.flatMap(k => k[2]); });
