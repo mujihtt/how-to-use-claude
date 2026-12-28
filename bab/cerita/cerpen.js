@@ -1,10 +1,10 @@
 bab({
-  id: 'cerpen', nama: 'Tiga cerita pendek',
-  html: () => pintu('Baca dulu sebagai pembaca, baru sebagai penulis', 'Tiga cerita, masing-masing sekitar satu menit. Setelah selesai, buka bedahannya dan lihat cara kerjanya.',
+  id: 'cerpen', nama: 'Enam cerita pendek',
+  html: () => pintu('Baca dulu sebagai pembaca, baru sebagai penulis', 'Enam cerita, masing-masing sekitar satu menit. Setelah selesai, buka bedahannya dan lihat cara kerjanya.',
     `<div class="kertas"><p class="kecil">Pilih cerita</p><div class="baris" style="margin-top:10px">${CERPEN.map((c, i) => `<button type="button" class="t" data-c="${i}" aria-pressed="false">${c.n}</button>`).join('')}</div><p style="margin-top:16px"><strong>Yang dipelajari:</strong> <span id="p-ajar"></span></p></div>`) + `
     <section class="pita"><article style="max-width:640px;margin-inline:auto"><h2 id="p-judul" tabindex="-1"></h2><div id="p-isi" style="font-size:19px;line-height:1.75"></div>
       <div class="baris" style="margin-top:26px"><button type="button" class="t u" id="p-bedah" aria-pressed="false">Tampilkan bedahan</button><button type="button" class="t" id="p-lanjut">Cerita berikutnya</button></div>
-      <p class="kecil" style="margin-top:16px">Ketiga cerita ini rekaan, ditulis AI untuk kitab ini sebagai bahan latihan. Jangan jadikan patokan tertinggi. Bacalah juga cerpen karya penulis yang kamu sukai, lalu bedah dengan cara yang sama.</p></article></section>
+      <p class="kecil" style="margin-top:16px">Keenam cerita ini rekaan, ditulis AI untuk kitab ini sebagai bahan latihan. Jangan jadikan patokan tertinggi. Bacalah juga cerpen karya penulis yang kamu sukai, lalu bedah dengan cara yang sama.</p></article></section>
     <section class="pita lembut"><h2>Coba sekarang, 10 menit</h2><div class="petak tiga">
       <div><h3>Ganti bendanya</h3><p>Pilih satu benda milik orang yang kamu sayangi. Tulis lima kalimat tentang benda itu. Jangan menyebut perasaanmu.</p></div>
       <div><h3>Ganti sudut pandangnya</h3><p>Tulis ulang akhir “Nomor Empat Puluh Tujuh” dari mata petugas yang memanggil nomor.</p></div>

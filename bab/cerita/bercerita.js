@@ -29,7 +29,7 @@
     ].map(([a, t, p, s]) => `<div class="temuan"><div><span class="angka" style="font-size:clamp(26px,3vw,38px)">${a}</span></div><div><p>${t}</p>${rujuk(s)}</div><p><strong>Untukmu:</strong> ${p}</p></div>`).join('')}</section>
     <section class="pita lembut"><h2>Mulai dari mana?</h2><ol class="alir">
       <li><h3><a href="#cerita-jalur">Ikuti jalurnya</a></h3><p>Enam minggu, empat karya. Kalau masih gugup, buka <a href="#cerita-berani">Berani bercerita</a> dulu.</p></li>
-      <li><h3><a href="#cerita-khayal">Mengarang</a></h3><p>Ubah kejadian nyata menjadi cerita yang tidak pernah ada, lalu bentuk di <a href="#cerita-bengkel">Bengkel cerita</a>.</p></li>
+      <li><h3><a href="#cerita-khayal">Mengarang</a></h3><p>Ubah kejadian nyata menjadi cerita yang tidak pernah ada, lalu pilih <a href="#cerita-kerangka">kerangkanya</a>.</p></li>
       <li><h3><a href="#cerita-konten">Untuk konten</a></h3><p>Pembuka, susunan, dan label yang jujur. Ingin menjelaskan sesuatu? Buka <a href="#cerita-explainer">Explainer yang seru</a>.</p></li>
       <li><h3><a href="#cerita-lisan">Bercerita langsung</a></h3><p>Untuk obrolan, wawancara, dan rapat. Lanjutkan ke <a href="#cerita-suara">suara dan jeda</a>, lalu <a href="#cerita-bentuk">lucu, haru, seram, dan dongeng</a>.</p></li>
       <li><h3><a href="#cerpen">Baca 3 cerita pendek</a></h3><p>Baca utuh dulu, lalu buka bedahannya.</p></li>

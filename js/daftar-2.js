@@ -1,10 +1,5 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['penghasilan', 'Hitung target tayangan', 'Hitung dulu berapa tayangan yang dibutuhkan untuk targetmu', 'js/sumber-marketing js/sumber-penghasilan bab/penghasilan/hitung'],
-  ['jalur-komisi', 'Komisi yang benar-benar masuk', 'Komisi di layar bukan uang di rekening', 'js/sumber-afiliasi bab/afiliasi/uang'],
-  ['youtube', 'YouTube worth it?', 'Channel kecil yang hanya mengandalkan iklan bisa dibayar sekitar seribu rupiah per jam', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-youtube bab/uang/youtube'],
-  ['youtube-jalan', 'YouTube: jalan yang layak', 'Satu klien bisa bernilai puluhan ribu tayangan', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-youtube bab/uang/youtube bab/uang/youtube-jalan'],
-  ['afiliasi-baik', '14 cara baik afiliasi', '14 rahasia afiliasi yang tidak perlu disembunyikan', 'js/sumber-afiliasi js/sumber-riset bab/afiliasi/baik-isi bab/afiliasi/baik'],
   ['seo-afiliasi', 'Afiliasi lewat SEO', 'Bisa digabung. Tetapi 10 artikel dengan komisi Rp10 ribu tidak akan menggajimu', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-afiliasi js/sumber-seo bab/afiliasi/seo'],
   ['afiliasi-artikel', 'Contoh artikel afiliasi', 'Artikel afiliasi yang baik berani menyuruh orang tidak membeli', 'js/sumber-afiliasi js/sumber-seo bab/afiliasi/artikel'],
   ['afiliasi-curang', '18 cara curang afiliasi', '18 cara curang di dunia afiliasi, dan bagaimana akhirnya', 'js/sumber-afiliasi js/sumber-penghasilan bab/afiliasi/curang-isi bab/afiliasi/curang'],
@@ -38,4 +33,14 @@ DAFTAR_ISI.push(
   ['ukur', 'Uji promptmu', 'Satu hasil bagus belum membuktikan promptmu bagus', 'bab/ukur'],
   ['agen', 'Agen AI', 'Agen AI mengerjakan tugas, bukan hanya menjawab', 'bab/agen'],
   ['claude-code', 'Claude Code', 'Beri Claude Code sesuatu yang bisa lulus atau gagal', 'bab/claude-code'],
+  ['mulai', 'AI menebak kata', 'AI menebak kata berikutnya. Prompt yang baik mempersempit tebakannya.', 'js/model-mini bab/mulai'],
+  ['alur', 'Alur jawaban', 'Setiap kata menengok kata lain untuk menemukan maknanya', 'bab/alur'],
+  ['token', 'Token', 'AI tidak membaca huruf atau kata. Ia membaca token.', 'bab/token'],
+  ['latih', 'Cara AI belajar', 'AI sudah selesai belajar sebelum kamu mengetik', 'js/sumber-celah bab/latih'],
+  ['konteks', 'Konteks dan kuota', 'Obrolan panjang dibaca ulang dari awal setiap kali kamu mengirim pesan', 'bab/konteks'],
+  ['kasus', 'Hasil terukur', 'AI sangat membantu, tetapi hanya di dalam batas kemampuannya', 'bab/kasus'],
+  ['gagal', 'Kegagalan mahal', 'Empat kegagalan nyata dan cara agar kamu tidak mengulanginya', 'bab/gagal'],
+  ['aman', 'Pakai dengan aman', 'Dokumen yang kamu tempel bisa berisi perintah tersembunyi', 'bab/aman'],
+  ['terlarang', 'Prompt terlarang', 'Yang kamu lihat belum tentu yang dibaca AI', 'js/sumber-marketing js/sumber-penghasilan js/sumber-terlarang bab/terlarang/isi bab/terlarang/terlarang'],
+  ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
 );

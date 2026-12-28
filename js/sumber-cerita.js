@@ -28,4 +28,12 @@ Object.assign(SUMBER, Object.fromEntries(Object.entries({
   jelasmacet: {n: 'Traffic jams without bottlenecks: percobaan 22 mobil di lintasan melingkar', p: 'ScienceDaily, 2008, tentang penelitian Sugiyama dan rekan di New Journal of Physics', u: 'https://www.sciencedaily.com/releases/2008/03/080304075707.htm'},
   jelasbawang: {n: 'The Science Of Why Onions Make Us Cry', p: 'NPR lewat KQED, 2016, wawancara ahli kimia Eric Block', u: 'https://kqed.org/bayareabites/110230/the-science-of-why-onions-make-us-cry'},
   jelaspisau: {n: 'Propanethial S-oxide', p: 'University of Bristol, Molecule of the Month', u: 'https://www.chm.bris.ac.uk/motm/pso/psoh.htm'},
+  rangkaenam: {n: 'The emotional arcs of stories are dominated by six basic shapes', p: 'Reagan dan rekan, EPJ Data Science, 2016', u: 'https://arxiv.org/pdf/1606.07772v3'},
+  rangkaempat: {n: 'Kishōtenketsu', p: 'Wikipedia bahasa Inggris', u: 'https://en.wikipedia.org/wiki/Kish%C5%8Dtenketsu'},
+  lucuteori: {n: 'People Think Immoral Behavior Is Funny, But Only if It Also Seems Benign', p: 'Association for Psychological Science, 2010, tentang penelitian McGraw dan Warren', u: 'https://www.psychologicalscience.org/news/releases/people-think-immoral-behavior-is-funny-but-only-if-it-also-seems-benign.html'},
+  seramtakar: {n: 'Haunted House Researchers Investigate Playing with Fear', p: 'APS Observer, 2020, tentang penelitian Andersen dan rekan', u: 'https://www.psychologicalscience.org/observer/playing-with-fear'},
+  serilanjut: {n: 'Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects', p: 'Ghibellini dan Meier, 2025, dibaca ringkasannya', u: 'https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html'},
+  orangtanya: {n: 'It Doesn’t Hurt to Ask: Question-Asking Increases Liking', p: 'Huang dan rekan, 2017, ringkasan di Harvard Kennedy School', u: 'https://www.hks.harvard.edu/centers/cpl/publications/it-doesnt-hurt-ask-question-asking-increases-liking'},
+  dirirapuh: {n: 'The “beautiful mess” effect', p: 'British Psychological Society, 2018, tentang penelitian Bruk dan rekan', u: 'https://bps.org.uk/research-digest/beautiful-mess-effect'},
+  diriarti: {n: 'Who Am I? The Heroes of Our Minds', p: 'Association for Psychological Science, tentang penelitian McAdams dan McLean', u: 'https://www.psychologicalscience.org/?p=82336'},
 }).map(([k, v]) => [k, {baca: 'langsung', ...v, k: 'Bercerita'}])));

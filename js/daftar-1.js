@@ -38,4 +38,9 @@ const DAFTAR_ISI = [
   ['seo-ukur', 'Baca Search Console', 'Satu baris data, satu tindakan', 'js/sumber-seo bab/seo/ukur'],
   ['seo-contoh', 'Contoh SEO 8 minggu', 'Satu tukang AC, 19 jam kerja, dari judul “Home” sampai keputusan', 'bab/seo/contoh-isi bab/seo/contoh'],
   ['seo-jasa', 'Menjual jasa SEO', 'Jual pekerjaan yang bisa diperiksa, bukan peringkat satu', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-seo bab/seo/jasa'],
+  ['penghasilan', 'Hitung target tayangan', 'Hitung dulu berapa tayangan yang dibutuhkan untuk targetmu', 'js/sumber-marketing js/sumber-penghasilan bab/penghasilan/hitung'],
+  ['jalur-komisi', 'Komisi yang benar-benar masuk', 'Komisi di layar bukan uang di rekening', 'js/sumber-afiliasi bab/afiliasi/uang'],
+  ['youtube', 'YouTube worth it?', 'Channel kecil yang hanya mengandalkan iklan bisa dibayar sekitar seribu rupiah per jam', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-youtube bab/uang/youtube'],
+  ['youtube-jalan', 'YouTube: jalan yang layak', 'Satu klien bisa bernilai puluhan ribu tayangan', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-youtube bab/uang/youtube bab/uang/youtube-jalan'],
+  ['afiliasi-baik', '14 cara baik afiliasi', '14 rahasia afiliasi yang tidak perlu disembunyikan', 'js/sumber-afiliasi js/sumber-riset bab/afiliasi/baik-isi bab/afiliasi/baik'],
 ];
