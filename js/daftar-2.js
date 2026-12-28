@@ -1,6 +1,5 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['afiliasi-artikel', 'Contoh artikel afiliasi', 'Artikel afiliasi yang baik berani menyuruh orang tidak membeli', 'js/sumber-afiliasi js/sumber-seo bab/afiliasi/artikel'],
   ['afiliasi-curang', '18 cara curang afiliasi', '18 cara curang di dunia afiliasi, dan bagaimana akhirnya', 'js/sumber-afiliasi js/sumber-penghasilan bab/afiliasi/curang-isi bab/afiliasi/curang'],
   ['afiliasi-abu', 'Boleh atau dilarang?', 'Boleh, ada syaratnya, atau dilarang?', 'js/sumber-afiliasi js/sumber-penghasilan bab/afiliasi/abu'],
   ['resep-usaha', 'Prompt usaha kecil', 'Enam resep untuk usaha kecil', 'bab/resep/tampilan bab/resep/usaha'],
@@ -44,4 +43,6 @@ DAFTAR_ISI.push(
   ['terlarang', 'Prompt terlarang', 'Yang kamu lihat belum tentu yang dibaca AI', 'js/sumber-marketing js/sumber-penghasilan js/sumber-terlarang bab/terlarang/isi bab/terlarang/terlarang'],
   ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
   ['kuis', 'Kuis dan latihan', 'Dua belas pertanyaan untuk menguji pemahamanmu', 'bab/kuis'],
+  ['kamus', 'Kamus', 'Kamus istilah AI', 'js/sumber-celah bab/kamus'],
+  ['sumber', 'Sumber', '334 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-dokumen js/sumber-kisah js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-tipu js/sumber-youtube bab/sumber'],
 );

@@ -1,10 +1,10 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['kamus', 'Kamus', 'Kamus istilah AI', 'js/sumber-celah bab/kamus'],
-  ['sumber', 'Sumber', '320 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-dokumen js/sumber-kisah js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-youtube bab/sumber'],
   ['sifat-manusia', 'Sifat dan karakter manusia', 'Setiap sifat punya guna, dan ada harganya', 'bab/cerita/pilih bab/psikologi/sifat-isi js/sumber-psikologi bab/psikologi/sifat'],
   ['menunda', 'Kenapa aku menunda?', 'Menunda sering kali bukan soal malas', 'bab/cerita/pilih js/sumber-psikologi bab/psikologi/menunda'],
   ['kebiasaan', 'Kebiasaan yang bertahan', 'Bolong sehari tidak mengembalikanmu ke nol', 'bab/cerita/pilih js/sumber-psikologi bab/psikologi/kebiasaan'],
+  ['psikologi-uang', 'Psikologi uang', 'Harga sebuah barang juga bisa dihitung dalam jam hidupmu', 'bab/cerita/pilih js/sumber-tipu bab/psikologi/uang'],
+  ['psikologi-tipu', 'Psikologi penipuan', 'Penipu tidak mencari orang bodoh. Ia mencari orang yang sedang terburu-buru', 'bab/cerita/pilih bab/psikologi/tipu-isi js/sumber-tipu bab/psikologi/tipu'],
   ['cerita-jalur', 'Jalan sampai bisa', 'Enam minggu, empat karya selesai', 'bab/cerita/jalur'],
   ['cerita-mulai', 'Cerita pertamamu', 'Cerita pertamamu cukup empat kalimat', 'bab/cerita/mulai'],
   ['cerita-ide', 'Mendapatkan ide cerita', 'Ide tidak perlu ditunggu. Pancing dengan pertanyaan', 'bab/cerita/ide-isi js/sumber-cerita bab/cerita/ide'],

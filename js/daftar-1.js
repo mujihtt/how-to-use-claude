@@ -44,4 +44,5 @@ const DAFTAR_ISI = [
   ['youtube-jalan', 'YouTube: jalan yang layak', 'Satu klien bisa bernilai puluhan ribu tayangan', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-youtube bab/uang/youtube bab/uang/youtube-jalan'],
   ['afiliasi-baik', '14 cara baik afiliasi', '14 rahasia afiliasi yang tidak perlu disembunyikan', 'js/sumber-afiliasi js/sumber-riset bab/afiliasi/baik-isi bab/afiliasi/baik'],
   ['seo-afiliasi', 'Afiliasi lewat SEO', 'Bisa digabung. Tetapi 10 artikel dengan komisi Rp10 ribu tidak akan menggajimu', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-afiliasi js/sumber-seo bab/afiliasi/seo'],
+  ['afiliasi-artikel', 'Contoh artikel afiliasi', 'Artikel afiliasi yang baik berani menyuruh orang tidak membeli', 'js/sumber-afiliasi js/sumber-seo bab/afiliasi/artikel'],
 ];

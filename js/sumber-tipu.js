@@ -1,0 +1,17 @@
+/* Sumber bab psikologi uang dan penipuan. Dikumpulkan 29 Desember 2026 lewat kutipan hasil pencarian. */
+Object.assign(SUMBER, Object.fromEntries(Object.entries({
+  uangtunai: {n: 'Less cash, more splash? A meta-analysis on the cashless effect', p: 'Schomburgk, Belli, dan Hoffmann, Journal of Retailing, 2024', u: 'https://opus.lib.uts.edu.au/handle/10453/187919'},
+  uangrugi: {n: 'Global Study Confirms Influential Theory Behind Loss Aversion', p: 'Columbia University, 2020, tentang penelitian Ruggeri dan rekan', u: 'https://www.publichealth.columbia.edu/news/global-study-confirms-influential-theory-behind-loss-aversion'},
+  uanghangus: {n: 'Gabungan 98 pengukuran tentang biaya hangus', p: 'Roth, Robbert, dan Straus, Business Research, 2014', u: 'https://link.springer.com/article/10.1007/s40685-014-0014-8'},
+  uangamplop: {n: 'Percobaan amplop tabungan di pedesaan India', p: 'Rotman School of Management, wawancara Dilip Soman', u: 'https://rotman.utoronto.ca/Connect/Rotman-MAG/IdeaExchange/Dilip-Soman'},
+  uangsempit: {n: 'Financial scarcity and cognitive performance: A meta-analysis', p: 'Universidade NOVA de Lisboa', u: 'https://run.unl.pt/bitstream/10362/164277/1/Financial_scarcity_and_cognitive_performance_A_meta-analysis.pdf'},
+  tipujumlah: {n: 'IASC menerima 780.706 laporan kasus penipuan hingga akhir November 2026', p: 'Kontan', u: 'https://investasi.kontan.co.id/news/ojk-ungkap-iasc-menerima-780706-laporan-kasus-penipuan-hingga-akhir-november-2026'},
+  tipuai: {n: 'OJK ungkap 6 modus penipuan keuangan berbasis AI', p: 'Katadata, Agustus 2026', u: 'https://katadata.co.id/finansial/keuangan/6a71e479d5349/ojk-ungkap-6-modus-penipuan-keuangan-berbasis-ai-sudah-ada-1379-kasus'},
+  tipudana: {n: 'OJK blokir 743.589 rekening terkait scam', p: 'Bisnis Indonesia, 5 November 2026', u: 'https://finansial.bisnis.com/read/20261105/563/2018868/ojk-blokir-743589-rekening-terkait-scam-selamatkan-dana-korban-rp9675-miliar'},
+  tipujam: {n: '80% korban lapor setelah 12 jam', p: 'Kontan, 2026', u: 'https://keuangan.kontan.co.id/news/iasc-terima-741545-laporan-scam-80-korban-lapor-setelah-12-jam'},
+  tipulapor: {n: 'Korban scam tak tahu harus lapor ke mana? Kenali layanan IASC', p: 'Katadata, 2026', u: 'https://katadata.co.id/finansial/keuangan/6a4324b291318/korban-scam-tak-tahu-harus-lapor-ke-mana-kenali-layanan-iasc'},
+  tipupalsu: {n: 'Waspada penipuan website mengatasnamakan IASC', p: 'Satgas PASTI, OJK', u: 'https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Waspada-Penipuan-Website-Mengatasnamakan-Indonesia-Anti-Scam-Centre-IASC.aspx'},
+  tipupolisi: {n: 'OJK dan Bareskrim Polri perkuat penanganan pengaduan di IASC', p: 'Siaran pers OJK', u: 'https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Documents/Pages/OJK-dan-Bareskrim-Polri-Sepakat-Perkuat-Kolaborasi-Penanganan-Pengaduan-Pada-Indonesia-Anti-Scam-Centre/SP%209%20OJK%20dan%20Bareskrim%20Polri%20Sepakat%20Perkuat%20Kolaborasi%20Penanganan%20Pengaduan%20pada%20Indonesia%20Anti-Scam%20Centre.pdf'},
+  tipubujuk: {n: 'Why We Fall for Scams', p: 'Psychology Today, 2026, tentang penelitian Modic dan Lea', u: 'https://www.psychologytoday.com/us/blog/the-venn-diagram-life/202602/why-we-fall-for-scams'},
+  tipulatih: {n: 'People Can Spot a Scam After Seeing Fakes', p: 'Boston College, tentang penelitian Robb dan Wendel', u: 'https://crr.bc.edu/people-can-spot-a-scam-after-seeing-fakes'},
+}).map(([k, v]) => [k, {baca: 'cuplikan', ...v, k: 'Uang dan penipuan'}])));

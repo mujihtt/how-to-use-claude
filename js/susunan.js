@@ -48,11 +48,12 @@ const JILID = [
       ['Bukti di lapangan', 'Yang berhasil dan yang mahal kesalahannya.', ['kasus', 'gagal']],
       ['Keamanan', 'Melindungi data, bot, dan namamu.', ['aman', 'terlarang', 'uji-bot']],
       ['Latihan dan rujukan', 'Uji pemahaman atau cari asal angkanya.', ['kuis', 'kamus', 'sumber']]]},
-  {id: 'bagian-psikologi', nama: 'Psikologi', judul: 'Memahami orang, termasuk dirimu sendiri', ringkas: 'Sifat dan karakter manusia, alasan kita menunda, dan kebiasaan yang bertahan.',
-    pintas: [['Ingin memahami sifat orang', 'sifat-manusia'], ['Niat banyak, mulainya sulit', 'menunda'], ['Rajin tiga hari, lalu berhenti', 'kebiasaan']],
+  {id: 'bagian-psikologi', nama: 'Psikologi', judul: 'Memahami orang, termasuk dirimu sendiri', ringkas: 'Sifat manusia, kebiasaan, cara pikiran memperlakukan uang, dan cara penipu memengaruhinya.',
+    pintas: [['Ingin memahami sifat orang', 'sifat-manusia'], ['Niat banyak, mulainya sulit', 'menunda'], ['Rajin tiga hari, lalu berhenti', 'kebiasaan'], ['Uang selalu cepat habis', 'psikologi-uang'], ['Baru tertipu, atau takut tertipu', 'psikologi-tipu']],
     kelompok: [
       ['Mengenal manusia', 'Dua puluh sifat dan lima ukuran kepribadian.', ['sifat-manusia']],
-      ['Mulai dan bertahan', 'Dari niat menjadi gerakan, lalu kebiasaan.', ['menunda', 'kebiasaan']]]},
+      ['Mulai dan bertahan', 'Dari niat menjadi gerakan, lalu kebiasaan.', ['menunda', 'kebiasaan']],
+      ['Uang dan penipuan', 'Menjaga yang sudah kamu dapat.', ['psikologi-uang', 'psikologi-tipu']]]},
   {id: 'bagian-cerita', nama: 'Bercerita', judul: 'Bisa membuat cerita tentang apa saja', ringkas: 'Cerita nyata, cerita yang tidak pernah ada, dan konten. Untuk dirimu sendiri, mulai dari empat kalimat.',
     pintas: [['Ingin bisa dari nol sampai punya karya', 'cerita-jalur'], ['Belum pernah bercerita sama sekali', 'cerita-mulai'], ['Malu atau takut ditertawakan', 'cerita-berani'], ['Ingin mengarang cerita', 'cerita-khayal'], ['Bingung memilih tokoh', 'cerita-tokoh'], ['Ingin menjadikan cerita sebagai konten', 'cerita-konten'], ['Ingin membuat explainer yang tidak membosankan', 'cerita-explainer'], ['Topikku membosankan', 'cerita-apa-saja'], ['Ceritaku terasa datar', 'cerita-klinik'], ['Ingin dibantu AI tanpa diambil alih', 'cerita-ai']],
     kelompok: [
