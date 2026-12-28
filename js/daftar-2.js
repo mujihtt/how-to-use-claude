@@ -1,6 +1,5 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['seo-afiliasi', 'Afiliasi lewat SEO', 'Bisa digabung. Tetapi 10 artikel dengan komisi Rp10 ribu tidak akan menggajimu', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-afiliasi js/sumber-seo bab/afiliasi/seo'],
   ['afiliasi-artikel', 'Contoh artikel afiliasi', 'Artikel afiliasi yang baik berani menyuruh orang tidak membeli', 'js/sumber-afiliasi js/sumber-seo bab/afiliasi/artikel'],
   ['afiliasi-curang', '18 cara curang afiliasi', '18 cara curang di dunia afiliasi, dan bagaimana akhirnya', 'js/sumber-afiliasi js/sumber-penghasilan bab/afiliasi/curang-isi bab/afiliasi/curang'],
   ['afiliasi-abu', 'Boleh atau dilarang?', 'Boleh, ada syaratnya, atau dilarang?', 'js/sumber-afiliasi js/sumber-penghasilan bab/afiliasi/abu'],
@@ -43,4 +42,6 @@ DAFTAR_ISI.push(
   ['gagal', 'Kegagalan mahal', 'Empat kegagalan nyata dan cara agar kamu tidak mengulanginya', 'bab/gagal'],
   ['aman', 'Pakai dengan aman', 'Dokumen yang kamu tempel bisa berisi perintah tersembunyi', 'bab/aman'],
   ['terlarang', 'Prompt terlarang', 'Yang kamu lihat belum tentu yang dibaca AI', 'js/sumber-marketing js/sumber-penghasilan js/sumber-terlarang bab/terlarang/isi bab/terlarang/terlarang'],
+  ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
+  ['kuis', 'Kuis dan latihan', 'Dua belas pertanyaan untuk menguji pemahamanmu', 'bab/kuis'],
 );

@@ -3,7 +3,7 @@
   const KEADAAN = [
     ['Butuh uang tambahan di luar jam kerja', 'sampingan'], ['Belum punya klien sama sekali', 'klien'], ['Jualan sepi', 'bocor'], ['Banyak chat, sedikit yang membayar', 'chat-bayar'],
     ['Usahaku tidak muncul di Google', 'seo-maps'], ['Ingin mulai afiliasi', 'jalur-komisi'], ['Ingin mulai YouTube', 'youtube'], ['Ditawari pekerjaan yang mencurigakan', 'aturan-penghasilan'],
-    ['Hasil AI mengecewakan', 'perbaiki'], ['Ingin membuat gambar dengan AI', 'prompt-gambar'], ['Ingin membuat video dengan AI', 'prompt-video'], ['Ingin membuat lagu atau jingle', 'prompt-musik'], ['Kuota AI cepat habis', 'konteks'], ['Pekerjaan kantor menumpuk', 'resep-kantor'], ['Ingin bisa membuat cerita', 'cerita-jalur'],
+    ['Hasil AI mengecewakan', 'perbaiki'], ['Ingin membuat gambar dengan AI', 'prompt-gambar'], ['Ingin membuat video dengan AI', 'prompt-video'], ['Ingin membuat lagu atau jingle', 'prompt-musik'], ['Kuota AI cepat habis', 'konteks'], ['Pekerjaan kantor menumpuk', 'resep-kantor'], ['Sering menunda pekerjaan', 'menunda'], ['Ingin bisa membuat cerita', 'cerita-jalur'],
   ];
   /* Judul yang berulang di banyak bab, jadi tidak berguna di hasil pencarian. */
   const LEWATI = ['Siapkan', 'Lanjutkan dengan', 'Wajib dicek', 'Lakukan hari ini', 'Harga uji', 'Jangan', '1. Pesan pertama', '2. Bahan mentah', 'Kalau ditolak', '3. Prompt yang sudah diisi', '4. Hasilnya', '5. Catatan jam', '6. Yang tersisa'];
@@ -17,7 +17,7 @@
           b ? `<a class="pintas" href="#${b.id}"><span>Terakhir dibuka</span><strong>${b.nama}</strong></a>` : '<a class="pintas" href="#uang"><span>Baru pertama kali di sini</span><strong>Cari ide yang cocok</strong></a>'}</div>`) + `
       <section class="pita" id="q-h" hidden></section>
       <div id="depan"><section class="pita"><h2>Pilih keadaanmu</h2><div class="keadaan">${KEADAAN.map(([k, id]) => `<a class="pintas" href="#${id}"><span>${k}</span><strong>${cariBab(id).nama}</strong></a>`).join('')}</div></section>
-      <section class="pita lembut"><h2>Delapan bagian</h2><div class="petak">${JILID.map(j => `<div><h3><a href="#${j.id}">${j.nama}</a></h3><p>${j.ringkas}</p><p class="kecil">${j.bab.length} bab: ${j.kelompok.map(k => k[0].toLowerCase().replace('youtube', 'YouTube').replace(/\bai\b/, 'AI')).join(', ')}</p></div>`).join('')}</div></section></div>`;
+      <section class="pita lembut"><h2>Sembilan bagian</h2><div class="petak">${JILID.map(j => `<div><h3><a href="#${j.id}">${j.nama}</a></h3><p>${j.ringkas}</p><p class="kecil">${j.bab.length} bab: ${j.kelompok.map(k => k[0].toLowerCase().replace('youtube', 'YouTube').replace(/\bai\b/, 'AI')).join(', ')}</p></div>`).join('')}</div></section></div>`;
     },
     mulai(akar) {
       const $ = s => akar.querySelector(s), q = $('#q'), wadah = $('#q-h'), jumlah = JILID.flatMap(j => j.bab).length;

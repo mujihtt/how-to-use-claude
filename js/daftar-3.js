@@ -1,9 +1,10 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
-  ['kuis', 'Kuis dan latihan', 'Dua belas pertanyaan untuk menguji pemahamanmu', 'bab/kuis'],
   ['kamus', 'Kamus', 'Kamus istilah AI', 'js/sumber-celah bab/kamus'],
-  ['sumber', 'Sumber', '305 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-dokumen js/sumber-kisah js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-youtube bab/sumber'],
+  ['sumber', 'Sumber', '320 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-dokumen js/sumber-kisah js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-youtube bab/sumber'],
+  ['sifat-manusia', 'Sifat dan karakter manusia', 'Setiap sifat punya guna, dan ada harganya', 'bab/cerita/pilih bab/psikologi/sifat-isi js/sumber-psikologi bab/psikologi/sifat'],
+  ['menunda', 'Kenapa aku menunda?', 'Menunda sering kali bukan soal malas', 'bab/cerita/pilih js/sumber-psikologi bab/psikologi/menunda'],
+  ['kebiasaan', 'Kebiasaan yang bertahan', 'Bolong sehari tidak mengembalikanmu ke nol', 'bab/cerita/pilih js/sumber-psikologi bab/psikologi/kebiasaan'],
   ['cerita-jalur', 'Jalan sampai bisa', 'Enam minggu, empat karya selesai', 'bab/cerita/jalur'],
   ['cerita-mulai', 'Cerita pertamamu', 'Cerita pertamamu cukup empat kalimat', 'bab/cerita/mulai'],
   ['cerita-ide', 'Mendapatkan ide cerita', 'Ide tidak perlu ditunggu. Pancing dengan pertanyaan', 'bab/cerita/ide-isi js/sumber-cerita bab/cerita/ide'],
@@ -16,6 +17,7 @@ DAFTAR_ISI.push(
   ['cerita-akhir', 'Akhir yang terasa', 'Cerita yang sama, lima kalimat terakhir', 'bab/cerita/pilih bab/cerita/akhir'],
   ['cerita-bengkel', 'Bengkel cerita', 'Satu cerita, enam bentuk', 'bab/cerita/bengkel-isi bab/cerita/bengkel'],
   ['cerita-khayal', 'Cerita yang tidak pernah ada', 'Mengarang dimulai dari hal yang pernah terjadi', 'bab/cerita/khayal-isi js/sumber-cerita bab/cerita/khayal'],
+  ['cerita-tokoh', 'Memilih tokoh cerita', 'Ganti tokohnya, dan ceritanya ikut berganti', 'bab/cerita/pilih bab/cerita/tokoh-isi js/sumber-psikologi bab/cerita/tokoh'],
   ['cerita-dunia', 'Membangun dunia', 'Ubah satu aturan, lalu ikuti akibatnya', 'bab/cerita/dunia-isi bab/cerita/pilih bab/cerita/dunia'],
   ['cerita-rakyat', 'Cerita rakyat, dibuat baru', 'Cerita lama, mata yang baru', 'bab/cerita/pilih bab/cerita/rakyat'],
   ['cerita-diri', 'Cerita tentang dirimu', 'Kamu bukan daftar riwayat hidup', 'bab/cerita/pilih js/sumber-cerita bab/cerita/diri'],
