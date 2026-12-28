@@ -1,6 +1,6 @@
 # Kitab cari uang dengan AI
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 59 bab dalam delapan jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 63 bab dalam sembilan jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
@@ -10,14 +10,15 @@ Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan
 
 ```mermaid
 flowchart LR
-  U["Cari uang"] --> M["Marketing"] --> P["Resep penghasilan"] --> B["Cara menyuruh"] --> D["Efektif dan efisien"] --> C["Kasus nyata"] --> A["Cara kerja AI"] --> E["Bekal"]
+  U["Cari uang"] --> M["Marketing"] --> F["Afiliasi"] --> P["Resep penghasilan"] --> B["Cara menyuruh"] --> D["Efektif dan efisien"] --> C["Kasus nyata"] --> A["Cara kerja AI"] --> E["Bekal"]
 ```
 
 | Jilid | Bab | Berkas di `bab/` |
 |---|---|---|
 | Cari uang | Pemilih ide, 20 ide jasa, penilaian cara yang sudah ramai, klien pertama, jalur 30 hari, paket dokumen, jurnal uji 7 hari, kalkulator komisi | `uang/*` `penghasilan/hitung` |
 | Marketing | Kalkulator kebocoran penjualan, laba setelah potongan, pilih saluran, tulis promosi, chat sampai dibayar, uji dua versi, mitos marketing diuji, rencana Lebaran 2027, 12 celah, peta rival, 12 trik curang dan tandanya, 8 resep, cara kotor dan gantinya | `marketing/*` |
-| Resep penghasilan | 24 resep: kreator, afiliator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |
+| Afiliasi | Kalkulator komisi yang benar-benar masuk, 18 cara curang dan akhirnya, 14 cara baik dan dasarnya, zona abu-abu, 6 resep | `afiliasi/*`, `penghasilan/afiliasi.js` |
+| Resep penghasilan | 18 resep: kreator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |
 | Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt, minta AI membuat prompt, prompt terlarang, uji ketahanan bot | `terlarang/*` `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` `buatkan` `buatkan-data` |
 | Efektif dan efisien | Kalkulator waktu, kalkulator biaya, pemilih fitur, agen, Claude Code, uji prompt | `pilah` `hemat` `fitur` `agen` `claude-code` `ukur` |
 | Kasus nyata | Hasil terukur, kegagalan mahal, 30 resep: usaha, kantor, belajar, kode, harian | `kasus` `gagal` `resep/*` |

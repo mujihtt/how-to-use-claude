@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-afiliasi', nama: 'Afiliator',
+  id: 'resep-afiliasi', nama: 'Resep afiliator',
   judul: 'Enam resep untuk afiliator', teks: 'Komisi datang dari kepercayaan. Resep ini memakai AI untuk memilih dan memeriksa, bukan untuk mengarang pengalaman memakai barang.',
   resep: [
     {n: 'Menyaring produk', w: 'Ribuan produk, waktumu hanya cukup untuk beberapa.', s: ['Data 10 sampai 20 produk dari dasbor afiliasi', 'Siapa penontonmu'],
