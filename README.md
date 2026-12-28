@@ -1,6 +1,6 @@
 # KitabKu
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 69 bab dalam sembilan jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 74 bab dalam sepuluh jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
@@ -10,7 +10,7 @@ Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan
 
 ```mermaid
 flowchart LR
-  U["Cari uang"] --> M["Marketing"] --> F["Afiliasi"] --> P["Resep penghasilan"] --> B["Cara menyuruh"] --> D["Efektif dan efisien"] --> C["Kasus nyata"] --> A["Cara kerja AI"] --> E["Bekal"]
+  U["Cari uang"] --> M["Marketing"] --> F["Afiliasi"] --> P["Resep penghasilan"] --> B["Cara menyuruh"] --> D["Efektif dan efisien"] --> C["Kasus nyata"] --> S["Bercerita"] --> A["Cara kerja AI"] --> E["Bekal"]
 ```
 
 | Jilid | Bab | Berkas di `bab/` |
@@ -22,6 +22,7 @@ flowchart LR
 | Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt, minta AI membuat prompt, prompt terlarang, uji ketahanan bot | `terlarang/*` `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` `buatkan` `buatkan-data` |
 | Efektif dan efisien | Kalkulator waktu, kalkulator biaya, pemilih fitur, agen, Claude Code, uji prompt | `pilah` `hemat` `fitur` `agen` `claude-code` `ukur` |
 | Kasus nyata | Hasil terukur, kegagalan mahal, 30 resep: usaha, kantor, belajar, kode, harian | `kasus` `gagal` `resep/*` |
+| Bercerita | Kemampuan pribadi: dari laporan ke cerita, bercerita 60 detik, 3 cerita pendek yang dibedah, ruang menulis, latihan 30 hari | `cerita/*` |
 | Cara kerja AI | Tebak kata, alur jawaban, token, cara AI belajar, konteks dan kuota | `mulai` `alur` `token` `latih` `konteks` |
 | Bekal | Keamanan dan aturan Indonesia, kuis, kamus, pencarian, sumber | `aman` `kuis` `kamus` `isi` `sumber` |
 

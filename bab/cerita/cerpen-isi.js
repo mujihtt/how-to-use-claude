@@ -1,0 +1,35 @@
+/* Tiga cerita pendek. Paragraf: teks, atau [teks, bedahan]. */
+const CERPEN = [
+  {n: 'Kunci Cadangan', a: 'Benda yang membawa perasaan', p: [
+    ['Bapak menaruh kunci cadangan di bawah pot lidah mertua sejak aku kelas dua. Semua orang di gang tahu. Pencuri pun mungkin tahu.', 'Dibuka dengan benda dan kebiasaan, bukan dengan “Bapakku orang yang perhatian”.'],
+    '“Pindahkan, Pak,” kataku setiap Lebaran.',
+    ['“Nanti kalau kamu pulang malam, masuknya bagaimana?”', 'Satu kalimat ini adalah seluruh watak Bapak. Ia masih menunggu.'],
+    'Aku sudah sebelas tahun tidak tinggal di sana.',
+    ['Selasa lalu aku tiba pukul dua dini hari. Bus mogok di Cikampek, dan ponselku mati sejak Subang. Rumah gelap. Kursi-kursi plastik masih bertumpuk di teras, lengkap dengan stiker nama penyewaannya. Ibu menginap di rumah Bibi. Tidak ada yang bisa kubangunkan.', 'Kata “meninggal” tidak pernah muncul. Kursi sewaan yang memberi tahu. Pembaca yang menyimpulkan sendiri akan lebih merasakannya.'],
+    'Potnya lebih berat daripada yang kuingat. Di bawahnya ada dua kunci.',
+    ['Yang satu sudah hitam. Yang satu lagi masih mengilap, dengan sepotong plester menempel di kepalanya. Tulisan tangan Bapak, huruf besar semua, seperti kalau ia mengisi formulir: PINTU BARU. PUTAR KIRI.', 'Inilah puncaknya. Bapak mengganti pintu, dan tetap memikirkan anaknya pulang malam. Tidak ada kalimat yang menjelaskan itu.'],
+    'Aku memutar ke kanan dulu. Kebiasaan. Lalu ke kiri.',
+    ['Lampu dapur kunyalakan. Sebelum pintu kututup, kedua kunci itu kukembalikan ke bawah pot.', 'Yang berubah: di awal ia menyuruh memindahkan kunci, di akhir ia sendiri yang mengembalikannya. Tidak ada tangisan.']]},
+  {n: 'Nomor Empat Puluh Tujuh', a: 'Dialog yang menyembunyikan maksud', p: [
+    '“Nomor empat puluh satu,” kata pengeras suara.',
+    ['Rini memegang nomor empat puluh tujuh. Danu duduk di sebelahnya, menyisakan satu kursi kosong untuk map.', 'Satu kursi kosong sudah menjelaskan hubungan mereka.'],
+    '“Kamu sudah makan?”', '“Sudah.”', '“Makan apa?”', '“Danu.”',
+    ['“Cuma tanya.”', 'Mereka bicara soal makan, tetapi maksudnya bukan makan. Jawaban “Danu.” berarti: jangan mulai lagi.'],
+    'Kipas di ruang tunggu sidang berputar tanpa mendinginkan siapa pun. Nomor empat puluh dua dipanggil. Yang perempuan maju lebih dulu. Yang laki-laki membawakan payungnya.',
+    '“Keran dapur jangan diputar penuh,” kata Danu. “Aku belum sempat ganti karetnya.”', '“Sudah kuganti.”', '“Kamu?”', '“Ada videonya di YouTube.”',
+    ['Danu mengangguk lama, seperti orang yang baru diberi tahu harga barang. “Bagus,” katanya.', 'Ia baru sadar tidak dibutuhkan lagi. Penulis cukup memberi anggukan dan satu perumpamaan yang sederhana.'],
+    'Empat puluh lima. Empat puluh enam.',
+    ['Rini membuka tas, mengeluarkan roti yang tinggal separuh, dan menaruhnya di atas map. “Aku tidak habis,” katanya.', 'Rini ternyata tahu Danu belum makan. Perhatiannya muncul sebagai alasan yang pura-pura biasa.'],
+    ['Danu memakannya pelan-pelan. Ketika nomor mereka dipanggil, ia masih mengunyah. Rini menunggu sampai ia selesai, baru berdiri.', 'Mereka tetap maju. Ceritanya tidak membatalkan perpisahan, hanya memperlihatkan sisa kasih sayangnya.']]},
+  {n: 'Jalan Biasa Saja', a: 'Watak yang terlihat dari pilihan', p: [
+    'Penumpang itu minta diantar ke rumah sakit. “Lewat jalan biasa saja, Mas. Tidak usah ngebut.”',
+    ['Yanto tahu arti kalimat itu. Orang yang minta ngebut masih punya sesuatu untuk dikejar.', 'Keadaan penumpangnya tersampaikan tanpa disebut. Pengalaman Yanto ikut terlihat.'],
+    'Di lampu merah kedua, penumpangnya bertanya, “Kalau sudah begini, biasanya orang bilang apa ke ibunya?”',
+    ['Yanto ingin menjawab bahwa ia cuma tukang ojek. Ia juga ingin bilang bahwa dua tahun lalu ia sampai di parkiran rumah sakit yang sama, lalu duduk empat puluh menit di atas motor karena tidak tahu harus bilang apa. Waktu ia akhirnya naik, kakaknya sudah mengurus semuanya.', 'Masa lalu masuk tepat saat dibutuhkan, dan hanya tiga kalimat. Angka empat puluh menit membuatnya nyata.'],
+    'Lampu berganti hijau. Orang di belakang membunyikan klakson.',
+    '“Tidak usah bilang apa-apa,” kata Yanto. “Naik saja dulu.”',
+    'Di depan lobi, penumpang itu turun, mengembalikan helm, lalu berdiri memandangi pintu kaca.',
+    ['Ponsel Yanto berbunyi. Pesanan baru. Tujuh belas ribu, jaraknya dekat.', 'Ini halangan yang kecil tetapi nyata. Pilihan baru berarti kalau ada harganya.'],
+    'Yanto menekan tolak. Ia mematikan mesin dan menurunkan standar.',
+    ['“Ayo, Mas,” katanya. “Saya antar sampai lift.”', 'Dulu ia duduk di parkiran. Sekarang ia turun dari motor. Perubahannya berupa tindakan, dan ceritanya berhenti di situ.']]},
+];

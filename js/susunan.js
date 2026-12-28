@@ -7,6 +7,7 @@ const JILID = [
   {nama: 'Cara menyuruh', ringkas: 'Menyusun prompt, memperbaiki hasil, menguji mitos, meminta AI menuliskannya, dan mengenali prompt terlarang.', bab: ['anatomi', 'teknik', 'perbaiki', 'bukti', 'rakit', 'buatkan', 'terlarang', 'uji-bot']},
   {nama: 'Efektif dan efisien', ringkas: 'Memilih tugas, menghitung biaya, memakai fitur yang tepat, dan menguji prompt.', bab: ['pilah', 'hemat', 'fitur', 'agen', 'claude-code', 'ukur']},
   {nama: 'Kasus nyata', ringkas: 'Hasil terukur, kegagalan yang mahal, dan 30 resep siap pakai.', bab: ['kasus', 'gagal', 'resep-usaha', 'resep-kantor', 'resep-belajar', 'resep-kode', 'resep-harian']},
+  {nama: 'Bercerita', ringkas: 'Kemampuan untuk dirimu sendiri: bercerita langsung, menulis cerita pendek, dan latihan 30 hari.', bab: ['bercerita', 'cerita-lisan', 'cerpen', 'cerpen-tulis', 'latihan-cerita']},
   {nama: 'Cara kerja AI', ringkas: 'Apa yang terjadi di balik layar, termasuk kenapa kuota cepat habis.', bab: ['mulai', 'alur', 'token', 'latih', 'konteks']},
   {nama: 'Bekal', ringkas: 'Keamanan, kuis, kamus, daftar isi, dan semua sumber.', bab: ['aman', 'kuis', 'kamus', 'isi', 'sumber']},
 ];
