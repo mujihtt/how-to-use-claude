@@ -47,9 +47,10 @@ const JILID = [
       ['Bukti di lapangan', 'Yang berhasil dan yang mahal kesalahannya.', ['kasus', 'gagal']],
       ['Keamanan', 'Melindungi data, bot, dan namamu.', ['aman', 'terlarang', 'uji-bot']],
       ['Latihan dan rujukan', 'Uji pemahaman atau cari asal angkanya.', ['kuis', 'kamus', 'sumber']]]},
-  {id: 'bagian-cerita', nama: 'Bercerita', judul: 'Kemampuan untuk dirimu sendiri', ringkas: 'Bercerita langsung, menulis cerita pendek, dan berlatih sendiri atau dengan bantuan AI.',
-    pintas: [['Sering kehabisan kata saat mengobrol', 'cerita-lisan'], ['Ingin menulis cerita pendek', 'cerpen'], ['Ingin dibantu AI tanpa diambil alih', 'cerita-ai'], ['Punya sepuluh menit sehari', 'latihan-cerita']],
+  {id: 'bagian-cerita', nama: 'Bercerita', judul: 'Kemampuan untuk dirimu sendiri', ringkas: 'Mulai dari empat kalimat, lalu bercerita langsung, menulis cerita pendek, dan berlatih sendiri atau dengan bantuan AI.',
+    pintas: [['Belum pernah bercerita sama sekali', 'cerita-mulai'], ['Malu atau takut ditertawakan', 'cerita-berani'], ['Sering kehabisan kata saat mengobrol', 'cerita-lisan'], ['Ingin menulis cerita pendek', 'cerpen'], ['Ingin dibantu AI tanpa diambil alih', 'cerita-ai'], ['Punya sepuluh menit sehari', 'latihan-cerita']],
     kelompok: [
+      ['Untuk pemula', 'Satu cerita kecil, lalu keberaniannya menyusul.', ['cerita-mulai', 'cerita-berani', 'cerita-tangga', 'cerita-darurat']],
       ['Bercerita langsung', 'Mengubah kejadian menjadi cerita.', ['bercerita', 'cerita-lisan', 'cerita-suara', 'cerita-bentuk']],
       ['Cerita pendek', 'Baca, bedah, lalu tulis milikmu.', ['cerpen', 'cerpen-tulis', 'cerita-revisi']],
       ['Memperdalam', 'Satu alat untuk satu masalah.', ['cerita-tegang', 'cerita-dialog', 'cerita-sudut']],
