@@ -17,4 +17,8 @@ Object.assign(SUMBER, Object.fromEntries(Object.entries({
   idebiasa: {n: 'A “Present” for the Future: The Unexpected Value of Rediscovery', p: 'Zhang, Kim, Brooks, Gino, dan Norton, Psychological Science, 2014, dibaca ringkasannya', u: 'https://journals.sagepub.com/doi/abs/10.1177/0956797614542274', baca: 'cuplikan'},
   idenanti: {n: 'Keep Brainstorming: Your Best Ideas Are Still to Come', p: 'Kellogg Insight, 2021, tentang penelitian Lucas dan Nordgren di PNAS', u: 'https://insight.kellogg.northwestern.edu/article/keep-brainstorming-ideas-creative-cliff'},
   idecatat: {n: 'Homework for Life', p: 'Good Morning America, tentang kebiasaan mencatat Matthew Dicks', u: 'https://www.goodmorningamerica.com/family/story/dads-genius-hack-helps-parents-remember-precious-moment-74859785'},
+  ceritamudah: {n: 'Memory and comprehension of narrative versus expository texts: A meta-analysis', p: 'Mar dan rekan, Psychonomic Bulletin & Review, 2021', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8219577'},
+  ceritalabel: {n: 'Narrative Transportation', p: 'Green dan Appel, naskah awal untuk Advances in Experimental Social Psychology, 2024', u: 'https://mcm.uni-wuerzburg.de/fileadmin/06110300/2024/Pdfs/Green___Appel__2024__Advances_Preprint.pdf'},
+  ceritapembuka: {n: 'Momen penting untuk retensi penonton', p: 'YouTube Help', u: 'https://support.google.com/youtube/answer/1715160?hl=en'},
+  ceritasebab: {n: 'Use “Therefore” & “But” Instead of “And Then”', p: 'No Film School, 2015, tentang kuliah Trey Parker dan Matt Stone di NYU', u: 'https://nofilmschool.com/2015/04/tony-zhou-storytelling-video-essay-f-fake-therefore-but-and-then'},
 }).map(([k, v]) => [k, {baca: 'langsung', ...v, k: 'Bercerita'}])));

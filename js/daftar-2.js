@@ -1,7 +1,5 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['seo-contoh', 'Contoh SEO 8 minggu', 'Satu tukang AC, 19 jam kerja, dari judul “Home” sampai keputusan', 'bab/seo/contoh-isi bab/seo/contoh'],
-  ['seo-jasa', 'Menjual jasa SEO', 'Jual pekerjaan yang bisa diperiksa, bukan peringkat satu', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-seo bab/seo/jasa'],
   ['penghasilan', 'Hitung target tayangan', 'Hitung dulu berapa tayangan yang dibutuhkan untuk targetmu', 'js/sumber-marketing js/sumber-penghasilan bab/penghasilan/hitung'],
   ['jalur-komisi', 'Komisi yang benar-benar masuk', 'Komisi di layar bukan uang di rekening', 'js/sumber-afiliasi bab/afiliasi/uang'],
   ['youtube', 'YouTube worth it?', 'Channel kecil yang hanya mengandalkan iklan bisa dibayar sekitar seribu rupiah per jam', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-youtube bab/uang/youtube'],
@@ -36,4 +34,8 @@ DAFTAR_ISI.push(
   ['media-izin', 'Boleh dipakai jualan?', 'Bisa diunduh belum tentu boleh dijual', 'js/sumber-afiliasi js/sumber-media js/sumber-penghasilan bab/media/izin'],
   ['pilah', 'Pilih tugas untuk AI', 'Serahkan tugas yang untung setelah dihitung dengan waktu memeriksanya', 'bab/pilah'],
   ['fitur', 'Pilih fitur AI', 'Fitur yang tepat membuatmu berhenti mengulang penjelasan', 'bab/fitur'],
+  ['hemat', 'Hitung biaya AI', 'Bandingkan biaya sebelum memilih model', 'bab/hemat'],
+  ['ukur', 'Uji promptmu', 'Satu hasil bagus belum membuktikan promptmu bagus', 'bab/ukur'],
+  ['agen', 'Agen AI', 'Agen AI mengerjakan tugas, bukan hanya menjawab', 'bab/agen'],
+  ['claude-code', 'Claude Code', 'Beri Claude Code sesuatu yang bisa lulus atau gagal', 'bab/claude-code'],
 );

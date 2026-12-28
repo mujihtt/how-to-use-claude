@@ -36,4 +36,6 @@ const DAFTAR_ISI = [
   ['seo-teknis', 'SEO teknis', 'Teknis hanya perlu benar, tidak perlu sempurna', 'js/sumber-seo bab/seo/teknis'],
   ['seo-tautan', 'Tautan dan cara curang', 'Tautan yang baik adalah rekomendasi. Yang dibeli hanya pura-pura', 'js/sumber-seo bab/seo/tautan'],
   ['seo-ukur', 'Baca Search Console', 'Satu baris data, satu tindakan', 'js/sumber-seo bab/seo/ukur'],
+  ['seo-contoh', 'Contoh SEO 8 minggu', 'Satu tukang AC, 19 jam kerja, dari judul “Home” sampai keputusan', 'bab/seo/contoh-isi bab/seo/contoh'],
+  ['seo-jasa', 'Menjual jasa SEO', 'Jual pekerjaan yang bisa diperiksa, bukan peringkat satu', 'js/sumber-penghasilan js/sumber-sampingan bab/uang/sampingan-isi js/sumber-seo bab/seo/jasa'],
 ];
