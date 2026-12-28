@@ -1,31 +1,25 @@
 # KitabKu
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 89 bab dalam sebelas jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 88 bab dalam delapan bagian, ditambah beranda untuk mencari. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
 **Cara membuka:** unduh repo ini lalu buka `index.html` di peramban. Tidak ada yang perlu dipasang.
 
-## Alur belajar
+## Susunan
 
-```mermaid
-flowchart LR
-  U["Cari uang"] --> M["Marketing"] --> O["SEO"] --> F["Afiliasi"] --> P["Resep penghasilan"] --> B["Cara menyuruh"] --> D["Efektif dan efisien"] --> C["Kasus nyata"] --> S["Bercerita"] --> A["Cara kerja AI"] --> E["Bekal"]
-```
-
-| Jilid | Bab | Berkas di `bab/` |
+| Bagian | Bab | Kelompok |
 |---|---|---|
-| Cari uang | Pemilih ide, kalkulator side hustle worth it, 12 sampingan yang dihitung per jam, 9 kisah nyata, 5 contoh yang dikerjakan sampai selesai, YouTube dan syarat monetisasi 2027, 20 ide jasa, penilaian cara yang sudah ramai, klien pertama, jalur 30 hari, paket dokumen, jurnal uji 7 hari, kalkulator komisi | `uang/*` `penghasilan/hitung` |
-| Marketing | Kalkulator kebocoran penjualan, laba setelah potongan, pilih saluran, tulis promosi, chat sampai dibayar, uji dua versi, mitos marketing diuji, rencana Lebaran 2027, 12 celah, peta rival, 12 trik curang dan tandanya, 8 resep, cara kotor dan gantinya | `marketing/*` |
-| SEO | Hitungan worth it, kata kunci, pemeriksa judul, isi yang khas, Google Maps, teknis dan data usaha, tautan dan 12 cara curang, jawaban AI, Search Console, marketplace dan YouTube, contoh 8 minggu, menjual jasa, 8 prompt | `seo/*` |
-| Afiliasi | Kalkulator komisi yang benar-benar masuk, 18 cara curang dan akhirnya, 14 cara baik dan dasarnya, zona abu-abu, afiliasi lewat SEO dan contoh artikelnya, 6 resep | `afiliasi/*`, `penghasilan/afiliasi.js` |
-| Resep penghasilan | 18 resep: kreator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |
-| Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt, minta AI membuat prompt, prompt terlarang, uji ketahanan bot | `terlarang/*` `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` `buatkan` `buatkan-data` |
-| Efektif dan efisien | Kalkulator waktu, kalkulator biaya, pemilih fitur, agen, Claude Code, uji prompt | `pilah` `hemat` `fitur` `agen` `claude-code` `ukur` |
-| Kasus nyata | Hasil terukur, kegagalan mahal, 30 resep: usaha, kantor, belajar, kode, harian | `kasus` `gagal` `resep/*` |
-| Bercerita | Kemampuan pribadi: dari laporan ke cerita, bercerita 60 detik, 3 cerita pendek yang dibedah, ruang menulis, latihan 30 hari | `cerita/*` |
-| Cara kerja AI | Tebak kata, alur jawaban, token, cara AI belajar, konteks dan kuota | `mulai` `alur` `token` `latih` `konteks` |
-| Bekal | Keamanan dan aturan Indonesia, kuis, kamus, pencarian, sumber | `aman` `kuis` `kamus` `isi` `sumber` |
+| [Cari uang](https://mujihtt.github.io/how-to-use-claude/#bagian-uang) | 14 | Pilih jalan, Ide jasa, Dapat klien |
+| [Marketing](https://mujihtt.github.io/how-to-use-claude/#bagian-marketing) | 12 | Periksa dulu, Promosi sampai dibayar, Celah dan rival |
+| [SEO](https://mujihtt.github.io/how-to-use-claude/#bagian-seo) | 12 | Dasar, Tempat muncul, Rawat dan ukur, Praktik |
+| [Konten dan afiliasi](https://mujihtt.github.io/how-to-use-claude/#bagian-konten) | 9 | Hitung dulu, YouTube, Afiliasi yang bertahan, Curang dan batasnya |
+| [Prompt siap pakai](https://mujihtt.github.io/how-to-use-claude/#bagian-prompt) | 11 | Untuk penghasilan, Untuk kerja dan hidup |
+| [Menyuruh AI](https://mujihtt.github.io/how-to-use-claude/#bagian-menyuruh) | 12 | Menulis prompt, Hemat dan tepat, AI yang bekerja sendiri |
+| [Memahami AI](https://mujihtt.github.io/how-to-use-claude/#bagian-memahami) | 13 | Cara kerjanya, Bukti di lapangan, Keamanan, Latihan dan rujukan |
+| [Bercerita](https://mujihtt.github.io/how-to-use-claude/#bagian-cerita) | 5 | Bercerita langsung, Cerita pendek, Berlatih |
+
+Susunan ini hanya diatur di `js/susunan.js`. Memindahkan bab ke kelompok lain tidak mengubah alamatnya, jadi tautan lama tetap berlaku. Letak berkas di `bab/` mengikuti topik asalnya, bukan bagiannya.
 
 ## Prompt dalam satu menit
 
@@ -42,10 +36,10 @@ Tolok ukur  : syarat yang bisa dicek
 
 - **Menambah ide:** tambahkan satu objek di salah satu `bab/uang/celah-*.js`. Bentuknya dijelaskan di `bab/uang/tampilan.js`, dan pemilih di bab pertama ikut diperbarui.
 - **Menambah resep:** tambahkan satu objek di `bab/resep/<bidang>.js` atau `bab/penghasilan/<bidang>.js`. Bentuknya dijelaskan di `bab/resep/tampilan.js`.
-- **Menambah bab:** buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`, muat di `index.html`, lalu tulis id-nya di `js/susunan.js`.
+- **Menambah bab:** buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`, muat di `index.html`, lalu tulis id-nya di kelompok yang cocok di `js/susunan.js`.
 - **Menambah sumber:** isi salah satu `js/sumber*.js`, lalu panggil `rujuk('kunci')` di bab yang memakainya.
 
-Alat bersama ada di `js/alat.js`, tombol Claude di `js/claude.js`, perpindahan bab di `js/app.js`, tampilan di `css/`. Setiap berkas dijaga di bawah 10 KB.
+Alat bersama ada di `js/alat.js`, tombol Claude di `js/claude.js`, menu dan perpindahan bab di `js/app.js`, beranda di `bab/isi.js`, halaman depan bagian di `bab/bagian.js`, tampilan di `css/`. Setiap berkas dijaga di bawah 10 KB.
 
 ## Sumber
 

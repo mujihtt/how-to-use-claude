@@ -1,5 +1,5 @@
 bab({
-  id: 'afiliasi-curang', nama: `${CURANG.length} cara curang`,
+  id: 'afiliasi-curang', nama: `${CURANG.length} cara curang afiliasi`,
   html: () => pintu(`${CURANG.length} cara curang di dunia afiliasi, dan bagaimana akhirnya`, 'Sebagian terlihat menghasilkan, setidaknya untuk sementara. Di sini kamu melihat polanya, risikonya, cara mengenalinya, dan cara jujur yang mengejar hasil yang sama.',
     `<div class="kertas"><h3>Tampilkan</h3><div class="baris">${['Semua', ...KELOMPOK_CURANG].map((x, i) => `<button type="button" class="t" data-k="${i - 1}" aria-pressed="${!i}">${x}</button>`).join('')}</div><p id="k-ket" aria-live="polite" style="margin-top:14px"></p></div>`) + `
     <section class="pita"><h2>Yang jarang diceritakan penjual trik</h2><div class="petak tiga">

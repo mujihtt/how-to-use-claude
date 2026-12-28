@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-harian', nama: 'Kehidupan sehari-hari',
+  id: 'resep-harian', nama: 'Prompt sehari-hari',
   judul: 'Enam resep untuk urusan sehari-hari', teks: 'Melamar kerja, memahami kontrak, merencanakan perjalanan, sampai menyiapkan percakapan yang sulit.',
   resep: [
     {n: 'Lamaran kerja', w: 'Setiap lowongan butuh CV yang berbeda.', s: ['CV lengkap', 'Teks lowongan'],

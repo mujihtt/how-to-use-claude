@@ -1,5 +1,5 @@
 babIde({
-  id: 'celah-3', nama: 'Ide: lima dugaan baru',
+  id: 'celah-3', nama: '5 ide yang belum terbukti',
   judul: 'Lima ide yang belum terbukti, jadi ujilah lebih dulu', teks: 'Belum ada data untuk ide di halaman ini. Kabar baiknya, menghubungi beberapa orang selama tujuh hari sudah memberi petunjuk, dengan modal kecil.',
   ide: [
     {n: 'Pengingat tagihan yang sopan', c: ['rapi', 'ngobrol'], q: 1, i: 'Barang sudah dikirim, uangnya belum datang, dan pemiliknya sungkan menagih. Jual keberaniannya dalam bentuk sistem.',

@@ -2,7 +2,7 @@
   const ISI = {b: 'Rak Bumbu Dapur', m: 'Kayu Jati', u: '30 cm', f: 'Muat 12 Botol', w: 'Tempel Dinding', k: ''};
   const NAMA = {b: 'Nama barang seperti yang diketik pembeli', m: 'Bahan atau merek', u: 'Ukuran atau jumlah', f: 'Fungsi utama', w: 'Cara pakai atau tempat', k: 'Warna atau varian (boleh kosong)'};
   bab({
-    id: 'seo-toko', nama: 'Marketplace dan YouTube',
+    id: 'seo-toko', nama: 'SEO marketplace dan YouTube',
     html: () => pintu('Di marketplace, pembeli mengetik nama barang, bukan nama tokomu', 'Susun judul dari potongan yang jelas. Urutannya mulai dari yang paling mungkin diketik.',
       `<div class="kertas">${Object.keys(ISI).map(k => `<label for="q-${k}" style="margin-top:6px">${NAMA[k]}</label><input type="text" id="q-${k}" data-q="${k}" maxlength="60" autocomplete="off">`).join('')}<p id="q-judul" aria-live="polite" style="font:700 22px/1.35 var(--judul);margin-top:16px;overflow-wrap:anywhere"></p><div class="baris" style="margin-top:10px"><button type="button" class="t" id="q-salin">Salin judul</button><span class="kecil" id="q-ket"></span></div></div>`) + `
     <section class="pita"><h2>Judul produk sebelum dan sesudah</h2><table class="stack"><thead><tr><th>Sebelum</th><th>Sesudah</th></tr></thead><tbody>${[

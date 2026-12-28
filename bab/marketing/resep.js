@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-marketing', nama: 'Resep marketing',
+  id: 'resep-marketing', nama: 'Prompt marketing',
   judul: 'Delapan resep marketing dengan modal kecil', teks: 'AI cepat menulis iklan, tetapi tidak tahu siapa pembelimu. Karena itu, setiap resep meminta bahan nyata lebih dulu.',
   resep: [
     {n: 'Menemukan bahasa pembeli', w: 'Iklanmu terdengar sama dengan semua orang.', s: ['30 ulasan atau chat, nama dihapus', 'Ulasan produk pesaing'],

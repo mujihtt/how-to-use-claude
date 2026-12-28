@@ -22,7 +22,7 @@
       <div><h3>Angka besar belum tentu laba</h3><p>Nilai transaksi, omzet, dan hasil bulan terbaik terdengar mirip dengan penghasilan. Tanyakan sisa bersihnya.</p></div>
       <div><h3>Jam jarang disebut</h3><p>Hanya data Grab yang menyebut lama kerja sehari, itu pun berupa rentang. Tanpa jam, kamu tidak bisa tahu apakah itu worth it.</p></div>
       <div><h3>Mulai dari yang sudah kenal</h3><p>Annisa mendapat tawaran dari kakak tingkat. Orang yang sudah percaya kepadamu tidak perlu diyakinkan dari nol.</p></div></div>
-      <p style="margin-top:22px">Mau lihat pekerjaannya dari awal sampai ditagih? Buka <a href="#contoh-sampingan">5 contoh dikerjakan</a>.</p></section>
+      <p style="margin-top:22px">Mau lihat pekerjaannya dari awal sampai ditagih? Buka <a href="#contoh-sampingan">5 contoh pekerjaan</a>.</p></section>
     <section class="pita gelap"><h2>Bongkar kisah sukses yang kamu lihat</h2>${kotakSalin(`<kisah>
 (tempel berita, unggahan, atau transkrip video)
 </kisah>

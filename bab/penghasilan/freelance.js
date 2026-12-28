@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-freelance', nama: 'Freelancer',
+  id: 'resep-freelance', nama: 'Prompt freelancer',
   judul: 'Enam resep untuk freelancer', teks: 'Klien tidak membeli teks buatan AI, karena mereka bisa membuatnya sendiri. Mereka membeli orang yang memahami masalahnya dan bertanggung jawab atas hasilnya.',
   resep: [
     {n: 'Merumuskan jasa', w: 'Bisa banyak hal, tetapi klien tidak tahu harus membayarmu untuk apa.', s: ['Pekerjaan yang pernah selesai', 'Orang yang mudah kamu hubungi'],

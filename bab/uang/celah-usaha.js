@@ -1,5 +1,5 @@
 babIde({
-  id: 'celah', nama: 'Ide: uang di usaha orang',
+  id: 'celah', nama: '7 ide dari usaha orang',
   judul: 'Tujuh kebocoran uang yang bisa kamu tambal', teks: 'Usaha yang sudah punya pembeli adalah tempat tercepat mencari bayaran. Uangnya sudah ada, hanya bocor di tempat yang tidak sempat diurus pemiliknya.',
   ide: [
     {n: 'Chat yang tidak dibalas', c: ['ngobrol'], q: 1, i: 'Usaha membayar iklan, lalu membiarkan calon pembelinya menunggu. Jual balasan cepat.',

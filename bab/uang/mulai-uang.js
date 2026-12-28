@@ -1,8 +1,8 @@
 {
   const PUNYA = [['ngobrol', 'Mudah mengobrol'], ['rapi', 'Telaten dan rapi'], ['visual', 'Bisa foto atau video'], ['bahasa', 'Kuat di bahasa'], ['teknis', 'Suka spreadsheet atau kode']];
   bab({
-    id: 'uang', nama: 'Mulai dari sini',
-    html: () => pintu('Orang tidak membayar AI. Mereka membayar masalah yang beres.', 'Kitab ini untuk kamu yang ingin menambah penghasilan dengan bantuan AI. Pilih yang paling mirip denganmu, lalu ambil satu ide dan uji minggu ini.',
+    id: 'uang', nama: 'Cari ide yang cocok',
+    html: () => pintu('Orang tidak membayar AI. Mereka membayar masalah yang beres.', 'Pilih yang paling mirip denganmu, lalu ambil satu ide dan uji minggu ini.',
       `<div class="kertas"><h3>Aku orangnya</h3><div class="baris" id="g-punya">${PUNYA.map(([k, n]) => `<button type="button" class="t" data-p="${k}" aria-pressed="false">${n}</button>`).join('')}</div>
         <h3 style="margin-top:20px">Aku butuh uangnya</h3><div class="baris" id="g-cepat"><button type="button" class="t" data-c="1" aria-pressed="false">Secepatnya</button><button type="button" class="t" data-c="0" aria-pressed="false">Boleh dibangun pelan</button></div>
         <h3 style="margin-top:24px">Ide untukmu</h3><div class="papan" id="g-ide" aria-live="polite"></div></div>`) + `
@@ -34,7 +34,10 @@ Lalu tulis 5 celah. Untuk tiap celah:
 - Alasan paling kuat ide ini gagal
 
 Urutkan menurut seberapa cepat saya bisa tahu orang mau membayar. Tandai semua yang masih dugaan. Jangan menulis perkiraan penghasilan.`)}</section>
-    <section class="pita"><h2>Isi kitab</h2><p>Sudah punya pekerjaan utama? Mulai dari <a href="#sampingan">Side hustle worth it?</a> Bingung mulai dari mana? Ikuti <a href="#jalur">Jalur 30 hari</a>. Kalau hanya punya satu jam, baca satu ide, lalu langsung ke bab Klien pertama dan Jurnal uji. Bab cara menyuruh AI bisa menyusul saat hasilnya belum memuaskan.</p><div class="petak" id="peta" style="margin-top:26px"></div></section>`,
+    <section class="pita"><h2>Setelah punya satu ide</h2><div class="petak tiga">
+      <div><h3><a href="#sampingan">Hitung per jamnya</a></h3><p>Bandingkan dengan upah pekerjaanmu sekarang.</p></div>
+      <div><h3><a href="#klien">Hubungi orang pertama</a></h3><p>Tujuh hari, dengan contoh pesannya.</p></div>
+      <div><h3><a href="#jalur">Ikuti jalur 30 hari</a></h3><p>Satu tugas sehari sampai menagih klien.</p></div></div></section>`,
     mulai(akar) {
       const $ = s => akar.querySelector(s), pilih = ambil('celah', {p: [], c: null});
       const gambar = () => {
@@ -52,8 +55,6 @@ Urutkan menurut seberapa cepat saya bisa tahu orang mau membayar. Tandai semua y
         else pilih.c = pilih.c === +b.dataset.c ? null : +b.dataset.c;
         simpan('celah', pilih); gambar();
       };
-      $('#peta').innerHTML = JILID.map(j => `<div><h3>${j.nama}</h3><p>${j.ringkas}</p><div class="papan">${
-        j.bab.map(id => `<a class="m k s" href="#${id}">${cariBab(id).nama}</a>`).join('')}</div></div>`).join('');
       gambar();
       return () => { akar.onclick = null; };
     },

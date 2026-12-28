@@ -11,7 +11,7 @@
   };
   const des = x => x.toLocaleString('id-ID', {maximumFractionDigits: 1});
   bab({
-    id: 'seo-ukur', nama: 'Baca datanya',
+    id: 'seo-ukur', nama: 'Baca Search Console',
     html: () => pintu('Satu baris data, satu tindakan', 'Salin satu baris dari laporan Performa di Search Console. Atau pilih contoh di bawah.',
       `<div class="kertas"><div class="petak tiga" style="gap:10px 16px">${[['t', 'Tayangan'], ['k', 'Klik'], ['p', 'Posisi rata-rata']].map(([k, n]) => `<div style="border:0;padding:0"><label for="u-${k}">${n}</label><input type="text" inputmode="decimal" id="u-${k}" data-u="${k}" maxlength="9" autocomplete="off"></div>`).join('')}</div><div class="baris" style="margin-top:14px">${CONTOH.map(([n], i) => `<button type="button" class="t" data-c="${i}">${n}</button>`).join('')}</div>
         <div aria-live="polite" style="margin-top:18px"><span class="vonis" id="u-vonis"></span><p id="u-ctr"></p><p id="u-aksi" style="margin-top:8px"></p></div></div>`) + `

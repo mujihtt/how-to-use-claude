@@ -1,5 +1,5 @@
 bab({
-  id: 'mulai', nama: 'Tebak kata',
+  id: 'mulai', nama: 'AI menebak kata',
   html: () => pintu('AI menebak kata berikutnya. Prompt yang baik mempersempit tebakannya.',
     'Coba di sini. Model mini ini hanya belajar dari 32 kalimat, tetapi cara menebaknya nyata. Geser konteks dari 1 ke 3 kata dan lihat pilihannya menyusut.',
     `<div class="papan" id="kalimat" aria-live="polite" style="min-height:106px;margin-bottom:18px"></div>

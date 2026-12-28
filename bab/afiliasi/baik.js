@@ -5,7 +5,7 @@
     ['Di atas 10 ribu', ['Lihat Skor Performa Promosi di aplikasi. Yang disarankan 4,5. Di bawah 3,0, jangkauanmu bisa terpengaruh.', 'Hentikan barang dengan retur tertinggi walau komisinya besar.', 'Tawarkan paket video berbayar ke tiga penjual yang barangnya sudah pernah laku lewat kamu.'], ['promo']],
   ];
   bab({
-    id: 'afiliasi-baik', nama: `${BAIK.length} cara baik`,
+    id: 'afiliasi-baik', nama: `${BAIK.length} cara baik afiliasi`,
     html: () => pintu(`${BAIK.length} rahasia afiliasi yang tidak perlu disembunyikan`, 'Isinya tertulis di aturan resmi dan penelitian terbuka, tetapi panjang dan tersebar. Setiap cara di sini menyebutkan dasarnya.',
       `<div class="kertas"><h3>Akunmu sekarang</h3><div class="baris">${TAHAP.map((x, i) => `<button type="button" class="t" data-tahap="${i}" aria-pressed="false">${x[0]}</button>`).join('')}</div><div id="g-langkah" aria-live="polite" style="margin-top:16px"></div></div>`) + `
     <section class="pita">${BAIK.map(([n, j, k, l, s], i) => `<article class="temuan"><div><h2 style="font-size:24px">${i + 1}. ${n}</h2><span class="vonis ${j === 2 ? '' : 'ya'}" style="margin-top:10px">${DASAR_BAIK[j]}</span></div><div><p>${k}</p>${s.length ? rujuk(...s) : ''}</div><p><strong>Lakukan:</strong> ${l}</p></article>`).join('')}

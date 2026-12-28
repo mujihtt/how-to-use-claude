@@ -11,7 +11,7 @@
   const TIPE = [['HVACBusiness', 'Servis AC'], ['Restaurant', 'Rumah makan'], ['AutoRepair', 'Bengkel'], ['HairSalon', 'Salon'], ['Store', 'Toko'], ['ProfessionalService', 'Jasa profesional'], ['LocalBusiness', 'Usaha lain']];
   const data = v => `<script type="application/ld+json">\n${JSON.stringify({'@context': 'https://schema.org', '@type': v.j, name: v.n, url: v.u, telephone: v.p, address: {'@type': 'PostalAddress', streetAddress: v.a, addressLocality: v.k, addressRegion: v.v, postalCode: v.z, addressCountry: 'ID'}, openingHoursSpecification: [{'@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: v.b, closes: v.t}]}, null, 2).replace(/</g, '\\u003c')}\n<\/script>`;
   bab({
-    id: 'seo-teknis', nama: 'Teknis tanpa pusing',
+    id: 'seo-teknis', nama: 'SEO teknis',
     html: () => pintu('Teknis hanya perlu benar, tidak perlu sempurna', 'Pilih gejalanya, lalu periksa dari atas ke bawah. Berhenti saat masalahnya ketemu.',
       `<div class="kertas"><label for="t-g">Gejala</label><select id="t-g">${GEJALA.map(([n], i) => `<option value="${i}">${n}</option>`).join('')}</select><ol id="t-l" aria-live="polite" style="margin-top:14px"></ol></div>`) + `
     <section class="pita"><h2>Pasang sekali, lalu lupakan</h2><div class="petak tiga">

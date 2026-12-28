@@ -1,7 +1,7 @@
 {
   const HARI = LATIHAN.flatMap(([g, x]) => x.map(y => [g, ...y]));
   bab({
-    id: 'latihan-cerita', nama: 'Latihan 30 hari',
+    id: 'latihan-cerita', nama: 'Latihan cerita 30 hari',
     html: () => pintu('Sepuluh menit sehari, satu kemampuan setiap kali', 'Baca tugasnya, tulis, lalu lihat contohnya. Hari yang terlewat tidak perlu dibayar. Lanjutkan saja.',
       `<div class="kertas"><p class="kecil" id="h-grup"></p><h2 id="h-judul" tabindex="-1" style="margin:4px 0 8px"></h2><p id="h-tugas"></p><label for="h-tulis" style="margin-top:14px">Tulisanmu</label><textarea id="h-tulis" rows="7" maxlength="6000"></textarea>
         <div class="baris" style="margin-top:12px"><button type="button" class="t u" id="h-ok"></button><button type="button" class="t" id="h-lihat">Lihat contoh</button></div><p id="h-contoh" hidden style="margin-top:14px;padding:12px 14px;border-radius:4px;background:var(--kuning);color:#2a0d24"></p></div>`) + `

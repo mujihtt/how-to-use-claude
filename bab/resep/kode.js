@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-kode', nama: 'Kode dan data',
+  id: 'resep-kode', nama: 'Prompt kode dan data',
   judul: 'Enam resep untuk kode dan data', teks: 'Ditulis untuk Claude Code, tetapi bisa dipakai di alat lain. Kuncinya satu: beri AI sesuatu yang bisa dijalankan untuk membuktikan hasilnya benar.',
   resep: [
     {n: 'Memahami proyek asing', w: 'Baru bergabung, atau membuka kode lama yang tak seorang pun ingat.', s: ['Akses ke repositori', 'Satu alur yang ingin dipahami'],

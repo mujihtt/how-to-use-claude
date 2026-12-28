@@ -18,7 +18,6 @@
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Figtree",system-ui,sans-serif;overflow-x:clip}
 main:focus{outline:0}
 h1,h2,h3{font-family:var(--judul);line-height:1.1;margin:0;text-wrap:balance}
@@ -35,13 +34,6 @@ pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 "Figtree
 code{overflow-wrap:anywhere;font-size:.94em}
 :focus-visible{outline:3px solid var(--kuning);outline-offset:2px;box-shadow:0 0 0 2px #2a0d24}
 
-nav{background:var(--plum);padding:6px 0;z-index:5}
-nav div{display:flex;gap:4px;padding:0 max(5vw,16px);scrollbar-width:none}
-nav a{flex:none;color:#fbeee8;text-decoration:none;font:600 15px/1 var(--judul);padding:14px 12px;border-radius:4px}
-nav a:hover{background:#ffffff1f}
-nav div:first-child a[aria-current]{box-shadow:inset 0 -3px var(--kuning);border-radius:0}
-nav [aria-current=page]{background:var(--kuning);color:#2a0d24}
-@media(min-width:900px){nav{position:sticky;top:0}html{scroll-padding-top:120px}}
 .scroll{overflow-x:auto}
 
 .pita{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}

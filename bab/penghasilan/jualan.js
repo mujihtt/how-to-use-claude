@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-jualan', nama: 'Produk digital dan reseller',
+  id: 'resep-jualan', nama: 'Prompt produk digital',
   judul: 'Enam resep untuk produk digital dan reseller', teks: 'Membuat produk sekarang mudah. Yang sulit adalah memastikan ada orang yang mau membayar, jadi resep pertama dimulai dari sana.',
   resep: [
     {n: 'Menguji ide sebelum membuat', w: 'Takut berbulan-bulan membuat sesuatu yang tidak laku.', s: ['Ide dalam satu kalimat', '10 orang yang mungkin membeli'],

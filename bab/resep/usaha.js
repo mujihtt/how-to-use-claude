@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-usaha', nama: 'Usaha kecil',
+  id: 'resep-usaha', nama: 'Prompt usaha kecil',
   judul: 'Enam resep untuk usaha kecil', teks: 'Dari deskripsi produk sampai membaca laporan penjualan. Mulai dari yang paling sering kamu kerjakan setiap minggu.',
   resep: [
     {n: 'Deskripsi banyak produk', w: 'Puluhan produk belum punya deskripsi, atau semuanya terdengar sama.', s: ['Tabel produk: nama, bahan, ukuran, harga', 'Satu deskripsi yang kamu suka'],

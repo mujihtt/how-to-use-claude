@@ -9,7 +9,7 @@
     ['Afiliasi dengan video AI', 'Bisa, asal jujur', 'Barangnya tetap harus kamu coba. Video realistis buatan AI wajib diberi label di TikTok.', 'Pakai AI untuk riset dan naskah. Pakai tanganmu untuk buktinya.', ['tiktok']],
   ];
   bab({
-    id: 'ramai', nama: 'Yang sudah ramai',
+    id: 'ramai', nama: 'Cara yang sudah ramai',
     html: () => pintu('Kalau caranya ada di semua iklan, kamu datang terlambat', 'Tujuh cara mencari uang dengan AI yang paling sering dijual sebagai jalan mudah, dan penilaian terus terangnya.',
       `<div class="papan">${RAMAI.map(r => `<span class="m ${/Bisa|Hitung/.test(r[1]) ? 'k' : 'p'}">${r[0]}</span>`).join('')}</div><p style="margin-top:18px">Magnet kuning masih layak dengan syarat. Magnet gelap sebaiknya dihindari atau diubah bentuknya.</p>`) + `
     <section class="pita">${RAMAI.map(([n, v, t, l, s]) => `<div class="temuan"><div><h2 style="font-size:26px">${n}</h2><span class="vonis ${/Bisa|Hitung/.test(v) ? 'ya' : 'tidak'}">${v}</span></div><div><p>${t}</p>${s.length ? rujuk(...s) : '<small>Penilaian penulis, tanpa data khusus.</small>'}</div><p><strong>Lebih baik:</strong> ${l}</p></div>`).join('')}</section>

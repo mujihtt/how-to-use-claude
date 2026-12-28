@@ -9,7 +9,7 @@
   ];
   const rp = x => 'Rp' + angka(Math.round(x));
   bab({
-    id: 'penghasilan', nama: 'Hitung komisi',
+    id: 'penghasilan', nama: 'Hitung target tayangan',
     html: () => pintu('Hitung dulu berapa tayangan yang dibutuhkan untuk targetmu', 'Kalkulator untuk afiliator. Angka awalnya hanya contoh, bukan rata-rata. Ganti dengan data dari dasbormu.',
       `<div class="kertas dua" style="gap:22px 32px"><div style="display:grid;gap:10px">
         ${[['tayang', 'Tayangan sebulan', 0, TAYANG.length - 1, 1, 5], ['klik', 'Yang mengeklik tautan', .1, 5, .1, 1], ['beli', 'Pengeklik yang membeli', .2, 10, .2, 2], ['harga', 'Harga rata-rata barang', 10, 1000, 10, 80], ['komisi', 'Komisi', 1, 30, 1, 8], ['jam', 'Jam kerja sebulan', 5, 200, 5, 40]]

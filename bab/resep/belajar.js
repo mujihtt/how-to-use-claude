@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-belajar', nama: 'Belajar dan mengajar',
+  id: 'resep-belajar', nama: 'Prompt belajar dan mengajar',
   judul: 'Enam resep untuk belajar dan mengajar', teks: 'Riset menunjukkan jawaban instan bisa menurunkan hasil ujian. Resep ini membuat AI membimbing, bukan mengerjakan.',
   resep: [
     {n: 'Tutor yang menahan jawaban', w: 'Kamu ingin paham, bukan sekadar selesai.', s: ['Soal atau topik', 'Usahamu sejauh ini'],

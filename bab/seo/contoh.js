@@ -1,5 +1,5 @@
 bab({
-  id: 'seo-contoh', nama: 'Contoh 8 minggu',
+  id: 'seo-contoh', nama: 'Contoh SEO 8 minggu',
   html: () => pintu('Satu tukang AC, 19 jam kerja, dari judul “Home” sampai keputusan', 'Ikuti minggunya. Setiap langkah berisi hasil jadi yang bisa kamu tiru bentuknya.',
     `<div class="kertas"><div class="baris">${SEO_MINGGU.map((x, i) => `<button type="button" class="t" data-w="${i}" aria-pressed="false" aria-label="${x.m}" style="width:52px;padding:10px 0">${i + 1}</button>`).join('')}</div><div aria-live="polite" style="margin-top:18px"><p class="kecil" id="w-m"></p><h2 id="w-n" style="margin:4px 0 8px"></h2><p id="w-t"></p></div></div>`) + `
     <section class="pita"><div class="dua"><div id="w-h"></div><div><h2>Catatan</h2><p id="w-c"></p><div class="baris" style="margin-top:18px"><button type="button" class="t u" id="w-lanjut">Minggu berikutnya</button></div><p class="kecil" style="margin-top:20px">Dingin Jaya, Andi, dan semua angkanya rekaan. Contoh ini menunjukkan bentuk pekerjaan, bukan hasil yang dijanjikan.</p></div></div></section>

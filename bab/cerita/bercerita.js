@@ -31,7 +31,7 @@
       <li><h3><a href="#cerita-lisan">Bercerita langsung</a></h3><p>Untuk obrolan, wawancara, dan rapat. Ada pengatur waktu 60 detik.</p></li>
       <li><h3><a href="#cerpen">Baca 3 cerita pendek</a></h3><p>Baca utuh dulu, lalu buka bedahannya.</p></li>
       <li><h3><a href="#cerpen-tulis">Tulis ceritamu</a></h3><p>Dari enam pertanyaan sampai naskah yang sudah direvisi.</p></li>
-      <li><h3><a href="#latihan-cerita">Latihan 30 hari</a></h3><p>Sepuluh menit sehari. Tulisanmu tersimpan di browser ini saja.</p></li></ol></section>`,
+      <li><h3><a href="#latihan-cerita">Latihan cerita 30 hari</a></h3><p>Sepuluh menit sehari. Tulisanmu tersimpan di browser ini saja.</p></li></ol></section>`,
     mulai(akar) {
       const $ = s => akar.querySelector(s); let i = 0;
       const gambar = () => { $('#b-n').textContent = `${i + 1} dari ${TAHAP.length}`; ['j', 'c', 'k'].forEach((x, k) => { $('#b-' + x).textContent = TAHAP[i][k]; }); };

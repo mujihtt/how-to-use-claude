@@ -9,7 +9,7 @@
     {n: 'Menempelkan sebanyak mungkin bahan', v: 'tidak', h: 'Merugikan', t: 'Informasi di tengah teks panjang lebih sering terlewat daripada yang di awal atau akhir. Uji pada 18 model juga menemukan keandalan menurun ketika masukan memanjang, bahkan untuk tugas sederhana.', l: 'Pilih bagian yang relevan. Minta kutipannya dulu sebelum kesimpulan.', s: ['tengah', 'chroma']},
   ];
   bab({
-    id: 'bukti', nama: 'Mitos dan bukti',
+    id: 'bukti', nama: 'Mitos prompt diuji',
     html: () => pintu('Trik prompt mana yang memang terbukti?', 'Tebak dulu. Tekan satu trik untuk melihat hasil pengujiannya.',
       `<div class="papan" style="margin-bottom:18px">${TRIK.map((t, i) => `<button type="button" class="m" data-i="${i}">${t.n}</button>`).join('')}</div><div class="kertas" id="v" aria-live="polite" style="min-height:190px"></div>`) + `
     <section class="pita"><h2>Semua temuannya</h2>

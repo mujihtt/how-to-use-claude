@@ -16,7 +16,7 @@
   };
   const html = v => `<title>${esc(v.t)}</title>\n<meta name="description" content="${esc(v.d).replace(/"/g, '&quot;')}">`;
   bab({
-    id: 'seo-halaman', nama: 'Satu halaman yang benar',
+    id: 'seo-halaman', nama: 'Judul dan halaman',
     html: () => pintu('Judul dan ringkasan adalah iklan gratismu di Google', 'Ubah isinya dan lihat perkiraan tampilannya. Pemeriksaannya langsung berjalan.',
       `<div class="kertas">${Object.keys(ISI).map(k => `<label for="o-${k}" style="margin-top:8px">${NAMA[k]}</label>${k === 'd' ? `<textarea id="o-d" data-o="d" rows="3" maxlength="400"></textarea>` : `<input type="text" id="o-${k}" data-o="${k}" maxlength="160" autocomplete="off">`}`).join('')}</div>`) + `
     <section class="pita"><div class="dua"><div><h2>Perkiraan tampilan</h2><div style="border:2px solid var(--garis);border-radius:8px;padding:18px;margin-top:14px;overflow-wrap:anywhere"><p class="kecil" id="o-pu"></p><p id="o-pt" style="font-size:21px;line-height:1.3;color:light-dark(#1a0dab,#a9c1ff);margin:4px 0"></p><p id="o-pd" style="font-size:15px"></p></div><div id="o-kode" style="margin-top:18px"></div></div>

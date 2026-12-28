@@ -1,5 +1,5 @@
 bab({
-  id: 'pilah', nama: 'Pilih tugasnya',
+  id: 'pilah', nama: 'Pilih tugas untuk AI',
   html: () => pintu('Serahkan tugas yang untung setelah dihitung dengan waktu memeriksanya',
     'AI yang menulis dalam satu menit tetap rugi bila memeriksanya makan satu jam. Masukkan perkiraanmu.',
     `<div class="kertas dua" style="gap:22px 32px"><div style="display:grid;gap:12px">

@@ -8,7 +8,7 @@
     ['Saring sebelum menempel', '(laporan 80 halaman) Apa kesimpulan soal penjualan?', '(ringkasan eksekutif dan bab 4) Apa kesimpulan soal penjualan?', 'Bacaan lebih sedikit, dan jawabannya sering lebih tepat karena tidak ada pengalih.'],
   ];
   bab({
-    id: 'hemat', nama: 'Hitung biaya',
+    id: 'hemat', nama: 'Hitung biaya AI',
     html: () => pintu('Bandingkan biaya sebelum memilih model', 'Kalkulator untuk pemakai API. Bila kamu memakai aplikasi Claude, angkanya tidak muncul di tagihan, tetapi polanya sama: keluaran panjang dan model besar lebih cepat menghabiskan kuota.',
       `<div class="kertas dua" style="gap:22px 32px"><div style="display:grid;gap:10px">
         ${[['masuk', 'Token masuk per tugas', 200, 50000, 200, 3000], ['keluar', 'Token keluar per tugas', 100, 10000, 100, 800], ['kali', 'Tugas per bulan', 100, 50000, 100, 5000], ['tetap', 'Masukan yang tetap sama (%)', 0, 95, 5, 60]]

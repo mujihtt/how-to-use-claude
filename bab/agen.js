@@ -1,5 +1,5 @@
 bab({
-  id: 'agen', nama: 'AI yang bekerja',
+  id: 'agen', nama: 'Agen AI',
   html: () => pintu('Agen AI mengerjakan tugas, bukan hanya menjawab',
     'Ia bertindak, melihat hasilnya, lalu menentukan langkah berikutnya: membuka berkas, mencari di web, menjalankan kode. Kamu tidak mendikte setiap langkah, jadi tujuan dan batasnya harus jelas.',
     `<div class="kertas"><h3>“Buat rekap pengeluaran dari 40 foto nota ini”</h3>

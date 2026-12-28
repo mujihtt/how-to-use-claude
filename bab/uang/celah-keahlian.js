@@ -1,5 +1,5 @@
 babIde({
-  id: 'celah-2', nama: 'Ide: uang dari keahlian',
+  id: 'celah-2', nama: '8 ide dari keahlian',
   judul: 'Delapan keahlian kecil yang jarang ditawarkan', teks: 'Kamu tidak perlu menjadi ahli AI. Kamu perlu menjadi orang yang mau mengurus hal yang membuat orang lain malas.',
   ide: [
     {n: 'Klip untuk pembicara, bukan artis', c: ['visual'], q: 1, i: 'Berhenti mengejar bayaran per tayangan. Jual paket klip bulanan ke orang yang hidup dari kepercayaan.',

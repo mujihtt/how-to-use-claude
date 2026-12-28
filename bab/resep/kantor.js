@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-kantor', nama: 'Kerja kantor',
+  id: 'resep-kantor', nama: 'Prompt kerja kantor',
   judul: 'Enam resep untuk pekerjaan kantor', teks: 'Rapat, laporan, surat, dan perbandingan dokumen. Pastikan dulu aturan perusahaanmu membolehkan dokumennya masuk ke AI.',
   resep: [
     {n: 'Notulen jadi tindakan', w: 'Rapat selesai, tetapi tidak jelas siapa mengerjakan apa.', s: ['Transkrip atau catatan kasar', 'Daftar peserta'],

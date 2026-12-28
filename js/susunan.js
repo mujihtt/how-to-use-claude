@@ -1,14 +1,56 @@
-/* Urutan kitab. Menambah bab: buat berkasnya, muat di index.html, lalu tulis id-nya di sini. */
+/* Susunan kitab: bagian > kelompok > bab.
+   Menambah bab: buat berkasnya, muat di index.html, lalu tulis id-nya di kelompok yang cocok.
+   pintas: [keadaan pembaca, id bab]. Muncul di halaman depan setiap bagian. */
 const JILID = [
-  {nama: 'Cari uang', ringkas: 'Kalkulator side hustle yang worth it, 12 sampingan yang dihitung per jam, kisah nyata dan contoh yang dikerjakan sampai selesai, YouTube dengan aturan barunya, 20 ide yang jarang ditawarkan, penilaian jujur atas cara yang sudah ramai, jalur 30 hari, dan paket dokumen untuk klien pertama.', bab: ['uang', 'sampingan', 'sampingan-daftar', 'kisah', 'contoh-sampingan', 'youtube', 'youtube-jalan', 'jalur', 'celah', 'celah-2', 'celah-3', 'ramai', 'klien', 'dokumen', 'jurnal', 'penghasilan']},
-  {nama: 'Marketing', ringkas: 'Mencari kebocoran penjualan, menghitung laba setelah potongan, memilih saluran, menulis promosi, membalas chat sampai dibayar, menguji dua versi, 12 mitos yang diadu dengan penelitian, rencana Lebaran 2027, 12 celah yang masih terbuka, peta rival, 12 trik curang yang perlu dikenali, dan 8 resep.', bab: ['bocor', 'laba-bersih', 'saluran', 'tulis-promosi', 'chat-bayar', 'uji-promosi', 'bukti-marketing', 'lebaran', 'celah-marketing', 'peta-rival', 'trik-rival', 'resep-marketing', 'marketing-kotor']},
-  {nama: 'SEO', ringkas: 'Muncul di Google Maps, pencarian, marketplace, dan jawaban AI, dengan satu contoh yang dikerjakan delapan minggu.', bab: ['seo', 'seo-kata', 'seo-halaman', 'seo-konten', 'seo-maps', 'seo-teknis', 'seo-tautan', 'seo-ai', 'seo-ukur', 'seo-toko', 'seo-contoh', 'seo-jasa', 'resep-seo']},
-  {nama: 'Afiliasi', ringkas: 'Kalkulator komisi yang benar-benar masuk, 18 cara curang dan akhirnya, 14 cara baik dengan dasarnya, zona abu-abu, gabungan dengan SEO, dan 6 resep.', bab: ['jalur-komisi', 'afiliasi-curang', 'afiliasi-baik', 'afiliasi-abu', 'seo-afiliasi', 'afiliasi-artikel', 'resep-afiliasi']},
-  {nama: 'Resep penghasilan', ringkas: '18 prompt untuk kreator, freelancer, dan penjual, serta aturan dan jebakannya.', bab: ['resep-kreator', 'resep-freelance', 'resep-jualan', 'aturan-penghasilan']},
-  {nama: 'Cara menyuruh', ringkas: 'Menyusun prompt, memperbaiki hasil, menguji mitos, meminta AI menuliskannya, dan mengenali prompt terlarang.', bab: ['anatomi', 'teknik', 'perbaiki', 'bukti', 'rakit', 'buatkan', 'terlarang', 'uji-bot']},
-  {nama: 'Efektif dan efisien', ringkas: 'Memilih tugas, menghitung biaya, memakai fitur yang tepat, dan menguji prompt.', bab: ['pilah', 'hemat', 'fitur', 'agen', 'claude-code', 'ukur']},
-  {nama: 'Kasus nyata', ringkas: 'Hasil terukur, kegagalan yang mahal, dan 30 resep siap pakai.', bab: ['kasus', 'gagal', 'resep-usaha', 'resep-kantor', 'resep-belajar', 'resep-kode', 'resep-harian']},
-  {nama: 'Bercerita', ringkas: 'Kemampuan untuk dirimu sendiri: bercerita langsung, menulis cerita pendek, dan latihan 30 hari.', bab: ['bercerita', 'cerita-lisan', 'cerpen', 'cerpen-tulis', 'latihan-cerita']},
-  {nama: 'Cara kerja AI', ringkas: 'Apa yang terjadi di balik layar, termasuk kenapa kuota cepat habis.', bab: ['mulai', 'alur', 'token', 'latih', 'konteks']},
-  {nama: 'Bekal', ringkas: 'Keamanan, kuis, kamus, daftar isi, dan semua sumber.', bab: ['aman', 'kuis', 'kamus', 'isi', 'sumber']},
+  {id: 'bagian-uang', nama: 'Cari uang', judul: 'Dari belum punya ide sampai dibayar klien', ringkas: 'Memilih sampingan yang layak, mengambil ide jasa, lalu mendapatkan klien pertama.',
+    pintas: [['Belum punya ide', 'uang'], ['Sudah punya pekerjaan utama', 'sampingan'], ['Ingin dituntun setiap hari', 'jalur']],
+    kelompok: [
+      ['Pilih jalan', 'Bandingkan dulu sebelum mengeluarkan waktu.', ['uang', 'sampingan', 'sampingan-daftar', 'kisah', 'ramai', 'aturan-penghasilan']],
+      ['Ide jasa', 'Dua puluh ide, lengkap dengan harga uji dan prompt.', ['celah', 'celah-2', 'celah-3']],
+      ['Dapat klien', 'Dari pesan pertama sampai tagihan.', ['klien', 'contoh-sampingan', 'dokumen', 'jalur', 'jurnal']]]},
+  {id: 'bagian-marketing', nama: 'Marketing', judul: 'Lebih banyak yang membeli, dengan laba yang tersisa', ringkas: 'Mencari kebocoran penjualan, menulis promosi, membalas chat, dan membaca rival.',
+    pintas: [['Jualan sepi dan tidak tahu sebabnya', 'bocor'], ['Ramai, tetapi uangnya tidak terasa', 'laba-bersih'], ['Banyak chat, sedikit yang membayar', 'chat-bayar']],
+    kelompok: [
+      ['Periksa dulu', 'Temukan yang bocor sebelum menambah iklan.', ['bocor', 'laba-bersih']],
+      ['Promosi sampai dibayar', 'Pilih tempat, tulis, balas, lalu uji.', ['saluran', 'tulis-promosi', 'chat-bayar', 'uji-promosi', 'lebaran']],
+      ['Celah dan rival', 'Yang masih terbuka, dan trik kotor yang perlu dikenali.', ['celah-marketing', 'bukti-marketing', 'peta-rival', 'trik-rival', 'marketing-kotor']]]},
+  {id: 'bagian-seo', nama: 'SEO', judul: 'Muncul saat orang mencari yang kamu jual', ringkas: 'Google Maps, pencarian Google, marketplace, dan jawaban AI.',
+    pintas: [['Punya usaha yang didatangi atau mendatangi orang', 'seo-maps'], ['Berjualan di marketplace', 'seo-toko'], ['Ingin melihat contohnya dulu', 'seo-contoh']],
+    kelompok: [
+      ['Dasar', 'Hitung nilainya, cari katanya, lalu tulis halamannya.', ['seo', 'seo-kata', 'seo-halaman', 'seo-konten']],
+      ['Tempat muncul', 'Tidak semuanya butuh website.', ['seo-maps', 'seo-toko', 'seo-ai']],
+      ['Rawat dan ukur', 'Dikerjakan setelah halamannya ada.', ['seo-teknis', 'seo-tautan', 'seo-ukur']],
+      ['Praktik', 'Satu contoh utuh, lalu cara menjual jasanya.', ['seo-contoh', 'seo-jasa']]]},
+  {id: 'bagian-konten', nama: 'Konten dan afiliasi', judul: 'Dibayar dari tontonan, tautan, dan rekomendasi', ringkas: 'YouTube dan afiliasi, dihitung sampai rupiah yang benar-benar masuk.',
+    pintas: [['Ingin mulai channel YouTube', 'youtube'], ['Baru mau mencoba afiliasi', 'jalur-komisi'], ['Sudah jalan, komisinya kecil', 'afiliasi-baik']],
+    kelompok: [
+      ['Hitung dulu', 'Berapa tayangan dan pesanan yang dibutuhkan.', ['penghasilan', 'jalur-komisi']],
+      ['YouTube', 'Aturan baru 2027 dan jalan selain iklan.', ['youtube', 'youtube-jalan']],
+      ['Afiliasi yang bertahan', 'Cara yang aman, termasuk lewat Google.', ['afiliasi-baik', 'seo-afiliasi', 'afiliasi-artikel']],
+      ['Curang dan batasnya', 'Supaya kamu tidak meniru yang salah.', ['afiliasi-curang', 'afiliasi-abu']]]},
+  {id: 'bagian-prompt', nama: 'Prompt siap pakai', judul: 'Salin, isi, lalu pakai', ringkas: 'Semua resep prompt di satu tempat, dikelompokkan menurut pekerjaan.',
+    pintas: [['Berjualan atau punya usaha', 'resep-usaha'], ['Bekerja di kantor', 'resep-kantor'], ['Ingin membuat prompt sendiri', 'rakit']],
+    kelompok: [
+      ['Untuk penghasilan', 'Dipakai saat mencari pembeli dan klien.', ['resep-usaha', 'resep-jualan', 'resep-marketing', 'resep-seo', 'resep-kreator', 'resep-afiliasi', 'resep-freelance']],
+      ['Untuk kerja dan hidup', 'Dipakai sehari-hari.', ['resep-kantor', 'resep-belajar', 'resep-kode', 'resep-harian']]]},
+  {id: 'bagian-menyuruh', nama: 'Menyuruh AI', judul: 'Dari jawaban biasa menjadi hasil yang bisa dipakai', ringkas: 'Menulis prompt, memperbaiki hasil, menghemat biaya, dan memakai agen.',
+    pintas: [['Baru pertama kali belajar', 'anatomi'], ['Hasil AI mengecewakan', 'perbaiki'], ['Tidak mau menulis prompt sendiri', 'buatkan']],
+    kelompok: [
+      ['Menulis prompt', 'Dari bagian dasar sampai prompt milikmu.', ['anatomi', 'teknik', 'perbaiki', 'rakit', 'buatkan', 'bukti']],
+      ['Hemat dan tepat', 'Pilih tugas dan fitur, lalu ukur hasilnya.', ['pilah', 'fitur', 'hemat', 'ukur']],
+      ['AI yang bekerja sendiri', 'Untuk tugas panjang dan kode.', ['agen', 'claude-code']]]},
+  {id: 'bagian-memahami', nama: 'Memahami AI', judul: 'Tahu kapan bisa dipercaya, dan kapan harus dicek', ringkas: 'Cara kerja, bukti, keamanan, dan rujukan.',
+    pintas: [['Kuota cepat habis', 'konteks'], ['Akan menempel data penting', 'aman'], ['Bertemu istilah asing', 'kamus']],
+    kelompok: [
+      ['Cara kerjanya', 'Lima hal di balik layar, tanpa matematika.', ['mulai', 'alur', 'token', 'latih', 'konteks']],
+      ['Bukti di lapangan', 'Yang berhasil dan yang mahal kesalahannya.', ['kasus', 'gagal']],
+      ['Keamanan', 'Melindungi data, bot, dan namamu.', ['aman', 'terlarang', 'uji-bot']],
+      ['Latihan dan rujukan', 'Uji pemahaman atau cari asal angkanya.', ['kuis', 'kamus', 'sumber']]]},
+  {id: 'bagian-cerita', nama: 'Bercerita', judul: 'Kemampuan untuk dirimu sendiri', ringkas: 'Bercerita langsung, menulis cerita pendek, dan berlatih setiap hari.',
+    pintas: [['Sering kehabisan kata saat mengobrol', 'cerita-lisan'], ['Ingin menulis cerita pendek', 'cerpen'], ['Punya sepuluh menit sehari', 'latihan-cerita']],
+    kelompok: [
+      ['Bercerita langsung', 'Mengubah kejadian menjadi cerita.', ['bercerita', 'cerita-lisan']],
+      ['Cerita pendek', 'Baca, bedah, lalu tulis milikmu.', ['cerpen', 'cerpen-tulis']],
+      ['Berlatih', 'Sepuluh menit sehari.', ['latihan-cerita']]]},
 ];
+JILID.forEach(j => { j.bab = j.kelompok.flatMap(k => k[2]); });

@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-afiliasi', nama: 'Resep afiliator',
+  id: 'resep-afiliasi', nama: 'Prompt afiliator',
   judul: 'Enam resep untuk afiliator', teks: 'Komisi datang dari kepercayaan. Resep ini memakai AI untuk memilih dan memeriksa, bukan untuk mengarang pengalaman memakai barang.',
   resep: [
     {n: 'Menyaring produk', w: 'Ribuan produk, waktumu hanya cukup untuk beberapa.', s: ['Data 10 sampai 20 produk dari dasbor afiliasi', 'Siapa penontonmu'],
@@ -82,6 +82,6 @@ Hitung memakai kode:
 4. Tiga keputusan: teruskan, perbaiki, hentikan. Beri alasan angkanya
 
 Sebutkan kesimpulan yang belum bisa diambil karena datanya terlalu sedikit.`,
-      l: ['Masukkan angkanya ke kalkulator di bab Hitung peluangnya.'], c: 'Status komisi: masih menunggu, disetujui, atau dibatalkan. Hanya yang sudah cair yang boleh dihitung sebagai penghasilan.'},
+      l: ['Masukkan angkanya ke kalkulator di bab Hitung target tayangan.'], c: 'Status komisi: masih menunggu, disetujui, atau dibatalkan. Hanya yang sudah cair yang boleh dihitung sebagai penghasilan.'},
   ],
 });

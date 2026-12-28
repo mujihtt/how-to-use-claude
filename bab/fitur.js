@@ -9,7 +9,7 @@
     ['Mengubah berkas atau kode di komputer', 'Claude Code', 'Agen yang membaca, mengubah, dan menjalankan sesuatu di proyekmu.', 'Baca bab Claude Code sebelum memberinya tugas besar.'],
   ];
   bab({
-    id: 'fitur', nama: 'Pilih fiturnya',
+    id: 'fitur', nama: 'Pilih fitur AI',
     html: () => pintu('Fitur yang tepat membuatmu berhenti mengulang penjelasan', 'Pilih yang ingin kamu lakukan.',
       `<div class="papan" style="margin-bottom:18px">${F.map((f, i) => `<button type="button" class="m" data-f="${i}">${f[0]}</button>`).join('')}</div><div class="kertas" id="f-h" aria-live="polite" style="min-height:170px"></div>`) + `
     <section class="pita"><h2>Perbedaannya sekilas</h2><table class="stack"><thead><tr><th>Fitur</th><th>Isinya</th><th>Dimuat</th><th>Bertahan</th></tr></thead><tbody>

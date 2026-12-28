@@ -8,7 +8,7 @@
   ];
   const GALI = ['Kesalahan apa yang paling mahal bulan ini?', 'Pertanyaan apa yang kamu jawab tiga kali minggu ini?', 'Kapan kamu menyuruh orang untuk tidak membeli?', 'Angka apa yang cuma kamu yang punya?', 'Apa yang kelihatan benar di internet, tetapi salah di lapangan?', 'Foto apa yang ada di ponselmu dan tidak dimiliki orang lain?'];
   bab({
-    id: 'seo-konten', nama: 'Isi yang tidak bisa disalin AI',
+    id: 'seo-konten', nama: 'Isi yang khas',
     html: () => pintu('Kalau AI bisa menulisnya tanpa bertanya kepadamu, halaman itu tidak punya alasan untuk ada', 'Pilih judul biasa, lalu lihat versi yang berisi pengalaman.',
       `<div class="kertas"><label for="n-pilih">Judul biasa</label><select id="n-pilih">${UBAH.map((u, i) => `<option value="${i}">${u[0]}</option>`).join('')}</select><div aria-live="polite" style="margin-top:18px"><p class="kecil">Menjadi</p><h2 id="n-jadi" style="margin:4px 0 12px"></h2><p><strong>Bukti yang dibutuhkan:</strong> <span id="n-bukti"></span></p></div></div>`) + `
     <section class="pita"><div class="dua"><div><h2>Kata Google sendiri</h2><p>Panduan resminya membedakan isi umum dari isi yang khas. Contoh isi umum: “7 tips untuk pembeli rumah pertama”. Contoh isi khas: cerita kenapa seseorang melewatkan inspeksi rumah, lengkap dengan kondisi pipanya.</p><p>Isi khas lebih mungkin membantu kehadiranmu dalam jangka panjang, termasuk di jawaban AI.</p>${rujuk('seoai')}</div>

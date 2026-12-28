@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-kreator', nama: 'Konten kreator',
+  id: 'resep-kreator', nama: 'Prompt kreator',
   judul: 'Enam resep untuk konten kreator', teks: 'AI mempercepat riset dan penyuntingan. Pengalaman dan sudut pandang tetap harus datang darimu, karena itulah yang dicari penonton dan platform.',
   resep: [
     {n: 'Menemukan sudut khas', w: 'Topikmu sudah dibahas ribuan orang.', s: ['Pengalaman hidup dan pekerjaanmu', '3 akun yang kamu kagumi dan alasannya'],

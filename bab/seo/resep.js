@@ -1,5 +1,5 @@
 babResep({
-  id: 'resep-seo', nama: 'Resep SEO',
+  id: 'resep-seo', nama: 'Prompt SEO',
   judul: 'Delapan prompt SEO yang meminta bukti', teks: 'AI tidak tahu jumlah pencarian, peringkatmu, atau isi 10 besar hari ini kecuali kamu memberinya. Karena itu, setiap prompt dimulai dari bahan nyata.',
   resep: [
     {n: 'Kata kunci dari chat', w: 'Kamu tidak tahu kata yang dipakai pembeli.', s: ['30 chat pertama, nama dan nomor dihapus'],

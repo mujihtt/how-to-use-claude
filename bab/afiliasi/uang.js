@@ -8,7 +8,7 @@
     return {layar, batas, batal, lain, masuk: layar - batas - batal - lain - v.biaya, satu: v.pesanan ? (layar - batas - batal - lain) / v.pesanan : 0};
   };
   bab({
-    id: 'jalur-komisi', nama: 'Jalur komisi',
+    id: 'jalur-komisi', nama: 'Komisi yang benar-benar masuk',
     html: () => pintu('Komisi di layar bukan uang di rekening', 'Dua barang dengan persentase komisi yang sama bisa memberi hasil yang jauh berbeda, karena sebagian hilang di jalan. Isi angka 30 harimu.',
       `<div class="kertas"><div class="baris">${MODE.map((x, i) => `<button type="button" class="t" data-mode="${i}" aria-pressed="false">${x[0]}</button>`).join('')}</div><div class="dua" style="gap:10px 22px;margin-top:14px;align-items:end">${ISI.map(([k, j]) => `<div><label for="j-${k}">${j}</label><input type="text" inputmode="${DESIMAL.includes(k) ? 'decimal' : 'numeric'}" id="j-${k}" data-isi="${k}" maxlength="10" autocomplete="off"></div>`).join('')}</div></div>`) + `
     <section class="pita"><div class="dua"><div><h2>Dari layar ke rekening</h2><div id="j-batang" style="margin-top:14px"></div></div><div aria-live="polite"><h3>Yang benar-benar masuk</h3><span class="angka" id="j-masuk" style="font-size:clamp(38px,5vw,60px)"></span><p id="j-ket" style="margin-top:10px"></p><p id="j-saran"></p><p class="kecil">Angka awalnya contoh, dan hasilnya sebelum pajak. Lihat persentase komisi dan batasnya di aplikasimu.</p></div></div></section>

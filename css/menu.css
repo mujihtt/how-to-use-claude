@@ -1,0 +1,40 @@
+/* Menu atas, jejak bab, dan tautan pintas. */
+nav{background:var(--plum)}
+nav a{color:#fbeee8;text-decoration:none;font:600 15px/1.2 var(--judul);border-radius:4px}
+nav a:hover{background:#ffffff1f}
+#nav{position:sticky;top:0;z-index:5}
+html{scroll-padding-top:76px}
+.atas,#jejak>div{padding:6px max(5vw,16px);max-width:calc(1240px + 10vw);margin-inline:auto;display:flex;align-items:center;gap:4px}
+.atas a,#menu{flex:none;min-height:44px;display:flex;align-items:center;padding:0 11px}
+.merek{font-size:19px!important;font-weight:800!important;margin-left:-11px}
+.merek[aria-current]{color:var(--kuning)}
+.daftar{display:flex;gap:2px;flex:1}
+.daftar small{display:none}
+.daftar a[aria-current]{box-shadow:inset 0 -3px var(--kuning);border-radius:0}
+.cari{border:2px solid #d8bfd0}
+#menu{display:none;font:600 15px/1 var(--judul);border:0;border-radius:4px;background:var(--kuning);color:#2a0d24;padding:0 16px;cursor:pointer}
+@media(max-width:1159px){
+  #menu{display:flex}
+  .cari{margin-left:auto;margin-right:8px}
+  .daftar{display:none}
+  .buka .daftar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 24px;position:absolute;inset:100% 0 auto;background:var(--plum);padding:4px max(5vw,16px) 20px;max-height:calc(100dvh - 60px);overflow-y:auto;box-shadow:0 10px 20px #0006}
+  .daftar a{justify-content:space-between;min-height:52px;font-size:18px;border-top:1px solid #6b4461;border-radius:0;padding:0 6px}
+  .daftar small{display:block;color:#d8bfd0;font-family:"Figtree",system-ui,sans-serif;font-weight:400}
+}
+
+#jejak{border-top:1px solid #6b4461}
+#jejak p{margin:0;flex:none;color:#d8bfd0;font-size:15px}
+#jejak p a{color:#fbeee8;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:36px}
+.saudara{display:flex;flex-wrap:wrap;gap:2px;flex:1;padding-left:14px}
+.saudara a{padding:10px 11px}
+.saudara [aria-current]{background:var(--kuning);color:#2a0d24}
+#jejak .ke{margin-left:auto}
+@media(max-width:1159px){.saudara{display:none}#jejak>div{flex-wrap:wrap}}
+
+/* Keadaan pembaca di kiri, nama babnya di kanan. */
+.pintas{display:grid;gap:2px 18px;padding:12px 0;border-top:1px solid var(--garis);color:var(--ink);text-decoration:none}
+.pintas strong{font-family:var(--judul);font-weight:600;color:var(--tautan);text-decoration:underline;text-underline-offset:3px}
+.pintas:hover strong{text-decoration-thickness:3px}
+.kertas h2+.pintas{border-top:0}
+.kertas input+.kecil+.pintas{margin-top:14px}
+.keadaan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(24px,3vw,44px)}
