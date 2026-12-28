@@ -40,9 +40,10 @@ const JILID = [
       ['Gambar, video, musik', 'Prompt untuk alat yang menghasilkan gambar dan suara.', ['prompt-gambar', 'prompt-video', 'prompt-musik', 'media-contoh', 'media-izin']],
       ['Hemat dan tepat', 'Pilih tugas dan fitur, lalu ukur hasilnya.', ['pilah', 'fitur', 'hemat', 'ukur']],
       ['AI yang bekerja sendiri', 'Untuk tugas panjang dan kode.', ['agen', 'claude-code']]]},
-  {id: 'bagian-memahami', nama: 'Memahami AI', judul: 'Tahu kapan bisa dipercaya, dan kapan harus dicek', ringkas: 'Cara kerja, bukti, keamanan, dan rujukan.',
-    pintas: [['Kuota cepat habis', 'konteks'], ['Akan menempel data penting', 'aman'], ['Bertemu istilah asing', 'kamus']],
+  {id: 'bagian-memahami', nama: 'Memahami AI', judul: 'Tahu kapan bisa dipercaya, dan kapan harus dicek', ringkas: 'Pola pikir, cara kerja, bukti, keamanan, dan rujukan.',
+    pintas: [['Merasa tertinggal atau takut digantikan', 'pola-pikir'], ['Kuota cepat habis', 'konteks'], ['Akan menempel data penting', 'aman'], ['Bertemu istilah asing', 'kamus']],
     kelompok: [
+      ['Cara memandangnya', 'Sebelum memilih alat.', ['pola-pikir']],
       ['Cara kerjanya', 'Lima hal di balik layar, tanpa matematika.', ['mulai', 'alur', 'token', 'latih', 'konteks']],
       ['Bukti di lapangan', 'Yang berhasil dan yang mahal kesalahannya.', ['kasus', 'gagal']],
       ['Keamanan', 'Melindungi data, bot, dan namamu.', ['aman', 'terlarang', 'uji-bot']],

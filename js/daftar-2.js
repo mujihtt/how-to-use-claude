@@ -33,6 +33,7 @@ DAFTAR_ISI.push(
   ['ukur', 'Uji promptmu', 'Satu hasil bagus belum membuktikan promptmu bagus', 'bab/ukur'],
   ['agen', 'Agen AI', 'Agen AI mengerjakan tugas, bukan hanya menjawab', 'bab/agen'],
   ['claude-code', 'Claude Code', 'Beri Claude Code sesuatu yang bisa lulus atau gagal', 'bab/claude-code'],
+  ['pola-pikir', 'Pola pikir di zaman AI', 'Titipkan pekerjaannya, jangan titipkan penilaianmu', 'bab/cerita/pilih js/sumber-cerita js/sumber-pola bab/pola-pikir'],
   ['mulai', 'AI menebak kata', 'AI menebak kata berikutnya. Prompt yang baik mempersempit tebakannya.', 'js/model-mini bab/mulai'],
   ['alur', 'Alur jawaban', 'Setiap kata menengok kata lain untuk menemukan maknanya', 'bab/alur'],
   ['token', 'Token', 'AI tidak membaca huruf atau kata. Ia membaca token.', 'bab/token'],
@@ -42,5 +43,4 @@ DAFTAR_ISI.push(
   ['gagal', 'Kegagalan mahal', 'Empat kegagalan nyata dan cara agar kamu tidak mengulanginya', 'bab/gagal'],
   ['aman', 'Pakai dengan aman', 'Dokumen yang kamu tempel bisa berisi perintah tersembunyi', 'bab/aman'],
   ['terlarang', 'Prompt terlarang', 'Yang kamu lihat belum tentu yang dibaca AI', 'js/sumber-marketing js/sumber-penghasilan js/sumber-terlarang bab/terlarang/isi bab/terlarang/terlarang'],
-  ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
 );

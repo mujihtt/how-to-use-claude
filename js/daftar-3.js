@@ -1,8 +1,9 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
+  ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
   ['kuis', 'Kuis dan latihan', 'Dua belas pertanyaan untuk menguji pemahamanmu', 'bab/kuis'],
   ['kamus', 'Kamus', 'Kamus istilah AI', 'js/sumber-celah bab/kamus'],
-  ['sumber', 'Sumber', '303 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-dokumen js/sumber-kisah js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-praktik js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-youtube bab/sumber'],
+  ['sumber', 'Sumber', '305 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-dokumen js/sumber-kisah js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-youtube bab/sumber'],
   ['cerita-jalur', 'Jalan sampai bisa', 'Enam minggu, empat karya selesai', 'bab/cerita/jalur'],
   ['cerita-mulai', 'Cerita pertamamu', 'Cerita pertamamu cukup empat kalimat', 'bab/cerita/mulai'],
   ['cerita-ide', 'Mendapatkan ide cerita', 'Ide tidak perlu ditunggu. Pancing dengan pertanyaan', 'bab/cerita/ide-isi js/sumber-cerita bab/cerita/ide'],
