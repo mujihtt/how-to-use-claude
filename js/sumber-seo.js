@@ -27,6 +27,8 @@
     seolama: ['How long does it take to rank in Google', 'Ahrefs, penjual alat SEO, 2025', 'https://ahrefs.com/blog/how-long-does-it-take-to-rank/'],
     seopew: ['Google users are less likely to click when an AI summary appears', 'Pew Research Center, orang dewasa Amerika, Juli 2025', 'https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/'],
     seopangsa: ['Search engine market share Indonesia', 'StatCounter, November 2026', 'https://gs.statcounter.com/search-engine-market-share/all/indonesia'],
+    seoulasan: ['Write high quality reviews', R, G + 'specialty/ecommerce/write-high-quality-reviews'],
+    seorel: ['Qualify your outbound links', R, G + 'crawling-indexing/qualify-outbound-links'],
     seotarif: ['Harga jasa SEO Indonesia 2026', 'Corelabs, agensi yang menjual jasa SEO', 'https://corelabs.id/blog/harga-jasa-seo-indonesia-2026-biaya-paket-dan-cara-memilih'],
   }).map(([k, [n, p, u]]) => [k, {n, p, u, baca: 'langsung', k: 'SEO'}])));
 }

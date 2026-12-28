@@ -6,7 +6,7 @@
     ['Toko atau warung', ['Google Maps', 'Foto dan ulasan', 'Website, belakangan'], 'Jarak ikut menentukan. Kamu tidak perlu menang di seluruh kota.', '#seo-maps'],
     ['Jualan di marketplace', ['Judul dan atribut produk', 'Video cara pakai', 'Website, kalau produkmu khas'], 'Pembelinya mencari di dalam aplikasi. Mulai dari sana.', '#seo-toko'],
     ['Jasa online dan freelance', ['Halaman jasa dan contoh kerja', 'Artikel dari pekerjaan nyata', 'Tautan dari klien'], 'Yang dicari adalah bukti bahwa kamu pernah mengerjakannya.', '#seo-halaman'],
-    ['Blog, iklan, dan afiliasi', ['Topik sempit yang kamu alami', 'Data atau foto sendiri', 'Daftar pembaca di luar Google'], 'Ini jalur yang paling berat. AI bisa menjawab pertanyaan umum tanpa klik ke situsmu.', '#seo-ai'],
+    ['Blog, iklan, dan afiliasi', ['Topik sempit yang kamu alami', 'Data atau foto sendiri', 'Daftar pembaca di luar Google'], 'Ini jalur yang paling berat. AI bisa menjawab pertanyaan umum tanpa klik ke situsmu.', '#seo-afiliasi'],
   ];
   bab({
     id: 'seo', nama: 'SEO worth it?',

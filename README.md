@@ -1,6 +1,6 @@
 # KitabKu
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 87 bab dalam sebelas jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 89 bab dalam sebelas jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
@@ -18,7 +18,7 @@ flowchart LR
 | Cari uang | Pemilih ide, kalkulator side hustle worth it, 12 sampingan yang dihitung per jam, 9 kisah nyata, 5 contoh yang dikerjakan sampai selesai, YouTube dan syarat monetisasi 2027, 20 ide jasa, penilaian cara yang sudah ramai, klien pertama, jalur 30 hari, paket dokumen, jurnal uji 7 hari, kalkulator komisi | `uang/*` `penghasilan/hitung` |
 | Marketing | Kalkulator kebocoran penjualan, laba setelah potongan, pilih saluran, tulis promosi, chat sampai dibayar, uji dua versi, mitos marketing diuji, rencana Lebaran 2027, 12 celah, peta rival, 12 trik curang dan tandanya, 8 resep, cara kotor dan gantinya | `marketing/*` |
 | SEO | Hitungan worth it, kata kunci, pemeriksa judul, isi yang khas, Google Maps, teknis dan data usaha, tautan dan 12 cara curang, jawaban AI, Search Console, marketplace dan YouTube, contoh 8 minggu, menjual jasa, 8 prompt | `seo/*` |
-| Afiliasi | Kalkulator komisi yang benar-benar masuk, 18 cara curang dan akhirnya, 14 cara baik dan dasarnya, zona abu-abu, 6 resep | `afiliasi/*`, `penghasilan/afiliasi.js` |
+| Afiliasi | Kalkulator komisi yang benar-benar masuk, 18 cara curang dan akhirnya, 14 cara baik dan dasarnya, zona abu-abu, afiliasi lewat SEO dan contoh artikelnya, 6 resep | `afiliasi/*`, `penghasilan/afiliasi.js` |
 | Resep penghasilan | 18 resep: kreator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |
 | Cara menyuruh | Anatomi prompt, 12 teknik, perbaiki hasil, mitos dan bukti, rakit prompt, minta AI membuat prompt, prompt terlarang, uji ketahanan bot | `terlarang/*` `anatomi` `teknik` `perbaiki` `bukti` `rakit` `rakit-data` `buatkan` `buatkan-data` |
 | Efektif dan efisien | Kalkulator waktu, kalkulator biaya, pemilih fitur, agen, Claude Code, uji prompt | `pilah` `hemat` `fitur` `agen` `claude-code` `ukur` |
