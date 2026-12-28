@@ -21,4 +21,11 @@ Object.assign(SUMBER, Object.fromEntries(Object.entries({
   ceritalabel: {n: 'Narrative Transportation', p: 'Green dan Appel, naskah awal untuk Advances in Experimental Social Psychology, 2024', u: 'https://mcm.uni-wuerzburg.de/fileadmin/06110300/2024/Pdfs/Green___Appel__2024__Advances_Preprint.pdf'},
   ceritapembuka: {n: 'Momen penting untuk retensi penonton', p: 'YouTube Help', u: 'https://support.google.com/youtube/answer/1715160?hl=en'},
   ceritasebab: {n: 'Use “Therefore” & “But” Instead of “And Then”', p: 'No Film School, 2015, tentang kuliah Trey Parker dan Matt Stone di NYU', u: 'https://nofilmschool.com/2015/04/tony-zhou-storytelling-video-essay-f-fake-therefore-but-and-then'},
+  jelasingin: {n: 'States of Curiosity Modulate Hippocampus-Dependent Learning via the Dopaminergic Circuit', p: 'Gruber, Gelman, dan Ranganath, Neuron, 2014', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494'},
+  jelaskeliru: {n: 'YouTube Science Star Derek Muller Confronts PFAS', p: 'Scientific American, 2025, bagian tentang penelitian doktoralnya', u: 'https://www.scientificamerican.com/article/how-youtube-star-derek-muller-of-veritasium-is-challenging-scientific/'},
+  jelashias: {n: 'Seductive details inhibit learning', p: 'Washington State University, 2020, tentang rangkuman 58 penelitian', u: 'https://news.wsu.edu/press-release/2020/03/19/seductive-details-inhibit-learning'},
+  jelaspaham: {n: 'Broad effects of shallow understanding', p: 'Meyers dan rekan, Judgment and Decision Making, 2023', u: 'https://www.cambridge.org/core/product/9B9B8927C3E530EBCF0453504730E3F3/core-reader'},
+  jelasmacet: {n: 'Traffic jams without bottlenecks: percobaan 22 mobil di lintasan melingkar', p: 'ScienceDaily, 2008, tentang penelitian Sugiyama dan rekan di New Journal of Physics', u: 'https://www.sciencedaily.com/releases/2008/03/080304075707.htm'},
+  jelasbawang: {n: 'The Science Of Why Onions Make Us Cry', p: 'NPR lewat KQED, 2016, wawancara ahli kimia Eric Block', u: 'https://kqed.org/bayareabites/110230/the-science-of-why-onions-make-us-cry'},
+  jelaspisau: {n: 'Propanethial S-oxide', p: 'University of Bristol, Molecule of the Month', u: 'https://www.chm.bris.ac.uk/motm/pso/psoh.htm'},
 }).map(([k, v]) => [k, {baca: 'langsung', ...v, k: 'Bercerita'}])));

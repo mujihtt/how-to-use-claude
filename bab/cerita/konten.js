@@ -36,7 +36,7 @@ Aturan:
 - Jangan menyapa di awal dan jangan menutup dengan nasihat
 - Kalau ceritanya rekaan, sertakan keterangan "cerita rekaan"
 - Tandai [GANTI] pada kalimat yang menurutmu masih terdengar seperti tulisan, bukan ucapan`)}</section>
-    <section class="pita gelap"><h2>Konten pertama tidak harus diunggah</h2><p>Selesaikan satu, tonton besok, lalu buat yang kedua. Kalau gugup di depan kamera, pakai suara dan gambar tangan dulu. Untuk membuat gambar, video, atau musiknya dengan AI, buka <a href="#prompt-video">Prompt video</a>.</p></section>`,
+    <section class="pita gelap"><h2>Konten pertama tidak harus diunggah</h2><p>Selesaikan satu, tonton besok, lalu buat yang kedua. Kalau gugup di depan kamera, pakai suara dan gambar tangan dulu. Kalau kontenmu menjelaskan sesuatu, buka <a href="#cerita-explainer">Explainer yang seru</a>. Untuk membuat gambar, video, atau musiknya dengan AI, buka <a href="#prompt-video">Prompt video</a>.</p></section>`,
     mulai(akar) {
       const $ = s => akar.querySelector(s); let o = 0, c = 0;
       const gambar = () => { $('#o-biasa').textContent = TOPIK[o][1]; $('#o-hasil').textContent = TOPIK[o][2][c]; for (const [k, v] of [['o', o], ['c', c]]) akar.querySelectorAll(`[data-${k}]`).forEach(b => b.setAttribute('aria-pressed', +b.dataset[k] === v)); };
