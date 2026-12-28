@@ -3,7 +3,7 @@
   const KEADAAN = [
     ['Butuh uang tambahan di luar jam kerja', 'sampingan'], ['Belum punya klien sama sekali', 'klien'], ['Jualan sepi', 'bocor'], ['Banyak chat, sedikit yang membayar', 'chat-bayar'],
     ['Usahaku tidak muncul di Google', 'seo-maps'], ['Ingin mulai afiliasi', 'jalur-komisi'], ['Ingin mulai YouTube', 'youtube'], ['Ditawari pekerjaan yang mencurigakan', 'aturan-penghasilan'],
-    ['Hasil AI mengecewakan', 'perbaiki'], ['Kuota AI cepat habis', 'konteks'], ['Pekerjaan kantor menumpuk', 'resep-kantor'], ['Ingin pandai bercerita', 'latihan-cerita'],
+    ['Hasil AI mengecewakan', 'perbaiki'], ['Ingin membuat gambar dengan AI', 'prompt-gambar'], ['Ingin membuat video dengan AI', 'prompt-video'], ['Ingin membuat lagu atau jingle', 'prompt-musik'], ['Kuota AI cepat habis', 'konteks'], ['Pekerjaan kantor menumpuk', 'resep-kantor'], ['Ingin pandai bercerita', 'latihan-cerita'],
   ];
   /* Judul yang berulang di banyak bab, jadi tidak berguna di hasil pencarian. */
   const LEWATI = ['Siapkan', 'Lanjutkan dengan', 'Wajib dicek', 'Lakukan hari ini', 'Harga uji', 'Jangan', '1. Pesan pertama', '2. Bahan mentah', 'Kalau ditolak', '3. Prompt yang sudah diisi', '4. Hasilnya', '5. Catatan jam', '6. Yang tersisa'];

@@ -1,6 +1,6 @@
 # KitabKu
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 88 bab dalam delapan bagian, ditambah beranda untuk mencari. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 94 bab dalam delapan bagian, ditambah beranda untuk mencari. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
@@ -14,8 +14,8 @@ Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan
 | [Marketing](https://mujihtt.github.io/how-to-use-claude/#bagian-marketing) | 12 | Periksa dulu, Promosi sampai dibayar, Celah dan rival |
 | [SEO](https://mujihtt.github.io/how-to-use-claude/#bagian-seo) | 12 | Dasar, Tempat muncul, Rawat dan ukur, Praktik |
 | [Konten dan afiliasi](https://mujihtt.github.io/how-to-use-claude/#bagian-konten) | 9 | Hitung dulu, YouTube, Afiliasi yang bertahan, Curang dan batasnya |
-| [Prompt siap pakai](https://mujihtt.github.io/how-to-use-claude/#bagian-prompt) | 11 | Untuk penghasilan, Untuk kerja dan hidup |
-| [Menyuruh AI](https://mujihtt.github.io/how-to-use-claude/#bagian-menyuruh) | 12 | Menulis prompt, Hemat dan tepat, AI yang bekerja sendiri |
+| [Prompt siap pakai](https://mujihtt.github.io/how-to-use-claude/#bagian-prompt) | 12 | Untuk penghasilan, Untuk kerja dan hidup |
+| [Menyuruh AI](https://mujihtt.github.io/how-to-use-claude/#bagian-menyuruh) | 17 | Menulis prompt, Gambar, video, musik, Hemat dan tepat, AI yang bekerja sendiri |
 | [Memahami AI](https://mujihtt.github.io/how-to-use-claude/#bagian-memahami) | 13 | Cara kerjanya, Bukti di lapangan, Keamanan, Latihan dan rujukan |
 | [Bercerita](https://mujihtt.github.io/how-to-use-claude/#bagian-cerita) | 5 | Bercerita langsung, Cerita pendek, Berlatih |
 
@@ -38,6 +38,8 @@ Tolok ukur  : syarat yang bisa dicek
 - **Menambah resep:** tambahkan satu objek di `bab/resep/<bidang>.js` atau `bab/penghasilan/<bidang>.js`. Bentuknya dijelaskan di `bab/resep/tampilan.js`.
 - **Menambah bab:** buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`, muat di `index.html`, lalu tulis id-nya di kelompok yang cocok di `js/susunan.js`.
 - **Menambah sumber:** isi salah satu `js/sumber*.js`, lalu panggil `rujuk('kunci')` di bab yang memakainya.
+
+Perakit prompt gambar, video, dan musik berbagi satu tampilan di `bab/media/tampilan.js`. Kolom dan contohnya ada di `bab/media/*-isi.js`.
 
 Alat bersama ada di `js/alat.js`, tombol Claude di `js/claude.js`, menu dan perpindahan bab di `js/app.js`, beranda di `bab/isi.js`, halaman depan bagian di `bab/bagian.js`, tampilan di `css/`. Setiap berkas dijaga di bawah 10 KB.
 
