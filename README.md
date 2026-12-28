@@ -1,6 +1,6 @@
 # KitabKu
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 65 bab dalam sembilan jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 67 bab dalam sembilan jilid. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
@@ -15,7 +15,7 @@ flowchart LR
 
 | Jilid | Bab | Berkas di `bab/` |
 |---|---|---|
-| Cari uang | Pemilih ide, kalkulator side hustle worth it, 12 sampingan yang dihitung per jam, 20 ide jasa, penilaian cara yang sudah ramai, klien pertama, jalur 30 hari, paket dokumen, jurnal uji 7 hari, kalkulator komisi | `uang/*` `penghasilan/hitung` |
+| Cari uang | Pemilih ide, kalkulator side hustle worth it, 12 sampingan yang dihitung per jam, 9 kisah nyata, 5 contoh yang dikerjakan sampai selesai, 20 ide jasa, penilaian cara yang sudah ramai, klien pertama, jalur 30 hari, paket dokumen, jurnal uji 7 hari, kalkulator komisi | `uang/*` `penghasilan/hitung` |
 | Marketing | Kalkulator kebocoran penjualan, laba setelah potongan, pilih saluran, tulis promosi, chat sampai dibayar, uji dua versi, mitos marketing diuji, rencana Lebaran 2027, 12 celah, peta rival, 12 trik curang dan tandanya, 8 resep, cara kotor dan gantinya | `marketing/*` |
 | Afiliasi | Kalkulator komisi yang benar-benar masuk, 18 cara curang dan akhirnya, 14 cara baik dan dasarnya, zona abu-abu, 6 resep | `afiliasi/*`, `penghasilan/afiliasi.js` |
 | Resep penghasilan | 18 resep: kreator, freelancer, produk digital dan reseller, aturan dan jebakan | `penghasilan/*` |

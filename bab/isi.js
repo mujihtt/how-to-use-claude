@@ -8,7 +8,7 @@ bab({
     for (const b of JILID.flatMap(j => j.bab).filter(x => x !== 'isi').map(cariBab)) {
       const w = document.createElement('template'); w.innerHTML = b.html();
       for (const h of w.content.querySelectorAll('h1,h2,h3')) {
-        if (['Siapkan', 'Lanjutkan dengan', 'Wajib dicek', 'Lakukan hari ini', 'Harga uji', 'Jangan'].includes(h.textContent)) continue;
+        if (['Siapkan', 'Lanjutkan dengan', 'Wajib dicek', 'Lakukan hari ini', 'Harga uji', 'Jangan', '1. Pesan pertama', '2. Bahan mentah', 'Kalau ditolak', '3. Prompt yang sudah diisi', '4. Hasilnya', '5. Catatan jam', '6. Yang tersisa'].includes(h.textContent)) continue;
         const induk = h.closest('.teknik,.temuan') || h.parentElement;
         indeks.push({id: b.id, bab: b.nama, judul: h.textContent, h1: h.tagName === 'H1', teks: induk.textContent.replace(/\s+/g, ' ').toLowerCase()});
       }
