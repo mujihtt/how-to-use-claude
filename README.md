@@ -36,10 +36,13 @@ Tolok ukur  : syarat yang bisa dicek
 
 - **Menambah ide:** tambahkan satu objek di salah satu `bab/uang/celah-*.js`. Bentuknya dijelaskan di `bab/uang/tampilan.js`, dan pemilih di bab pertama ikut diperbarui.
 - **Menambah resep:** tambahkan satu objek di `bab/resep/<bidang>.js` atau `bab/penghasilan/<bidang>.js`. Bentuknya dijelaskan di `bab/resep/tampilan.js`.
-- **Menambah bab:** buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`, muat di `index.html`, lalu tulis id-nya di kelompok yang cocok di `js/susunan.js`.
+- **Menambah bab:** buat `bab/nama.js` yang memanggil `bab({id, nama, html, mulai})`, tulis id-nya di kelompok yang cocok di `js/susunan.js`, lalu jalankan `node skrip/daftar-bab.mjs`.
+- **Setelah mengubah nama, judul, atau sumber sebuah bab:** jalankan `node skrip/daftar-bab.mjs` juga. Tambahkan `--periksa` kalau hanya ingin memastikan daftarnya sudah sesuai.
 - **Menambah sumber:** isi salah satu `js/sumber*.js`, lalu panggil `rujuk('kunci')` di bab yang memakainya.
 
 Perakit prompt gambar, video, dan musik berbagi satu tampilan di `bab/media/tampilan.js`. Kolom dan contohnya ada di `bab/media/*-isi.js`.
+
+Situs ini satu halaman (SPA). `index.html` hanya memuat inti. Berkas bab dimuat oleh `js/muat.js` saat babnya dibuka, menurut `js/daftar-1.js` sampai `js/daftar-3.js` yang dibuat oleh skrip di atas.
 
 Alat bersama ada di `js/alat.js`, tombol Claude di `js/claude.js`, menu dan perpindahan bab di `js/app.js`, beranda di `bab/isi.js`, halaman depan bagian di `bab/bagian.js`, tampilan di `css/`. Setiap berkas dijaga di bawah 10 KB.
 
