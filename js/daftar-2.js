@@ -1,7 +1,5 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['resep-usaha', 'Prompt usaha kecil', 'Enam resep untuk usaha kecil', 'bab/resep/tampilan bab/resep/usaha'],
-  ['resep-jualan', 'Prompt produk digital', 'Enam resep untuk produk digital dan reseller', 'bab/resep/tampilan bab/penghasilan/jualan'],
   ['resep-marketing', 'Prompt marketing', 'Delapan resep marketing dengan modal kecil', 'bab/resep/tampilan bab/marketing/resep'],
   ['resep-seo', 'Prompt SEO', 'Delapan prompt SEO yang meminta bukti', 'bab/resep/tampilan bab/seo/resep'],
   ['resep-kreator', 'Prompt kreator', 'Enam resep untuk konten kreator', 'bab/resep/tampilan bab/penghasilan/kreator'],
@@ -42,9 +40,13 @@ DAFTAR_ISI.push(
   ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
   ['kuis', 'Kuis dan latihan', 'Dua belas pertanyaan untuk menguji pemahamanmu', 'bab/kuis'],
   ['kamus', 'Kamus', 'Kamus istilah AI', 'js/sumber-celah bab/kamus'],
-  ['sumber', 'Sumber', '357 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-diri js/sumber-dokumen js/sumber-emosi js/sumber-kisah js/sumber-kreatif js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-tipu js/sumber-youtube bab/sumber'],
+  ['sumber', 'Sumber', '373 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-diri js/sumber-dokumen js/sumber-emosi js/sumber-kisah js/sumber-kreatif js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seni js/sumber-seo js/sumber-terlarang js/sumber-tipu js/sumber-youtube bab/sumber'],
   ['sifat-manusia', 'Sifat dan karakter manusia', 'Setiap sifat punya guna, dan ada harganya', 'bab/cerita/pilih bab/psikologi/sifat-isi js/sumber-psikologi bab/psikologi/sifat'],
   ['emosi', 'Mengelola emosi', 'Mengelola emosi bukan berarti tidak boleh marah', 'bab/cerita/pilih bab/psikologi/emosi-isi js/sumber-emosi bab/psikologi/emosi'],
   ['stres', 'Menghadapi stres', 'Kepala penuh? Keluarkan dulu isinya', 'bab/cerita/pilih bab/psikologi/emosi-isi js/sumber-emosi js/sumber-penghasilan bab/psikologi/stres'],
   ['percaya-diri', 'Percaya diri dari bukti', 'Percaya diri tidak perlu dipuji sampai muncul. Kumpulkan buktinya', 'bab/cerita/pilih js/sumber-diri bab/psikologi/percaya'],
+  ['takut-ditolak', 'Takut ditolak', '“Tidak” menjawab satu permintaan. Ia tidak menilai seluruh dirimu', 'bab/cerita/pilih bab/psikologi/tolak-isi js/sumber-diri bab/psikologi/tolak'],
+  ['menunda', 'Kenapa aku menunda?', 'Menunda sering kali bukan soal malas', 'bab/cerita/pilih js/sumber-psikologi bab/psikologi/menunda'],
+  ['kebiasaan', 'Kebiasaan yang bertahan', 'Bolong sehari tidak mengembalikanmu ke nol', 'bab/cerita/pilih js/sumber-psikologi bab/psikologi/kebiasaan'],
+  ['kreatif', 'Menumbuhkan kreativitas', 'Kreatif itu otot. Mulai dari sandal jepit', 'bab/cerita/pilih bab/psikologi/kreatif-isi js/sumber-cerita js/sumber-kreatif bab/psikologi/kreatif'],
 );

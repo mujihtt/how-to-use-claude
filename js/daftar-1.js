@@ -47,4 +47,6 @@ const DAFTAR_ISI = [
   ['afiliasi-artikel', 'Contoh artikel afiliasi', 'Artikel afiliasi yang baik berani menyuruh orang tidak membeli', 'js/sumber-afiliasi js/sumber-seo bab/afiliasi/artikel'],
   ['afiliasi-curang', '18 cara curang afiliasi', '18 cara curang di dunia afiliasi, dan bagaimana akhirnya', 'js/sumber-afiliasi js/sumber-penghasilan bab/afiliasi/curang-isi bab/afiliasi/curang'],
   ['afiliasi-abu', 'Boleh atau dilarang?', 'Boleh, ada syaratnya, atau dilarang?', 'js/sumber-afiliasi js/sumber-penghasilan bab/afiliasi/abu'],
+  ['resep-usaha', 'Prompt usaha kecil', 'Enam resep untuk usaha kecil', 'bab/resep/tampilan bab/resep/usaha'],
+  ['resep-jualan', 'Prompt produk digital', 'Enam resep untuk produk digital dan reseller', 'bab/resep/tampilan bab/penghasilan/jualan'],
 ];

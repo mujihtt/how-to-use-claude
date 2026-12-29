@@ -1,9 +1,5 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['takut-ditolak', 'Takut ditolak', '“Tidak” menjawab satu permintaan. Ia tidak menilai seluruh dirimu', 'bab/cerita/pilih bab/psikologi/tolak-isi js/sumber-diri bab/psikologi/tolak'],
-  ['menunda', 'Kenapa aku menunda?', 'Menunda sering kali bukan soal malas', 'bab/cerita/pilih js/sumber-psikologi bab/psikologi/menunda'],
-  ['kebiasaan', 'Kebiasaan yang bertahan', 'Bolong sehari tidak mengembalikanmu ke nol', 'bab/cerita/pilih js/sumber-psikologi bab/psikologi/kebiasaan'],
-  ['kreatif', 'Menumbuhkan kreativitas', 'Kreatif itu otot. Mulai dari sandal jepit', 'bab/cerita/pilih bab/psikologi/kreatif-isi js/sumber-cerita js/sumber-kreatif bab/psikologi/kreatif'],
   ['gali-ide', 'Menggali ide', 'Ide jarang muncul dari “ayo berpikir”. Beri ia pertanyaan yang tajam', 'bab/cerita/pilih bab/psikologi/kreatif-isi js/sumber-cerita js/sumber-kreatif bab/psikologi/gali'],
   ['psikologi-uang', 'Psikologi uang', 'Harga sebuah barang juga bisa dihitung dalam jam hidupmu', 'bab/cerita/pilih js/sumber-tipu bab/psikologi/uang'],
   ['psikologi-tipu', 'Psikologi penipuan', 'Penipu tidak mencari orang bodoh. Ia mencari orang yang sedang terburu-buru', 'bab/cerita/pilih bab/psikologi/tipu-isi js/sumber-tipu bab/psikologi/tipu'],
@@ -46,4 +42,10 @@ DAFTAR_ISI.push(
   ['cerita-klinik', 'Klinik cerita', 'Ceritanya datar? Cari sebabnya dulu', 'bab/cerita/pilih bab/cerita/klinik'],
   ['cerita-dadu', 'Dadu cerita', 'Lempar, lalu mulai sebelum sempat ragu', 'bab/cerita/pilih bab/cerita/dadu'],
   ['latihan-cerita', 'Latihan cerita 30 hari', 'Sepuluh menit sehari, satu kemampuan setiap kali', 'bab/cerita/latihan-isi bab/cerita/latihan'],
+  ['seni-lihat', 'Membaca gambar', 'Sebelum bisa menggambar, belajarlah melihat', 'bab/cerita/pilih js/sumber-seni bab/seni/lihat'],
+  ['seni-gambar', 'Mulai menggambar', 'Kalau bisa menulis namamu, tanganmu sudah bisa membuat garis', 'bab/cerita/pilih bab/seni/alat-seni js/sumber-seni bab/seni/gambar'],
+  ['seni-warna', 'Memilih warna', 'Pilih satu warna. Sisanya mengikuti', 'bab/cerita/pilih js/sumber-seni bab/seni/warna'],
+  ['seni-komposisi', 'Menata gambar', 'Orang yang sama, laut yang sama, cerita yang lain', 'bab/cerita/pilih js/sumber-seni bab/seni/komposisi'],
+  ['seni-poster', 'Poster dan foto jualan', 'Poster dibaca sambil lewat. Tiga tulisan sudah cukup', 'bab/cerita/pilih bab/seni/alat-seni bab/seni/poster'],
+  ['seni-nusantara', 'Seni rupa Indonesia', 'Satu bentuk kecil, diulang dengan sabar, menjadi kain', 'bab/cerita/pilih bab/seni/alat-seni js/sumber-seni bab/seni/nusantara'],
 );

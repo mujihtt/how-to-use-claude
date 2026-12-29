@@ -71,5 +71,11 @@ const JILID = [
       ['Memperdalam', 'Satu alat untuk satu masalah.', ['cerita-detail', 'cerita-tegang', 'cerita-dialog', 'cerita-sudut']],
       ['Dibantu AI', 'AI bertanya, kamu yang bercerita.', ['cerita-ai', 'resep-cerita']],
       ['Berlatih', 'Periksa, main, dan ulangi.', ['cerita-klinik', 'cerita-dadu', 'latihan-cerita']]]},
+  {id: 'bagian-seni', nama: 'Seni visual', judul: 'Melihat lebih teliti, lalu membuat sendiri', ringkas: 'Membaca gambar, menggambar dari nol, warna, tatanan, poster, dan seni rupa Indonesia.',
+    pintas: [['Merasa tidak bisa menggambar', 'seni-gambar'], ['Tidak paham cara menikmati karya seni', 'seni-lihat'], ['Bingung memadukan warna', 'seni-warna'], ['Fotoku terasa biasa saja', 'seni-komposisi'], ['Poster jualanku berantakan', 'seni-poster'], ['Ingin membuat pola sendiri', 'seni-nusantara']],
+    kelompok: [
+      ['Mata dan tangan', 'Belajar melihat, lalu menggambar.', ['seni-lihat', 'seni-gambar']],
+      ['Warna dan tatanan', 'Dua keputusan di balik setiap gambar.', ['seni-warna', 'seni-komposisi']],
+      ['Dipakai dan diwarisi', 'Untuk jualan, dan dari yang datang lebih dulu.', ['seni-poster', 'seni-nusantara']]]},
 ];
 JILID.forEach(j => { j.bab = j.kelompok.flatMap(k => k[2]); });

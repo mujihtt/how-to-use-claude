@@ -13,7 +13,7 @@ html{scroll-padding-top:76px}
 .daftar a[aria-current]{box-shadow:inset 0 -3px var(--kuning);border-radius:0}
 .cari{border:2px solid #d8bfd0}
 #menu{display:none;font:600 15px/1 var(--judul);border:0;border-radius:4px;background:var(--kuning);color:#2a0d24;padding:0 16px;cursor:pointer}
-@media(max-width:1159px){
+@media(max-width:1279px){
   #menu{display:flex}
   .cari{margin-left:auto;margin-right:8px}
   .daftar{display:none}
@@ -29,7 +29,7 @@ html{scroll-padding-top:76px}
 .saudara a{padding:10px 11px}
 .saudara [aria-current]{background:var(--kuning);color:#2a0d24}
 #jejak .ke{margin-left:auto}
-@media(max-width:1159px){.saudara{display:none}#jejak>div{flex-wrap:wrap}}
+@media(max-width:1279px){.saudara{display:none}#jejak>div{flex-wrap:wrap}}
 
 /* Keadaan pembaca di kiri, nama babnya di kanan. */
 .pintas{display:grid;gap:2px 18px;padding:12px 0;border-top:1px solid var(--garis);color:var(--ink);text-decoration:none}
