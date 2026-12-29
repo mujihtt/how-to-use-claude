@@ -1,6 +1,6 @@
 # KitabKu
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 146 bab dalam sepuluh bagian, ditambah beranda untuk mencari. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 153 bab dalam sepuluh bagian, ditambah beranda untuk mencari. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
@@ -19,7 +19,7 @@ Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan
 | [Memahami AI](https://mujihtt.github.io/how-to-use-claude/#bagian-memahami) | 14 | Cara memandangnya, Cara kerjanya, Bukti di lapangan, Keamanan, Latihan dan rujukan |
 | [Psikologi](https://mujihtt.github.io/how-to-use-claude/#bagian-psikologi) | 11 | Mengenal manusia, Emosi dan stres, Yakin dan berani, Mulai dan bertahan, Kreativitas, Uang dan penipuan |
 | [Bercerita](https://mujihtt.github.io/how-to-use-claude/#bagian-cerita) | 39 | Mulai dari nol, Keberanian, Membuat cerita, Mengarang, Cerita manusia, Konten dan hal lain, Bercerita langsung, Cerita pendek, Memperdalam, Dibantu AI, Berlatih |
-| [Seni visual](https://mujihtt.github.io/how-to-use-claude/#bagian-seni) | 6 | Mata dan tangan, Warna dan tatanan, Dipakai dan diwarisi |
+| [Seni visual](https://mujihtt.github.io/how-to-use-claude/#bagian-seni) | 13 | Mata dan tangan, Warna dan tatanan, Dipakai dan diwarisi, Dasar animasi, Membuat animasi |
 
 Susunan ini hanya diatur di `js/susunan.js`. Memindahkan bab ke kelompok lain tidak mengubah alamatnya, jadi tautan lama tetap berlaku. Letak berkas di `bab/` mengikuti topik asalnya, bukan bagiannya.
 

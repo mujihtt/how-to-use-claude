@@ -1,0 +1,20 @@
+/* Sumber bab animasi. Dikumpulkan 29 Desember 2026 lewat kutipan hasil pencarian. */
+Object.assign(SUMBER, Object.fromEntries(Object.entries({
+  animitos: {n: 'The Myth of Persistence of Vision Revisited', p: 'Joseph dan Barbara Anderson, Journal of Film and Video, 1993', u: 'https://faculty.uca.edu/wsmeador/ccsmi/ccsmi/classicwork/Myth%20Revisited.htm'},
+  animbentuk: {n: 'Animating Anthropomorphism: Giving Minds To Geometric Shapes', p: 'Scientific American, tentang percobaan Heider dan Simmel, 1944', u: 'https://www.scientificamerican.com/blog/thoughtful-animal/animating-anthropomorphism-giving-minds-to-geometric-shapes-video/'},
+  animfps: {n: 'What does animating on ones, twos, and threes mean?', p: 'iD Tech', u: 'https://www.idtech.com/blog/what-does-animating-on-ones-twos-and-threes-mean'},
+  animprinsip: {n: 'Principles of animation', p: 'Adobe, merangkum buku Thomas dan Johnston, 1981', u: 'https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html'},
+  animlasseter: {n: 'Principles of Traditional Animation Applied to 3D Computer Animation', p: 'John Lasseter, SIGGRAPH, 1987', u: 'https://www.evl.uic.edu/aej/527/papers/lasseter.pdf'},
+  animjalan: {n: 'Movement: Walk Cycle', p: 'Monmouth University, mengikuti cara Richard Williams', u: 'https://animation.monmouth.edu/instruct/?p=351'},
+  animberat: {n: '12 Steps to a Great Walk Cycle Animation', p: 'Pluralsight', u: 'https://www.pluralsight.com/blog/tutorials/12-steps-walk-cycle-animation'},
+  animalur: {n: 'Traditional Animation Workflow', p: 'Toon Boom Learn', u: 'https://learn.toonboom.com/modules/animation-workflow/topic/traditional-animation-workflow'},
+  animalat: {n: 'The best free animation software for 2D and 3D artists', p: 'Creative Bloq', u: 'https://www.creativebloq.com/3d/animation-software/the-best-free-animation-software-for-bringing-your-work-to-life'},
+  animbuku: {n: 'Dasar-Dasar Animasi, buku siswa SMK kelas X', p: 'Kementerian Pendidikan', u: 'https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Dasar-Animasi-BS-KLS-X.pdf'},
+  animjumbo: {n: 'Ryan Adriandhy: Mengembalikan Film Jadi Ruang Bersama Keluarga', p: 'Kompas.id, Desember 2025', u: 'https://www.kompas.id/artikel/ryan-adriandhy-mengembalikan-film-jadi-ruang-bersama-keluarga'},
+  animjumbolama: {n: 'Jumbo tembus 5 juta penonton', p: 'RRI, 2025', u: 'https://rri.co.id/hiburan/1461522/sutradara-jumbo-tembus-5-juta-penonton-terimakasih-buzzer'},
+  animsejarah: {n: 'Rise Ahead of Regime Downfall: Historical Review of Indonesian Animation', p: 'SciTePress, 2018', u: 'https://www.scitepress.org/Papers/2018/100076/pdf/index.html'},
+  animbelajar: {n: 'Does animation enhance learning? A meta-analysis', p: 'Berney dan Bétrancourt, 2016', u: 'https://archive-ouverte.unige.ch/unige:92234'},
+  animbelajarkapan: {n: 'Analisis ulang: kapan animasi lebih baik daripada gambar diam', p: 'Ploetzner dan rekan, Instructional Science', u: 'https://link.springer.com/article/10.1007/s11251-021-09541-w'},
+  animkedip: {n: 'Understanding Three Flashes or Below Threshold', p: 'W3C, pedoman WCAG 2.1', u: 'https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold'},
+  animtenang: {n: 'Animation and motion', p: 'web.dev, Google', u: 'https://web.dev/learn/accessibility/motion'},
+}).map(([k, v]) => [k, {baca: 'cuplikan', ...v, k: 'Animasi'}])));

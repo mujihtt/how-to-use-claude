@@ -49,4 +49,6 @@ const DAFTAR_ISI = [
   ['afiliasi-abu', 'Boleh atau dilarang?', 'Boleh, ada syaratnya, atau dilarang?', 'js/sumber-afiliasi js/sumber-penghasilan bab/afiliasi/abu'],
   ['resep-usaha', 'Prompt usaha kecil', 'Enam resep untuk usaha kecil', 'bab/resep/tampilan bab/resep/usaha'],
   ['resep-jualan', 'Prompt produk digital', 'Enam resep untuk produk digital dan reseller', 'bab/resep/tampilan bab/penghasilan/jualan'],
+  ['resep-marketing', 'Prompt marketing', 'Delapan resep marketing dengan modal kecil', 'bab/resep/tampilan bab/marketing/resep'],
+  ['resep-seo', 'Prompt SEO', 'Delapan prompt SEO yang meminta bukti', 'bab/resep/tampilan bab/seo/resep'],
 ];
