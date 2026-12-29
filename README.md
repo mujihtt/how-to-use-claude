@@ -1,6 +1,6 @@
 # KitabKu
 
-Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 153 bab dalam sepuluh bagian, ditambah beranda untuk mencari. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
+Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan dengan bantuan AI. Mulainya dari ide dan klien pertama, lalu cara menyuruh AI supaya hasilnya layak dibayar. Isinya 156 bab dalam sepuluh bagian, ditambah beranda untuk mencari. Contohnya memakai Claude, tetapi prinsipnya berlaku untuk AI chat lain.
 
 **Baca langsung:** https://mujihtt.github.io/how-to-use-claude/
 
@@ -15,7 +15,7 @@ Kitab interaktif berbahasa Indonesia untuk orang yang ingin menambah penghasilan
 | [SEO](https://mujihtt.github.io/how-to-use-claude/#bagian-seo) | 12 | Dasar, Tempat muncul, Rawat dan ukur, Praktik |
 | [Konten dan afiliasi](https://mujihtt.github.io/how-to-use-claude/#bagian-konten) | 9 | Hitung dulu, YouTube, Afiliasi yang bertahan, Curang dan batasnya |
 | [Prompt siap pakai](https://mujihtt.github.io/how-to-use-claude/#bagian-prompt) | 12 | Untuk penghasilan, Untuk kerja dan hidup |
-| [Menyuruh AI](https://mujihtt.github.io/how-to-use-claude/#bagian-menyuruh) | 17 | Menulis prompt, Gambar, video, musik, Hemat dan tepat, AI yang bekerja sendiri |
+| [Menyuruh AI](https://mujihtt.github.io/how-to-use-claude/#bagian-menyuruh) | 20 | Menulis prompt, Gambar, video, musik, Hemat dan tepat, Membuat kode, AI yang bekerja sendiri |
 | [Memahami AI](https://mujihtt.github.io/how-to-use-claude/#bagian-memahami) | 14 | Cara memandangnya, Cara kerjanya, Bukti di lapangan, Keamanan, Latihan dan rujukan |
 | [Psikologi](https://mujihtt.github.io/how-to-use-claude/#bagian-psikologi) | 11 | Mengenal manusia, Emosi dan stres, Yakin dan berani, Mulai dan bertahan, Kreativitas, Uang dan penipuan |
 | [Bercerita](https://mujihtt.github.io/how-to-use-claude/#bagian-cerita) | 39 | Mulai dari nol, Keberanian, Membuat cerita, Mengarang, Cerita manusia, Konten dan hal lain, Bercerita langsung, Cerita pendek, Memperdalam, Dibantu AI, Berlatih |

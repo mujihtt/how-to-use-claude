@@ -1,5 +1,6 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
+  ['cerita-jalur', 'Jalan sampai bisa', 'Enam minggu, empat karya selesai', 'bab/cerita/jalur'],
   ['cerita-mulai', 'Cerita pertamamu', 'Cerita pertamamu cukup empat kalimat', 'bab/cerita/mulai'],
   ['cerita-ide', 'Mendapatkan ide cerita', 'Ide tidak perlu ditunggu. Pancing dengan pertanyaan', 'bab/cerita/ide-isi js/sumber-cerita bab/cerita/ide'],
   ['cerita-berani', 'Berani bercerita', 'Kamu boleh gugup dan tetap bercerita', 'js/sumber-cerita bab/cerita/berani'],

@@ -51,4 +51,5 @@ const DAFTAR_ISI = [
   ['resep-jualan', 'Prompt produk digital', 'Enam resep untuk produk digital dan reseller', 'bab/resep/tampilan bab/penghasilan/jualan'],
   ['resep-marketing', 'Prompt marketing', 'Delapan resep marketing dengan modal kecil', 'bab/resep/tampilan bab/marketing/resep'],
   ['resep-seo', 'Prompt SEO', 'Delapan prompt SEO yang meminta bukti', 'bab/resep/tampilan bab/seo/resep'],
+  ['resep-kreator', 'Prompt kreator', 'Enam resep untuk konten kreator', 'bab/resep/tampilan bab/penghasilan/kreator'],
 ];

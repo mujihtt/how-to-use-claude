@@ -33,12 +33,13 @@ const JILID = [
     kelompok: [
       ['Untuk penghasilan', 'Dipakai saat mencari pembeli dan klien.', ['resep-usaha', 'resep-jualan', 'resep-marketing', 'resep-seo', 'resep-kreator', 'resep-media', 'resep-afiliasi', 'resep-freelance']],
       ['Untuk kerja dan hidup', 'Dipakai sehari-hari.', ['resep-kantor', 'resep-belajar', 'resep-kode', 'resep-harian']]]},
-  {id: 'bagian-menyuruh', nama: 'Menyuruh AI', judul: 'Dari jawaban biasa menjadi hasil yang bisa dipakai', ringkas: 'Menulis prompt untuk teks, gambar, video, dan musik, lalu menghemat biaya dan memakai agen.',
-    pintas: [['Baru pertama kali belajar', 'anatomi'], ['Hasil AI mengecewakan', 'perbaiki'], ['Tidak mau menulis prompt sendiri', 'buatkan']],
+  {id: 'bagian-menyuruh', nama: 'Menyuruh AI', judul: 'Dari jawaban biasa menjadi hasil yang bisa dipakai', ringkas: 'Menulis prompt untuk teks, gambar, video, musik, dan kode, lalu menghemat biaya dan memakai agen.',
+    pintas: [['Baru pertama kali belajar', 'anatomi'], ['Hasil AI mengecewakan', 'perbaiki'], ['Tidak mau menulis prompt sendiri', 'buatkan'], ['Ingin membuat kode dengan AI', 'kode-prompt'], ['Kodenya error terus', 'kode-bug']],
     kelompok: [
       ['Menulis prompt', 'Dari bagian dasar sampai prompt milikmu.', ['anatomi', 'teknik', 'perbaiki', 'rakit', 'buatkan', 'bukti']],
       ['Gambar, video, musik', 'Prompt untuk alat yang menghasilkan gambar dan suara.', ['prompt-gambar', 'prompt-video', 'prompt-musik', 'media-contoh', 'media-izin']],
       ['Hemat dan tepat', 'Pilih tugas dan fitur, lalu ukur hasilnya.', ['pilah', 'fitur', 'hemat', 'ukur']],
+      ['Membuat kode', 'Menyusun prompt, memburu bug, lalu memeriksa hasilnya.', ['kode-prompt', 'kode-bug', 'kode-periksa']],
       ['AI yang bekerja sendiri', 'Untuk tugas panjang dan kode.', ['agen', 'claude-code']]]},
   {id: 'bagian-memahami', nama: 'Memahami AI', judul: 'Tahu kapan bisa dipercaya, dan kapan harus dicek', ringkas: 'Pola pikir, cara kerja, bukti, keamanan, dan rujukan.',
     pintas: [['Merasa tertinggal atau takut digantikan', 'pola-pikir'], ['Kuota cepat habis', 'konteks'], ['Akan menempel data penting', 'aman'], ['Bertemu istilah asing', 'kamus']],

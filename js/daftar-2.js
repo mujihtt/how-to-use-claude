@@ -1,6 +1,5 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['resep-kreator', 'Prompt kreator', 'Enam resep untuk konten kreator', 'bab/resep/tampilan bab/penghasilan/kreator'],
   ['resep-media', 'Prompt gambar, video, musik', 'Enam resep supaya AI chat menulis prompt visual dan musik untukmu', 'bab/resep/tampilan bab/media/resep'],
   ['resep-afiliasi', 'Prompt afiliator', 'Enam resep untuk afiliator', 'bab/resep/tampilan bab/penghasilan/afiliasi'],
   ['resep-freelance', 'Prompt freelancer', 'Enam resep untuk freelancer', 'bab/resep/tampilan bab/penghasilan/freelance'],
@@ -23,6 +22,9 @@ DAFTAR_ISI.push(
   ['fitur', 'Pilih fitur AI', 'Fitur yang tepat membuatmu berhenti mengulang penjelasan', 'bab/fitur'],
   ['hemat', 'Hitung biaya AI', 'Bandingkan biaya sebelum memilih model', 'bab/hemat'],
   ['ukur', 'Uji promptmu', 'Satu hasil bagus belum membuktikan promptmu bagus', 'bab/ukur'],
+  ['kode-prompt', 'Prompt untuk membuat kode', 'Yang tidak kamu sebutkan akan ditebak AI', 'bab/cerita/pilih js/sumber-kode bab/kode/prompt'],
+  ['kode-bug', 'Memperbaiki bug dengan AI', 'Jangan bilang “masih error”. Beri ia petunjuk.', 'bab/cerita/pilih bab/kode/bug'],
+  ['kode-periksa', 'Memeriksa kode buatan AI', 'Kodenya jalan. Baris mana yang berbahaya?', 'bab/cerita/pilih js/sumber-kode bab/kode/periksa'],
   ['agen', 'Agen AI', 'Agen AI mengerjakan tugas, bukan hanya menjawab', 'bab/agen'],
   ['claude-code', 'Claude Code', 'Beri Claude Code sesuatu yang bisa lulus atau gagal', 'bab/claude-code'],
   ['pola-pikir', 'Pola pikir di zaman AI', 'Titipkan pekerjaannya, jangan titipkan penilaianmu', 'bab/cerita/pilih js/sumber-cerita js/sumber-pola bab/pola-pikir'],
@@ -38,7 +40,7 @@ DAFTAR_ISI.push(
   ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
   ['kuis', 'Kuis dan latihan', 'Dua belas pertanyaan untuk menguji pemahamanmu', 'bab/kuis'],
   ['kamus', 'Kamus', 'Kamus istilah AI', 'js/sumber-celah bab/kamus'],
-  ['sumber', 'Sumber', '390 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-animasi js/sumber-celah js/sumber-cerita js/sumber-diri js/sumber-dokumen js/sumber-emosi js/sumber-kisah js/sumber-kreatif js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seni js/sumber-seo js/sumber-terlarang js/sumber-tipu js/sumber-youtube bab/sumber'],
+  ['sumber', 'Sumber', '397 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-animasi js/sumber-celah js/sumber-cerita js/sumber-diri js/sumber-dokumen js/sumber-emosi js/sumber-kisah js/sumber-kode js/sumber-kreatif js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seni js/sumber-seo js/sumber-terlarang js/sumber-tipu js/sumber-youtube bab/sumber'],
   ['sifat-manusia', 'Sifat dan karakter manusia', 'Setiap sifat punya guna, dan ada harganya', 'bab/cerita/pilih bab/psikologi/sifat-isi js/sumber-psikologi bab/psikologi/sifat'],
   ['emosi', 'Mengelola emosi', 'Mengelola emosi bukan berarti tidak boleh marah', 'bab/cerita/pilih bab/psikologi/emosi-isi js/sumber-emosi bab/psikologi/emosi'],
   ['stres', 'Menghadapi stres', 'Kepala penuh? Keluarkan dulu isinya', 'bab/cerita/pilih bab/psikologi/emosi-isi js/sumber-emosi js/sumber-penghasilan bab/psikologi/stres'],
@@ -50,5 +52,4 @@ DAFTAR_ISI.push(
   ['gali-ide', 'Menggali ide', 'Ide jarang muncul dari “ayo berpikir”. Beri ia pertanyaan yang tajam', 'bab/cerita/pilih bab/psikologi/kreatif-isi js/sumber-cerita js/sumber-kreatif bab/psikologi/gali'],
   ['psikologi-uang', 'Psikologi uang', 'Harga sebuah barang juga bisa dihitung dalam jam hidupmu', 'bab/cerita/pilih js/sumber-tipu bab/psikologi/uang'],
   ['psikologi-tipu', 'Psikologi penipuan', 'Penipu tidak mencari orang bodoh. Ia mencari orang yang sedang terburu-buru', 'bab/cerita/pilih bab/psikologi/tipu-isi js/sumber-tipu bab/psikologi/tipu'],
-  ['cerita-jalur', 'Jalan sampai bisa', 'Enam minggu, empat karya selesai', 'bab/cerita/jalur'],
 );
