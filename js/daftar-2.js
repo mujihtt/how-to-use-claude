@@ -43,7 +43,7 @@ DAFTAR_ISI.push(
   ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
   ['kuis', 'Kuis dan latihan', 'Dua belas pertanyaan untuk menguji pemahamanmu', 'bab/kuis'],
   ['kamus', 'Kamus', 'Kamus istilah AI', 'js/sumber-celah bab/kamus'],
-  ['sumber', 'Sumber', '341 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-dokumen js/sumber-kisah js/sumber-kreatif js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-tipu js/sumber-youtube bab/sumber'],
+  ['sumber', 'Sumber', '348 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-diri js/sumber-dokumen js/sumber-kisah js/sumber-kreatif js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-tipu js/sumber-youtube bab/sumber'],
   ['sifat-manusia', 'Sifat dan karakter manusia', 'Setiap sifat punya guna, dan ada harganya', 'bab/cerita/pilih bab/psikologi/sifat-isi js/sumber-psikologi bab/psikologi/sifat'],
-  ['menunda', 'Kenapa aku menunda?', 'Menunda sering kali bukan soal malas', 'bab/cerita/pilih js/sumber-psikologi bab/psikologi/menunda'],
+  ['percaya-diri', 'Percaya diri dari bukti', 'Percaya diri tidak perlu dipuji sampai muncul. Kumpulkan buktinya', 'bab/cerita/pilih js/sumber-diri bab/psikologi/percaya'],
 );
