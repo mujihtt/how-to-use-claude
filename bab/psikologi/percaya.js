@@ -31,7 +31,7 @@
 3. Tunjukkan kalimatku yang merupakan vonis, bukan fakta. Contohnya kata “selalu” dan “tidak pernah”
 4. Usulkan satu latihan yang selesai dalam sepuluh menit dan hampir pasti bisa kulakukan
 5. Kalau aku memang belum siap, katakan apa yang perlu kupelajari lebih dulu`)}</section>
-    <section class="pita gelap"><h2>Yakin atau tidak, mulai saja dari yang kecil</h2><p>Rasa yakin sering datang setelah mencoba. Kalau yang menahanmu adalah jawaban orang lain, lanjutkan ke <a href="#takut-ditolak">Takut ditolak</a>.</p><p style="margin-top:14px">Kalau kamu terus merasa tidak berharga selama berminggu-minggu, bicaralah dengan dokter puskesmas atau psikolog. Kalau terpikir untuk menyakiti diri, jangan sendirian. Hubungi orang terdekat sekarang, atau segera ke IGD.</p></section>`,
+    <section class="pita gelap"><h2>Yakin atau tidak, mulai saja dari yang kecil</h2><p>Rasa yakin sering datang setelah mencoba. Kalau yang menahanmu adalah jawaban orang lain, lanjutkan ke <a href="#takut-ditolak">Takut ditolak</a>.</p><p style="margin-top:14px">Kalau kamu terus merasa tidak berharga selama berminggu-minggu, bicaralah dengan dokter puskesmas atau psikolog. Kalau terpikir untuk menyakiti diri, jangan sendirian. Hubungi orang terdekat dan telepon 119 ext 8, atau segera ke IGD.</p></section>`,
     mulai(akar) {
       const $ = s => akar.querySelector(s), d = {v: {}, q: 0, b: [], ...ambil('percaya-diri', {})}; let kini = -1;
       const catat = () => simpan('percaya-diri', d);

@@ -48,10 +48,11 @@ const JILID = [
       ['Bukti di lapangan', 'Yang berhasil dan yang mahal kesalahannya.', ['kasus', 'gagal']],
       ['Keamanan', 'Melindungi data, bot, dan namamu.', ['aman', 'terlarang', 'uji-bot']],
       ['Latihan dan rujukan', 'Uji pemahaman atau cari asal angkanya.', ['kuis', 'kamus', 'sumber']]]},
-  {id: 'bagian-psikologi', nama: 'Psikologi', judul: 'Memahami orang, termasuk dirimu sendiri', ringkas: 'Sifat manusia, percaya diri, kebiasaan, kreativitas, cara pikiran memperlakukan uang, dan cara penipu memengaruhinya.',
-    pintas: [['Ingin memahami sifat orang', 'sifat-manusia'], ['Niat banyak, mulainya sulit', 'menunda'], ['Rajin tiga hari, lalu berhenti', 'kebiasaan'], ['Kurang percaya diri', 'percaya-diri'], ['Takut ditolak', 'takut-ditolak'], ['Kehabisan ide', 'gali-ide'], ['Merasa tidak kreatif', 'kreatif'], ['Uang selalu cepat habis', 'psikologi-uang'], ['Baru tertipu, atau takut tertipu', 'psikologi-tipu']],
+  {id: 'bagian-psikologi', nama: 'Psikologi', judul: 'Memahami orang, termasuk dirimu sendiri', ringkas: 'Sifat manusia, emosi dan stres, percaya diri, kebiasaan, kreativitas, cara pikiran memperlakukan uang, dan cara penipu memengaruhinya.',
+    pintas: [['Ingin memahami sifat orang', 'sifat-manusia'], ['Niat banyak, mulainya sulit', 'menunda'], ['Rajin tiga hari, lalu berhenti', 'kebiasaan'], ['Mudah marah atau terbawa perasaan', 'emosi'], ['Kepala penuh dan tertekan', 'stres'], ['Kurang percaya diri', 'percaya-diri'], ['Takut ditolak', 'takut-ditolak'], ['Kehabisan ide', 'gali-ide'], ['Merasa tidak kreatif', 'kreatif'], ['Uang selalu cepat habis', 'psikologi-uang'], ['Baru tertipu, atau takut tertipu', 'psikologi-tipu']],
     kelompok: [
       ['Mengenal manusia', 'Dua puluh sifat dan lima ukuran kepribadian.', ['sifat-manusia']],
+      ['Emosi dan stres', 'Beri nama, redakan, lalu ubah yang bisa diubah.', ['emosi', 'stres']],
       ['Yakin dan berani', 'Kumpulkan bukti, lalu berani meminta.', ['percaya-diri', 'takut-ditolak']],
       ['Mulai dan bertahan', 'Dari niat menjadi gerakan, lalu kebiasaan.', ['menunda', 'kebiasaan']],
       ['Kreativitas', 'Latih dulu, lalu pakai untuk masalah nyata.', ['kreatif', 'gali-ide']],

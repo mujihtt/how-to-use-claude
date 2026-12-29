@@ -1,6 +1,5 @@
 /* Dibuat oleh skrip/daftar-bab.mjs. Jangan diubah dengan tangan. [id, nama, judul, berkas] */
 DAFTAR_ISI.push(
-  ['afiliasi-abu', 'Boleh atau dilarang?', 'Boleh, ada syaratnya, atau dilarang?', 'js/sumber-afiliasi js/sumber-penghasilan bab/afiliasi/abu'],
   ['resep-usaha', 'Prompt usaha kecil', 'Enam resep untuk usaha kecil', 'bab/resep/tampilan bab/resep/usaha'],
   ['resep-jualan', 'Prompt produk digital', 'Enam resep untuk produk digital dan reseller', 'bab/resep/tampilan bab/penghasilan/jualan'],
   ['resep-marketing', 'Prompt marketing', 'Delapan resep marketing dengan modal kecil', 'bab/resep/tampilan bab/marketing/resep'],
@@ -43,7 +42,9 @@ DAFTAR_ISI.push(
   ['uji-bot', 'Uji ketahanan bot', 'Anggap botmu suatu hari berhasil dibujuk. Apa yang hilang?', 'js/sumber-terlarang bab/terlarang/uji-bot'],
   ['kuis', 'Kuis dan latihan', 'Dua belas pertanyaan untuk menguji pemahamanmu', 'bab/kuis'],
   ['kamus', 'Kamus', 'Kamus istilah AI', 'js/sumber-celah bab/kamus'],
-  ['sumber', 'Sumber', '348 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-diri js/sumber-dokumen js/sumber-kisah js/sumber-kreatif js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-tipu js/sumber-youtube bab/sumber'],
+  ['sumber', 'Sumber', '357 sumber di balik kitab ini', 'js/sumber-afiliasi js/sumber-celah js/sumber-cerita js/sumber-diri js/sumber-dokumen js/sumber-emosi js/sumber-kisah js/sumber-kreatif js/sumber-marketing js/sumber-media js/sumber-penghasilan js/sumber-pola js/sumber-praktik js/sumber-psikologi js/sumber-riset js/sumber-sampingan js/sumber-seo js/sumber-terlarang js/sumber-tipu js/sumber-youtube bab/sumber'],
   ['sifat-manusia', 'Sifat dan karakter manusia', 'Setiap sifat punya guna, dan ada harganya', 'bab/cerita/pilih bab/psikologi/sifat-isi js/sumber-psikologi bab/psikologi/sifat'],
+  ['emosi', 'Mengelola emosi', 'Mengelola emosi bukan berarti tidak boleh marah', 'bab/cerita/pilih bab/psikologi/emosi-isi js/sumber-emosi bab/psikologi/emosi'],
+  ['stres', 'Menghadapi stres', 'Kepala penuh? Keluarkan dulu isinya', 'bab/cerita/pilih bab/psikologi/emosi-isi js/sumber-emosi js/sumber-penghasilan bab/psikologi/stres'],
   ['percaya-diri', 'Percaya diri dari bukti', 'Percaya diri tidak perlu dipuji sampai muncul. Kumpulkan buktinya', 'bab/cerita/pilih js/sumber-diri bab/psikologi/percaya'],
 );
